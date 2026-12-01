@@ -12,8 +12,12 @@
  *      plus the LiPo through the MAX17048.
  *
  * Alarms are logged on the device and pushed to ntfy (ntfy.sh or self-hosted).
- * Posting "status?" to the same topic (from the ntfy app) gets a status reply
- * within NTFYCMDS seconds (default 20; the board polls the topic).
+ * Two topics: NTFYTOPIC gets alerts; NTFYHBTOPIC gets an "I'm alive + status"
+ * heartbeat every HBMIN minutes (default 180) plus a copy of every alert.
+ * Posting "status?" to either topic (from the ntfy app) gets a status reply on
+ * that topic within NTFYCMDS seconds (default 20; the board polls the topics).
+ * The battery also notifies once as it drops below each BATTSTEPS level
+ * (default 75,50,25).
  * A GUI (powerwatch_gui.py) talks to it over USB serial OR Wi-Fi TCP with the
  * same line protocol.
  *
@@ -147,7 +151,7 @@ enum AlarmId : uint8_t { AL_LOST = 0, AL_OPEN, AL_LOW, AL_HIGH, AL_ONMAX,
 
 enum EventType : uint8_t {
   EV_BOOT = 0, EV_SUPPLY, EV_USB, EV_ALARM, EV_CLEAR, EV_WIFI, EV_TIME,
-  EV_NTFY, EV_CONFIG, EV_LOGCLR, EV_ACK, EV_COUNT
+  EV_NTFY, EV_CONFIG, EV_LOGCLR, EV_ACK, EV_BATT, EV_COUNT
 };
 
 struct Event {                 // 24 bytes; persisted as a raw blob
@@ -218,6 +222,8 @@ struct Config {
   int   remindMin;
   bool  bootNtfy;
   int   ntfyCmdS;
+  char  ntfyHbTopic[65];
+  int   hbMin;
   // Alarms
   bool  lostEn;   int lostMs;
   bool  openEn;   int openMs;
@@ -225,6 +231,7 @@ struct Config {
   int   onMaxS;
   bool  usbEn;    int usbMs;
   int   battLow;
+  char  battSteps[24];
   int   restoreMs;
   // Measure
   int   mode;                  // 0 auto, 1 DC, 2 AC
@@ -299,7 +306,7 @@ bool     logDirty = false, logSaveSoon = false;
 uint32_t lastLogSaveMs = 0;
 const char* const EVENT_NAMES[EV_COUNT] = {
   "BOOT", "SUPPLY", "USB", "ALARM", "CLEAR", "WIFI", "TIME", "NTFY",
-  "CONFIG", "LOGCLR", "ACK"
+  "CONFIG", "LOGCLR", "ACK", "BATT"
 };
 
 // ── Network / notify ──────────────────────────────────────────────
@@ -324,7 +331,10 @@ QueueHandle_t ntfyQ = nullptr;
 std::atomic<uint32_t> ntfySent{0}, ntfyFailed{0}, ntfyDropped{0};
 std::atomic<int>      ntfyLastCode{0};
 std::atomic<int>      ntfyPollCode{0};     // last "status?" poll: HTTP code, 0 = never
-std::atomic<bool>     statusRequested{false};  // set by the ntfy task, answered by loop()
+// "status?" seen on: bit 0 = the alerts topic, bit 1 = the heartbeat topic.
+// Set by the ntfy task, answered by loop().
+std::atomic<uint8_t>  statusRequested{0};
+uint32_t          lastHbMs = 0;
 uint32_t          ntfyFailedSeen = 0;
 
 bool     streamOn    = true;
@@ -368,7 +378,11 @@ const ConfigField FIELDS[] = {
   { "NTFYURL",   "Notify",  FT_STR,    cfg.ntfyUrl,   0, sizeof(cfg.ntfyUrl),
     "ntfy server: https://ntfy.sh or your own" },
   { "NTFYTOPIC", "Notify",  FT_STR,    cfg.ntfyTopic, 0, sizeof(cfg.ntfyTopic),
-    "ntfy topic. On ntfy.sh anyone who knows it can read and post to it: make it long and random. Blank = no notifications" },
+    "Alerts topic. On ntfy.sh anyone who knows a topic can read and post to it: make it long and random. Blank = alerts go to the heartbeat topic only" },
+  { "NTFYHBTOPIC", "Notify", FT_STR,   cfg.ntfyHbTopic, 0, sizeof(cfg.ntfyHbTopic),
+    "Heartbeat topic: an \"alive + status\" message every HBMIN, plus a copy of every alert. Blank = no heartbeat" },
+  { "HBMIN",     "Notify",  FT_INT,    &cfg.hbMin,    0, 10080,
+    "Heartbeat interval (minutes, 0 = off). Default 180 = every 3 hours" },
   { "NTFYTOKEN", "Notify",  FT_SECRET, cfg.ntfyToken, 0, sizeof(cfg.ntfyToken),
     "Access token for a protected topic (optional, write-only)" },
   { "NTFYCLEAR", "Notify",  FT_BOOL,   &cfg.ntfyClear, 0, 1,
@@ -378,7 +392,7 @@ const ConfigField FIELDS[] = {
   { "BOOTNTFY",  "Notify",  FT_BOOL,   &cfg.bootNtfy, 0, 1,
     "Notify when the monitor starts (catches unexpected restarts)" },
   { "NTFYCMDS",  "Notify",  FT_INT,    &cfg.ntfyCmdS, 0, 3600,
-    "Check the topic every N seconds for a \"status?\" message and reply with the status (0 = off). Keep it 10+ on ntfy.sh (rate limit)" },
+    "Check both topics every N seconds for a \"status?\" message and reply there with the status (0 = off). Keep it 10+ on ntfy.sh (rate limit)" },
 
   { "LOSTEN",    "Alarms",  FT_BOOL,   &cfg.lostEn,   0, 1,
     "Alarm when the supply drops to 0 V with the leads still connected" },
@@ -404,6 +418,8 @@ const ConfigField FIELDS[] = {
     "...after it has been gone this long (ms)" },
   { "BATTLOW",   "Alarms",  FT_INT,    &cfg.battLow,  0, 100,
     "Alarm when the monitor's battery falls below this % (0 = off)" },
+  { "BATTSTEPS", "Alarms",  FT_STR,    cfg.battSteps, 0, sizeof(cfg.battSteps),
+    "Notify once as the battery drops below each of these % levels, e.g. 75,50,25 (blank = off). Re-arms after it recharges 3% above a level" },
   { "RESTOREMS", "Alarms",  FT_INT,    &cfg.restoreMs, 0, 3600000,
     "A condition must be gone this long (ms) before its alarm clears" },
 
@@ -570,6 +586,9 @@ void setDefaults() {
   cfg.remindMin = 0;
   cfg.bootNtfy  = true;
   cfg.ntfyCmdS  = 20;
+  cfg.ntfyHbTopic[0] = '\0';
+  cfg.hbMin     = 180;
+  strlcpy(cfg.battSteps, "75,50,25", sizeof(cfg.battSteps));
   cfg.lostEn    = true;   cfg.lostMs = 2000;
   cfg.openEn    = true;   cfg.openMs = 5000;
   cfg.vLow      = 0.0f;   cfg.vHigh  = 0.0f;  cfg.limHyst = 0.5f;  cfg.limMs = 2000;
@@ -761,6 +780,9 @@ void eventText(const Event& e, char* buf, size_t n) {
     case EV_ACK:
       snprintf(buf, n, "Alarms acknowledged");
       break;
+    case EV_BATT:
+      snprintf(buf, n, "Monitor battery below %u%% (%.0f%%)", e.a, e.value);
+      break;
     default:
       snprintf(buf, n, "?");
   }
@@ -876,13 +898,19 @@ int ntfyPost(const NtfyMsg& m) {
   return code;
 }
 
-// "<NTFYURL>/<NTFYTOPIC>" with any trailing '/' on the server removed.
-void ntfyTopicUrl(char* out, size_t n) {
+// "<NTFYURL>/<topic>" with any trailing '/' on the server removed. The topic
+// may be a comma-separated list (ntfy subscribes to several at once).
+void ntfyTopicUrl(const char* topic, char* out, size_t n) {
   char base[sizeof(cfg.ntfyUrl)];
   strlcpy(base, cfg.ntfyUrl, sizeof(base));
   size_t bl = strlen(base);
   while (bl && base[bl - 1] == '/') base[--bl] = '\0';
-  snprintf(out, n, "%s/%s", base, cfg.ntfyTopic);
+  snprintf(out, n, "%s/%s", base, topic);
+}
+
+// The heartbeat topic, if set and not the same as the alerts topic.
+bool hbTopicSeparate() {
+  return cfg.ntfyHbTopic[0] && strcmp(cfg.ntfyHbTopic, cfg.ntfyTopic) != 0;
 }
 
 // Copies the string value of "key" from one ntfy JSON line. Escapes are
@@ -915,8 +943,9 @@ bool isStatusRequest(const char* msg) {
   return !strcmp(t, "status");
 }
 
-// Reads the messages posted to the topic since the last good poll (ntfy's
-// poll=1 returns its cache and closes) and flags any "status?" for loop().
+// Reads the messages posted to both topics since the last good poll (ntfy's
+// poll=1 returns its cache and closes) and flags any "status?" for loop(),
+// noting which topic it came from so the reply goes back there.
 // The windows overlap a little so nothing falls between polls; answered ids
 // are remembered so an overlap never answers twice.
 void ntfyPollCommands() {
@@ -929,9 +958,16 @@ void ntfyPollCommands() {
   uint32_t spanS = lastOkMs ? (millis() - lastOkMs) / 1000 : (uint32_t)cfg.ntfyCmdS;
   spanS = min<uint32_t>(spanS + 15, 900);
 
-  char topicUrl[sizeof(NtfyMsg::url)], url[sizeof(topicUrl) + 32];
+  char topics[sizeof(cfg.ntfyTopic) + sizeof(cfg.ntfyHbTopic)];
+  char hbTopic[sizeof(cfg.ntfyHbTopic)];
+  strlcpy(hbTopic, cfg.ntfyHbTopic, sizeof(hbTopic));
+  if (!cfg.ntfyTopic[0])        strlcpy(topics, hbTopic, sizeof(topics));
+  else if (hbTopicSeparate())   snprintf(topics, sizeof(topics), "%s,%s", cfg.ntfyTopic, hbTopic);
+  else                          strlcpy(topics, cfg.ntfyTopic, sizeof(topics));
+  if (!topics[0]) return;
+  char topicUrl[sizeof(cfg.ntfyUrl) + sizeof(topics) + 2], url[sizeof(topicUrl) + 32];
   char token[sizeof(cfg.ntfyToken)];
-  ntfyTopicUrl(topicUrl, sizeof(topicUrl));
+  ntfyTopicUrl(topics, topicUrl, sizeof(topicUrl));
   snprintf(url, sizeof(url), "%s/json?poll=1&since=%lus", topicUrl, (unsigned long)spanS);
   strlcpy(token, cfg.ntfyToken, sizeof(token));
 
@@ -959,7 +995,7 @@ void ntfyPollCommands() {
     if (end < 0) end = body.length();
     String line = body.substring(start, end);
     start = end + 1;
-    char ev[16], id[16], msg[64];
+    char ev[16], id[16], msg[64], topic[sizeof(cfg.ntfyHbTopic)];
     if (!jsonStr(line.c_str(), "event", ev, sizeof(ev)) || strcmp(ev, "message")) continue;
     if (!jsonStr(line.c_str(), "message", msg, sizeof(msg)) || !isStatusRequest(msg)) continue;
     if (!jsonStr(line.c_str(), "id", id, sizeof(id))) continue;
@@ -968,7 +1004,9 @@ void ntfyPollCommands() {
     if (dup) continue;
     strlcpy(seen[seenNext], id, sizeof(seen[0]));
     seenNext = (seenNext + 1) % 8;
-    statusRequested = true;
+    bool onHb = hbTopic[0] && jsonStr(line.c_str(), "topic", topic, sizeof(topic)) &&
+                !strcmp(topic, hbTopic);
+    statusRequested |= onHb ? 2 : 1;
   }
 }
 
@@ -979,7 +1017,7 @@ void ntfyTask(void*) {
   for (;;) {
     // Poll for "status?" when due. Posts and polls share this task, so only one
     // TLS connection is ever open.
-    bool pollOn = cfg.ntfyCmdS > 0 && cfg.ntfyTopic[0];
+    bool pollOn = cfg.ntfyCmdS > 0 && (cfg.ntfyTopic[0] || cfg.ntfyHbTopic[0]);
     uint32_t periodMs = (uint32_t)max(cfg.ntfyCmdS, 5) * 1000UL;
     int32_t left = (int32_t)(nextPollMs - millis());
     if (left > (int32_t)periodMs) { nextPollMs = millis() + periodMs; left = periodMs; }  // NTFYCMDS lowered
@@ -1012,11 +1050,12 @@ void ntfyTask(void*) {
   }
 }
 
-bool notify(uint8_t prio, const char* tags, const char* title, const char* body) {
-  if (!cfg.ntfyTopic[0] || !ntfyQ) return false;
+// Queue one message for one topic.
+bool notifyTo(const char* topic, uint8_t prio, const char* tags, const char* title, const char* body) {
+  if (!topic[0] || !ntfyQ) return false;
   static NtfyMsg m;
   memset(&m, 0, sizeof(m));
-  ntfyTopicUrl(m.url, sizeof(m.url));
+  ntfyTopicUrl(topic, m.url, sizeof(m.url));
   strlcpy(m.token, cfg.ntfyToken, sizeof(m.token));
   strlcpy(m.title, title, sizeof(m.title));
   strlcpy(m.tags, tags, sizeof(m.tags));
@@ -1028,8 +1067,17 @@ bool notify(uint8_t prio, const char* tags, const char* title, const char* body)
     ntfyDropped++;
     xQueueSend(ntfyQ, &m, 0);
   }
-  sendf("ntfy queued: %s", title);
+  sendf("ntfy queued (%s): %s", topic == cfg.ntfyHbTopic ? "heartbeat" : "alerts", title);
   return true;
+}
+
+// Alerts (and everything else except heartbeats and status replies) go to the
+// alerts topic AND are copied to the heartbeat topic.
+bool notify(uint8_t prio, const char* tags, const char* title, const char* body) {
+  bool sent = notifyTo(cfg.ntfyTopic, prio, tags, title, body);
+  if (cfg.ntfyHbTopic[0] && (!sent || hbTopicSeparate()))
+    sent |= notifyTo(cfg.ntfyHbTopic, prio, tags, title, body);
+  return sent;
 }
 
 // ==================================================================
@@ -1461,7 +1509,7 @@ void sendStatus() {
         bridgeLabel(bridgeAvg), (unsigned long)cycles,
         usb, vbusV, battFound ? battPct : -1.0f, battVolts,
         wifi, ip, wifiUp ? (int)WiFi.RSSI() : 0, hostName, cfg.tcpPort,
-        epochNow() ? 1 : 0, al, cfg.ntfyTopic[0] ? 1 : 0,
+        epochNow() ? 1 : 0, al, (cfg.ntfyTopic[0] || cfg.ntfyHbTopic[0]) ? 1 : 0,
         ntfyQ ? (int)uxQueueMessagesWaiting(ntfyQ) : 0,
         (unsigned long)ntfySent, (unsigned long)ntfyFailed, (int)ntfyLastCode,
         (int)ntfyPollCode);
@@ -1583,13 +1631,13 @@ void sendTestNotification() {
            "Test at %s. Supply %s %.1f %s. Monitor power: %s. Battery %s.",
            ts, stateLabel(supState), lastValue, kindUnit(lastKind),
            usbState < 0 ? "not sensed" : (usbState ? "USB" : "BATTERY"), bt);
-  if (!notify(3, "test_tube", title, body)) sendLine("$ERR,ntfy topic not set (NTFYTOPIC)");
+  if (!notify(3, "test_tube", title, body)) sendLine("$ERR,no ntfy topic set (NTFYTOPIC or NTFYHBTOPIC)");
   else sendLine("$OK,NTFYTEST");
 }
 
-// Reply to a "status?" posted to the ntfy topic (see ntfyPollCommands()).
-void sendStatusReply() {
-  char title[96], body[360], ts[40], dur[24], up[24], bt[32], al[120] = "", leads[64] = "";
+// One-paragraph status for the "status?" reply and the heartbeat.
+void statusText(char* body, size_t n) {
+  char ts[40], dur[24], up[24], bt[32], al[120] = "", leads[64] = "";
   fmtTime(epochNow(), ts, sizeof(ts));
   fmtDur((millis() - supSinceMs) / 1000, dur, sizeof(dur));
   fmtDur((millis() - bootMs) / 1000, up, sizeof(up));
@@ -1602,16 +1650,88 @@ void sendStatusReply() {
   // The bridge only runs at 0 V, so its reading means nothing while the supply is on.
   if (supState != SUP_PRESENT)
     snprintf(leads, sizeof(leads), " Leads %s (bridge %.2f V).", bridgeLabel(bridgeAvg), bridgeAvg);
-  snprintf(title, sizeof(title), "%s: status", cfg.name);
-  snprintf(body, sizeof(body),
+  snprintf(body, n,
            "%s %.1f %s%s for %s.%s Alarms: %s. Monitor power: %s, battery %s. "
            "Up %s, Wi-Fi %d dBm. As of %s.",
            stateLabel(supState), lastValue, kindUnit(lastKind),
            lastWin.overRange ? " (over range)" : "", dur, leads, al[0] ? al : "none",
            usbState < 0 ? "not sensed" : (usbState ? "USB" : "BATTERY"), bt,
            up, wifiUp ? (int)WiFi.RSSI() : 0, ts);
-  notify(3, activeAlarmCount() ? "clipboard,warning" : "clipboard", title, body);
+}
+
+// Reply to a "status?" (see ntfyPollCommands()) on the topic(s) it came from:
+// bit 0 = alerts topic, bit 1 = heartbeat topic.
+void sendStatusReply(uint8_t topics) {
+  char title[96], body[360];
+  snprintf(title, sizeof(title), "%s: status", cfg.name);
+  statusText(body, sizeof(body));
+  const char* tags = activeAlarmCount() ? "clipboard,warning" : "clipboard";
+  if (((topics & 1) || ((topics & 2) && !hbTopicSeparate())) && cfg.ntfyTopic[0])
+    notifyTo(cfg.ntfyTopic, 3, tags, title, body);
+  if ((topics & 2) && hbTopicSeparate()) notifyTo(cfg.ntfyHbTopic, 3, tags, title, body);
   sendLine("ntfy: answered a \"status?\" request");
+}
+
+// "I'm alive" every HBMIN minutes, to the heartbeat topic only. Low priority
+// (no sound) unless an alarm is active.
+void heartbeatTick() {
+  if (!cfg.ntfyHbTopic[0] || cfg.hbMin <= 0 || !wifiUp) return;
+  if (millis() - lastHbMs < (uint32_t)cfg.hbMin * 60000UL) return;
+  lastHbMs = millis();
+  char title[96], body[360];
+  snprintf(title, sizeof(title), "%s: alive", cfg.name);
+  strlcpy(body, "I'm alive. ", sizeof(body));
+  statusText(body + strlen(body), sizeof(body) - strlen(body));
+  bool al = activeAlarmCount() > 0;
+  notifyTo(cfg.ntfyHbTopic, al ? 3 : 2, al ? "green_heart,warning" : "green_heart", title, body);
+}
+
+// One notification each time the battery drops below a BATTSTEPS level
+// (e.g. 75, 50, 25). A level re-arms once the battery is 3% back above it.
+// The first reading after boot only sets the starting point.
+void battStepsTick() {
+  static uint32_t seenMs = 0;
+  static char     seenCfg[sizeof(cfg.battSteps)] = "";
+  static int      below = -1;               // how many levels we are under
+  if (!battFound || lastBattMs == seenMs) return;
+  seenMs = lastBattMs;
+  if (strcmp(seenCfg, cfg.battSteps)) { strlcpy(seenCfg, cfg.battSteps, sizeof(seenCfg)); below = -1; }
+
+  int steps[8], n = 0;                       // parsed, sorted high to low
+  for (const char* p = cfg.battSteps; *p && n < 8; ) {
+    int v = atoi(p);
+    if (v > 0 && v < 100) {
+      int i = n++;
+      while (i > 0 && steps[i - 1] < v) { steps[i] = steps[i - 1]; i--; }
+      steps[i] = v;
+    }
+    p = strchr(p, ',');
+    if (!p) break;
+    p++;
+  }
+  if (!n) { below = -1; return; }
+
+  int cnt = 0, cntHyst = 0;
+  for (int i = 0; i < n; i++) {
+    if (battPct < steps[i]) cnt++;
+    if (battPct < steps[i] + 3) cntHyst++;
+  }
+  if (below < 0) { below = cnt; return; }
+  if (cnt > below) {
+    int lvl = steps[cnt - 1];
+    below = cnt;
+    char title[96], body[200], ts[40], bt[32];
+    fmtTime(epochNow(), ts, sizeof(ts));
+    battText(bt, sizeof(bt));
+    snprintf(title, sizeof(title), "%s: monitor battery below %d%%", cfg.name, lvl);
+    snprintf(body, sizeof(body), "Battery %s as of %s. Monitor power: %s. Supply %s.",
+             bt, ts, usbState < 0 ? "not sensed" : (usbState ? "USB" : "BATTERY"),
+             stateLabel(supState));
+    logEvent(EV_BATT, (uint8_t)lvl, battPct, 0);
+    notify(lvl <= 25 ? 5 : (lvl <= 50 ? 4 : 3), "battery", title, body);
+  } else if (cntHyst < below) {
+    below = cntHyst;                         // recharged past a level: re-arm it
+  }
 }
 
 void handleLine(char* line) {
@@ -1817,7 +1937,7 @@ void updateDisplay() {
   } else {
     strlcpy(ts, "--:--:--", sizeof(ts));
   }
-  if (!cfg.ntfyTopic[0])
+  if (!cfg.ntfyTopic[0] && !cfg.ntfyHbTopic[0])
     snprintf(line, sizeof(line), "%s  ntfy off", ts);
   else
     snprintf(line, sizeof(line), "%s  ntfy q%d ok%lu fail%lu", ts,
@@ -1900,7 +2020,7 @@ void setup() {
   logEvent(EV_BOOT, bootReason, 0, 0, 0, true);
   bootNtfyPending = cfg.bootNtfy;
 
-  ntfyQ = xQueueCreate(12, sizeof(NtfyMsg));
+  ntfyQ = xQueueCreate(24, sizeof(NtfyMsg));   // 12 alerts, each to two topics
   xTaskCreatePinnedToCore(ntfyTask, "ntfy", 12288, nullptr, 1, nullptr, 0);
 
   wifiStart();
@@ -1932,15 +2052,19 @@ void loop() {
   // Boot notification once the clock is set (or after 60 s without it).
   if (bootNtfyPending && wifiUp && (epochNow() || millis() - bootMs > 60000)) {
     bootNtfyPending = false;
-    char title[96], body[200], ts[40];
+    char title[96], body[240], ts[40], bt[32];
     fmtTime(epochNow(), ts, sizeof(ts));
+    battText(bt, sizeof(bt));
     snprintf(title, sizeof(title), "%s: monitor started", cfg.name);
-    snprintf(body, sizeof(body), "Started (reset reason: %s). Clock %s. Supply now %s.",
-             resetName(bootReason), ts, stateLabel(supState));
+    snprintf(body, sizeof(body), "Started (reset reason: %s). Clock %s. Supply now %s. Battery %s.",
+             resetName(bootReason), ts, stateLabel(supState), bt);
     notify(2, "arrow_forward", title, body);
   }
 
-  if (statusRequested.exchange(false)) sendStatusReply();
+  uint8_t req = statusRequested.exchange(0);
+  if (req) sendStatusReply(req);
+  heartbeatTick();
+  battStepsTick();
 
   // Log the first failure of a run only: during an internet outage the
   // sender retries every minute and would otherwise fill the log.

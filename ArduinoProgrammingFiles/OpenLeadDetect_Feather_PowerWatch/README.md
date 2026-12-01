@@ -72,9 +72,10 @@ and the USB alarm stays off.
    `powerwatch`, address `192.168.4.1:8080`. You can do this step over Wi-Fi that way too.
 3. The screen header shows the board's IP address. In the GUI, type `IP:8080` or
    `<name>.local:8080` into the Port/IP box.
-4. In **Settings → Notify**, set `NTFYTOPIC`. On ntfy.sh, anyone who knows the topic can read and
-   post to it, so make it long and random, e.g. `pw-7f3k9q2m-garage`. Subscribe to the same topic
-   in the ntfy phone app, then click **Send test notification** on the Status tab.
+4. In **Settings → Notify**, set `NTFYTOPIC` (alerts) and `NTFYHBTOPIC` (heartbeat). On ntfy.sh,
+   anyone who knows a topic can read and post to it, so make both long and random, e.g.
+   `pw-7f3k9q2m-garage` and `pw-7f3k9q2m-garage-hb`. Subscribe to both in the ntfy phone app,
+   then click **Send test notification** on the Status tab (it goes to both topics).
 5. Set the alarm conditions (below), then click **Save**.
 
 ## Alarm conditions
@@ -87,14 +88,23 @@ and the USB alarm stays off.
 | `ONMAXS` | 0 (off) | The supply has stayed ON longer than this many seconds. Use it for supplies that are meant to cycle. |
 | `USBEN` / `USBMS` | on / 2000 | The monitor lost its own USB power. Needs `VBUSPIN`. |
 | `BATTLOW` | 20 % | The monitor's battery is low. |
+| `BATTSTEPS` | 75,50,25 | One notification as the battery drops below each level (priority 3 at 75, 4 at 50, 5 at 25 and below). A level re-arms after the battery recharges 3 % above it. The first reading after boot only sets the starting point. Blank = off. |
 | `RESTOREMS` | 1000 | A condition must be gone this long before its alarm clears. |
 | `NTFYCLEAR` | on | Also notify when an alarm clears, e.g. "supply restored after 16m 39s". |
 | `REMINDMIN` | 0 | Repeat an unacknowledged alarm every N minutes. **Acknowledge** (`!ACK`) stops the repeats. |
 | `BOOTNTFY` | on | Notify when the monitor starts, which catches unexpected restarts. |
-| `NTFYCMDS` | 20 | Seconds between checks of the topic for a "status?" message (0 = off). See below. |
+| `NTFYCMDS` | 20 | Seconds between checks of the topics for a "status?" message (0 = off). See below. |
+| `NTFYHBTOPIC` / `HBMIN` | blank / 180 | Heartbeat topic and interval (minutes). See below. |
 
-**Asking for status:** post `status?` to the topic (type it into the topic in the ntfy app). The
-board polls the topic every `NTFYCMDS` seconds and replies with a "*name*: status" notification:
+**Two topics:** every alert, clear, start-up and battery notification goes to `NTFYTOPIC` and a
+copy goes to `NTFYHBTOPIC`. The heartbeat topic also gets a "*name*: alive" message every `HBMIN`
+minutes (default 3 hours, counted from boot): "I'm alive." plus the same status as below. It is
+priority 2 (silent) unless an alarm is active. So a quiet alerts topic means all is well, and a
+missing heartbeat means the board, its Wi-Fi or its internet is down. Leave `NTFYHBTOPIC` blank
+for no heartbeat; leave `NTFYTOPIC` blank to send everything to the heartbeat topic.
+
+**Asking for status:** post `status?` to either topic (type it into the topic in the ntfy app).
+The board polls both topics every `NTFYCMDS` seconds and replies on the topic you asked in, with a "*name*: status" notification:
 the supply state, reading and how long it has been in that state, the leads (when not ON),
 active alarms, monitor power and battery, uptime and Wi-Fi signal. `status`, `Status?` and
 `status!` also work. Each request is answered once, and requests more than 15 minutes old (e.g.
@@ -105,7 +115,7 @@ rate-limits requests. `ntfypoll=` in `$STAT` is the last poll's HTTP code (200 =
 does not count as "restored".
 
 Each notification is stamped with the time of the event. If the internet is down, notifications
-wait in a 12-message queue and are sent late with their original times. When the queue is full,
+wait in a 24-message queue (12 alerts to two topics) and are sent late with their original times. When the queue is full,
 the oldest message is dropped.
 
 ## How it measures
