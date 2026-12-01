@@ -137,6 +137,35 @@ What's new:
   voltmeter's single read with `BRRESTMS` rest.
 - **State changes are debounced.** A new state must last `STATEWIN` windows before it is accepted.
 
+## Measured performance (2026-12-01, `VSCALE` -69.95, unit on PC USB)
+
+DG852 Pro CH1 (high-Z setting) on the leads; SPD4323X for DC accuracy; 120V monitor for mains.
+Window = 100 ms.
+
+| | Result |
+|---|---|
+| DC gain | +0.6 % (vs DG852, which is itself about ±1 %) / +0.75–1.1 % (vs SPD4323X readback) |
+| DC offset | +0.04 V (closed leads at 0 V). `VOFFSET` -0.04 would remove it |
+| DC precision | SD 5 mV per window at 0 V, 10–18 mV from 1 to 10 V |
+| AC accuracy, 60 Hz | ±0.8 % from 0.5 to 7 V RMS. Below that, the 0.08 V RMS floor adds in quadrature (0.1 V reads 0.13) |
+| AC precision | SD 3–6 mV per window |
+| Bandwidth | flat ±0.5 % 5–200 Hz; -1.4 % 400 Hz; -11 % 1 kHz; -3 dB about 1.65 kHz (the ADS1015's own filter, with a null near 3.3 kHz). Above that, signals alias (5 kHz reads 53 %, 10 kHz 7 %). Below about 5 Hz a window holds only part of a cycle and reads as wandering DC |
+| Linear range | about ±1.4 V at the ADC = ±98 V at the leads (see Over-range) |
+| Noise floor, closed or open, PC USB | DC mean 0.04 V (max 0.065); AC 0.08 V RMS (max 0.09) |
+| Noise floor, noisy USB adapter | AC 0.6–0.9 V RMS closed, 1.0–1.4 V RMS open; DC mean < 0.1 V |
+
+**Lead test vs voltage on the leads** (4-pulse test; threshold `BRTHR` 1.50):
+- **Closed:** 1.31–1.35 at 0 V (generator, PSU off, outlet).
+- **Open:** 1.58 on the generator's cable, about 1.68 earlier on bare leads. Lead or cable capacitance pulls an open reading toward closed.
+- **DC on the leads moves it by -0.18 per volt.** -1.0 V reads 1.50, so a **negative DC just below `ZEROV` reads as LEAD OPEN** (seen at -1.0 V with `ZEROV` 1.0). Positive DC moves it toward closed.
+- **60 Hz AC up to 3 V RMS barely moves it:** 1.32–1.34, against single-pulse scatter of ±0.9.
+
+**Lowest reliably detected levels.** These used temporary thresholds of `ZEROV` 0.3 / `ZEROVAC` 0.5 on PC USB, with 0 V always reading OFF:
+- **DC:** +0.30 V and -0.40 V (the +0.04 offset makes it lopsided; about ±0.3 V with `VOFFSET` -0.04).
+- **AC:** 0.55 V RMS.
+- **Noisy adapter:** the AC limit rises to about 2–2.5 V RMS, which must clear the open-lead pickup of 1.4 V. DC is unaffected.
+- **Recommended:** `ZEROV` 0.3 plus `VOFFSET` -0.04, which also closes the negative-DC "LEAD OPEN" gap (-0.3 V moves the bridge only to 1.38). Set `ZEROVAC` for the power source: 0.5 on clean USB, 2.5 on a noisy adapter, 5 is the safe default.
+
 ## Event log
 
 There are 200 events in RAM. The newest 64 are saved to flash, at most every 5 minutes, or
