@@ -91,6 +91,15 @@ and the USB alarm stays off.
 | `NTFYCLEAR` | on | Also notify when an alarm clears, e.g. "supply restored after 16m 39s". |
 | `REMINDMIN` | 0 | Repeat an unacknowledged alarm every N minutes. **Acknowledge** (`!ACK`) stops the repeats. |
 | `BOOTNTFY` | on | Notify when the monitor starts, which catches unexpected restarts. |
+| `NTFYCMDS` | 20 | Seconds between checks of the topic for a "status?" message (0 = off). See below. |
+
+**Asking for status:** post `status?` to the topic (type it into the topic in the ntfy app). The
+board polls the topic every `NTFYCMDS` seconds and replies with a "*name*: status" notification:
+the supply state, reading and how long it has been in that state, the leads (when not ON),
+active alarms, monitor power and battery, uptime and Wi-Fi signal. `status`, `Status?` and
+`status!` also work. Each request is answered once, and requests more than 15 minutes old (e.g.
+sent while the board was offline) are ignored. Keep `NTFYCMDS` at 10 or more on ntfy.sh, which
+rate-limits requests. `ntfypoll=` in `$STAT` is the last poll's HTTP code (200 = working).
 
 **LOST clears only when the supply is back ON.** A lead falling off in the middle of an outage
 does not count as "restored".

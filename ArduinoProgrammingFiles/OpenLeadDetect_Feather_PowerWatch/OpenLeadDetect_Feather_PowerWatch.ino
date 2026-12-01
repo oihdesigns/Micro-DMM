@@ -12,6 +12,8 @@
  *      plus the LiPo through the MAX17048.
  *
  * Alarms are logged on the device and pushed to ntfy (ntfy.sh or self-hosted).
+ * Posting "status?" to the same topic (from the ntfy app) gets a status reply
+ * within NTFYCMDS seconds (default 20; the board polls the topic).
  * A GUI (powerwatch_gui.py) talks to it over USB serial OR Wi-Fi TCP with the
  * same line protocol.
  *
@@ -215,6 +217,7 @@ struct Config {
   bool  ntfyClear;
   int   remindMin;
   bool  bootNtfy;
+  int   ntfyCmdS;
   // Alarms
   bool  lostEn;   int lostMs;
   bool  openEn;   int openMs;
@@ -320,6 +323,8 @@ QueueHandle_t ntfyQ = nullptr;
 // Shared between the loop task and the ntfy task.
 std::atomic<uint32_t> ntfySent{0}, ntfyFailed{0}, ntfyDropped{0};
 std::atomic<int>      ntfyLastCode{0};
+std::atomic<int>      ntfyPollCode{0};     // last "status?" poll: HTTP code, 0 = never
+std::atomic<bool>     statusRequested{false};  // set by the ntfy task, answered by loop()
 uint32_t          ntfyFailedSeen = 0;
 
 bool     streamOn    = true;
@@ -372,6 +377,8 @@ const ConfigField FIELDS[] = {
     "Repeat an unacknowledged alarm every N minutes (0 = never). !ACK stops it" },
   { "BOOTNTFY",  "Notify",  FT_BOOL,   &cfg.bootNtfy, 0, 1,
     "Notify when the monitor starts (catches unexpected restarts)" },
+  { "NTFYCMDS",  "Notify",  FT_INT,    &cfg.ntfyCmdS, 0, 3600,
+    "Check the topic every N seconds for a \"status?\" message and reply with the status (0 = off). Keep it 10+ on ntfy.sh (rate limit)" },
 
   { "LOSTEN",    "Alarms",  FT_BOOL,   &cfg.lostEn,   0, 1,
     "Alarm when the supply drops to 0 V with the leads still connected" },
@@ -562,6 +569,7 @@ void setDefaults() {
   cfg.ntfyClear = true;
   cfg.remindMin = 0;
   cfg.bootNtfy  = true;
+  cfg.ntfyCmdS  = 20;
   cfg.lostEn    = true;   cfg.lostMs = 2000;
   cfg.openEn    = true;   cfg.openMs = 5000;
   cfg.vLow      = 0.0f;   cfg.vHigh  = 0.0f;  cfg.limHyst = 0.5f;  cfg.limMs = 2000;
@@ -868,11 +876,121 @@ int ntfyPost(const NtfyMsg& m) {
   return code;
 }
 
+// "<NTFYURL>/<NTFYTOPIC>" with any trailing '/' on the server removed.
+void ntfyTopicUrl(char* out, size_t n) {
+  char base[sizeof(cfg.ntfyUrl)];
+  strlcpy(base, cfg.ntfyUrl, sizeof(base));
+  size_t bl = strlen(base);
+  while (bl && base[bl - 1] == '/') base[--bl] = '\0';
+  snprintf(out, n, "%s/%s", base, cfg.ntfyTopic);
+}
+
+// Copies the string value of "key" from one ntfy JSON line. Escapes are
+// reduced to the escaped character, which is plenty for matching "status?".
+bool jsonStr(const char* line, const char* key, char* out, size_t n) {
+  char pat[24];
+  snprintf(pat, sizeof(pat), "\"%s\":\"", key);
+  const char* p = strstr(line, pat);
+  if (!p) return false;
+  p += strlen(pat);
+  size_t i = 0;
+  while (*p && *p != '"') {
+    if (*p == '\\' && p[1]) p++;
+    if (i + 1 < n) out[i++] = *p;
+    p++;
+  }
+  out[i] = '\0';
+  return *p == '"';
+}
+
+// "status?", "Status", " status! " ... all count.
+bool isStatusRequest(const char* msg) {
+  char t[16];
+  size_t i = 0;
+  while (*msg == ' ' || *msg == '\n') msg++;
+  while (*msg && i + 1 < sizeof(t)) t[i++] = tolower((unsigned char)*msg++);
+  if (*msg) return false;                        // longer than any match
+  while (i && strchr(" \n?!.", t[i - 1])) i--;
+  t[i] = '\0';
+  return !strcmp(t, "status");
+}
+
+// Reads the messages posted to the topic since the last good poll (ntfy's
+// poll=1 returns its cache and closes) and flags any "status?" for loop().
+// The windows overlap a little so nothing falls between polls; answered ids
+// are remembered so an overlap never answers twice.
+void ntfyPollCommands() {
+  static char     seen[8][16];
+  static int      seenNext = 0;
+  static uint32_t lastOkMs = 0;
+
+  // Since the last good poll plus a margin; at boot one interval back. Capped
+  // so a long outage doesn't answer requests that are hours old.
+  uint32_t spanS = lastOkMs ? (millis() - lastOkMs) / 1000 : (uint32_t)cfg.ntfyCmdS;
+  spanS = min<uint32_t>(spanS + 15, 900);
+
+  char topicUrl[sizeof(NtfyMsg::url)], url[sizeof(topicUrl) + 32];
+  char token[sizeof(cfg.ntfyToken)];
+  ntfyTopicUrl(topicUrl, sizeof(topicUrl));
+  snprintf(url, sizeof(url), "%s/json?poll=1&since=%lus", topicUrl, (unsigned long)spanS);
+  strlcpy(token, cfg.ntfyToken, sizeof(token));
+
+  HTTPClient http;
+  WiFiClientSecure tls;
+  WiFiClient plain;
+  bool ok;
+  if (strncasecmp(url, "https://", 8) == 0) { tls.setInsecure(); ok = http.begin(tls, url); }
+  else ok = http.begin(plain, url);
+  if (!ok) { ntfyPollCode = -100; return; }
+  http.setConnectTimeout(6000);
+  http.setTimeout(8000);
+  if (token[0]) http.addHeader("Authorization", String("Bearer ") + token);
+  int code = http.GET();
+  ntfyPollCode = code;
+  if (code != 200) { http.end(); return; }
+  String body = http.getString();
+  http.end();
+  lastOkMs = millis();
+
+  // One JSON object per line.
+  int start = 0;
+  while (start < (int)body.length()) {
+    int end = body.indexOf('\n', start);
+    if (end < 0) end = body.length();
+    String line = body.substring(start, end);
+    start = end + 1;
+    char ev[16], id[16], msg[64];
+    if (!jsonStr(line.c_str(), "event", ev, sizeof(ev)) || strcmp(ev, "message")) continue;
+    if (!jsonStr(line.c_str(), "message", msg, sizeof(msg)) || !isStatusRequest(msg)) continue;
+    if (!jsonStr(line.c_str(), "id", id, sizeof(id))) continue;
+    bool dup = false;
+    for (auto& s : seen) if (!strcmp(s, id)) dup = true;
+    if (dup) continue;
+    strlcpy(seen[seenNext], id, sizeof(seen[0]));
+    seenNext = (seenNext + 1) % 8;
+    statusRequested = true;
+  }
+}
+
 void ntfyTask(void*) {
   NtfyMsg m;
   uint32_t backoff = 0;
+  uint32_t nextPollMs = millis() + 10000;
   for (;;) {
-    if (xQueuePeek(ntfyQ, &m, portMAX_DELAY) != pdTRUE) continue;
+    // Poll for "status?" when due. Posts and polls share this task, so only one
+    // TLS connection is ever open.
+    bool pollOn = cfg.ntfyCmdS > 0 && cfg.ntfyTopic[0];
+    uint32_t periodMs = (uint32_t)max(cfg.ntfyCmdS, 5) * 1000UL;
+    int32_t left = (int32_t)(nextPollMs - millis());
+    if (left > (int32_t)periodMs) { nextPollMs = millis() + periodMs; left = periodMs; }  // NTFYCMDS lowered
+    if (pollOn && left <= 0) {
+      if (WiFi.status() == WL_CONNECTED) ntfyPollCommands();
+      nextPollMs = millis() + periodMs;
+      left = periodMs;
+    }
+    // Wait for a post, waking for the next poll (and every 5 s to see setting changes).
+    uint32_t waitMs = pollOn ? min<uint32_t>((uint32_t)max<int32_t>(left, 0), 5000) : 5000;
+    if (xQueuePeek(ntfyQ, &m, pdMS_TO_TICKS(waitMs)) != pdTRUE) continue;
     if (WiFi.status() != WL_CONNECTED) { vTaskDelay(pdMS_TO_TICKS(2000)); continue; }
     int code = ntfyPost(m);
     ntfyLastCode = code;
@@ -898,11 +1016,7 @@ bool notify(uint8_t prio, const char* tags, const char* title, const char* body)
   if (!cfg.ntfyTopic[0] || !ntfyQ) return false;
   static NtfyMsg m;
   memset(&m, 0, sizeof(m));
-  char base[sizeof(cfg.ntfyUrl)];
-  strlcpy(base, cfg.ntfyUrl, sizeof(base));
-  size_t bl = strlen(base);
-  while (bl && base[bl - 1] == '/') base[--bl] = '\0';
-  snprintf(m.url, sizeof(m.url), "%s/%s", base, cfg.ntfyTopic);
+  ntfyTopicUrl(m.url, sizeof(m.url));
   strlcpy(m.token, cfg.ntfyToken, sizeof(m.token));
   strlcpy(m.title, title, sizeof(m.title));
   strlcpy(m.tags, tags, sizeof(m.tags));
@@ -1337,7 +1451,7 @@ void sendStatus() {
   sendf("$STAT,fw=%s,name=%s,up=%lu,time=%lu,sup=%s,since=%lu,kind=%s,v=%.3f,sv=%.3f,"
         "mean=%.3f,rms=%.3f,peak=%.3f,n=%d,gain=%u,ovr=%d,bridge=%.4f,bavg=%.4f,conf=%d,"
         "rlabel=%s,cycles=%lu,usb=%s,vbus=%.2f,batt=%.0f,bv=%.3f,wifi=%s,ip=%s,rssi=%d,"
-        "host=%s,port=%d,ntp=%d,alarms=%s,ntfy=%d,ntfyq=%d,ntfyok=%lu,ntfyfail=%lu,ntfycode=%d",
+        "host=%s,port=%d,ntp=%d,alarms=%s,ntfy=%d,ntfyq=%d,ntfyok=%lu,ntfyfail=%lu,ntfycode=%d,ntfypoll=%d",
         FW_VERSION, cfg.name,
         (unsigned long)((millis() - bootMs) / 1000), (unsigned long)epochNow(),
         stateName(supState), (unsigned long)((millis() - supSinceMs) / 1000),
@@ -1349,7 +1463,8 @@ void sendStatus() {
         wifi, ip, wifiUp ? (int)WiFi.RSSI() : 0, hostName, cfg.tcpPort,
         epochNow() ? 1 : 0, al, cfg.ntfyTopic[0] ? 1 : 0,
         ntfyQ ? (int)uxQueueMessagesWaiting(ntfyQ) : 0,
-        (unsigned long)ntfySent, (unsigned long)ntfyFailed, (int)ntfyLastCode);
+        (unsigned long)ntfySent, (unsigned long)ntfyFailed, (int)ntfyLastCode,
+        (int)ntfyPollCode);
 }
 
 // ==================================================================
@@ -1470,6 +1585,33 @@ void sendTestNotification() {
            usbState < 0 ? "not sensed" : (usbState ? "USB" : "BATTERY"), bt);
   if (!notify(3, "test_tube", title, body)) sendLine("$ERR,ntfy topic not set (NTFYTOPIC)");
   else sendLine("$OK,NTFYTEST");
+}
+
+// Reply to a "status?" posted to the ntfy topic (see ntfyPollCommands()).
+void sendStatusReply() {
+  char title[96], body[360], ts[40], dur[24], up[24], bt[32], al[120] = "", leads[64] = "";
+  fmtTime(epochNow(), ts, sizeof(ts));
+  fmtDur((millis() - supSinceMs) / 1000, dur, sizeof(dur));
+  fmtDur((millis() - bootMs) / 1000, up, sizeof(up));
+  battText(bt, sizeof(bt));
+  for (int i = 0; i < AL_COUNT; i++) {
+    if (!alarms[i].active) continue;
+    if (al[0]) strlcat(al, ", ", sizeof(al));
+    strlcat(al, alarmTitle(i), sizeof(al));
+  }
+  // The bridge only runs at 0 V, so its reading means nothing while the supply is on.
+  if (supState != SUP_PRESENT)
+    snprintf(leads, sizeof(leads), " Leads %s (bridge %.2f V).", bridgeLabel(bridgeAvg), bridgeAvg);
+  snprintf(title, sizeof(title), "%s: status", cfg.name);
+  snprintf(body, sizeof(body),
+           "%s %.1f %s%s for %s.%s Alarms: %s. Monitor power: %s, battery %s. "
+           "Up %s, Wi-Fi %d dBm. As of %s.",
+           stateLabel(supState), lastValue, kindUnit(lastKind),
+           lastWin.overRange ? " (over range)" : "", dur, leads, al[0] ? al : "none",
+           usbState < 0 ? "not sensed" : (usbState ? "USB" : "BATTERY"), bt,
+           up, wifiUp ? (int)WiFi.RSSI() : 0, ts);
+  notify(3, activeAlarmCount() ? "clipboard,warning" : "clipboard", title, body);
+  sendLine("ntfy: answered a \"status?\" request");
 }
 
 void handleLine(char* line) {
@@ -1797,6 +1939,8 @@ void loop() {
              resetName(bootReason), ts, stateLabel(supState));
     notify(2, "arrow_forward", title, body);
   }
+
+  if (statusRequested.exchange(false)) sendStatusReply();
 
   // Log the first failure of a run only: during an internet outage the
   // sender retries every minute and would otherwise fill the log.
