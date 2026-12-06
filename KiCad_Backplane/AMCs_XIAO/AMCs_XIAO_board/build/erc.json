@@ -1,0 +1,51 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-05T19:42:58",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.99.0",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/4a1396be-7c37-5042-9da4-286c6e82978b",
+            "violations": []
+        },
+        {
+            "path": "/Analog front end/",
+            "uuid_path": "/4a1396be-7c37-5042-9da4-286c6e82978b/097cafae-da7b-5e3f-83a8-ce977bcd7d48",
+            "violations": []
+        },
+        {
+            "path": "/Power/",
+            "uuid_path": "/4a1396be-7c37-5042-9da4-286c6e82978b/1b3a6ab1-419f-511c-a12e-3428011efa28",
+            "violations": []
+        },
+        {
+            "path": "/MCU and interfaces/",
+            "uuid_path": "/4a1396be-7c37-5042-9da4-286c6e82978b/d71b41e5-b96d-5751-b501-ad612bcdbea8",
+            "violations": []
+        }
+    ],
+    "source": "AMCs_XIAO_board.kicad_sch"
+}

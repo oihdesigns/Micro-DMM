@@ -1,0 +1,239 @@
+C1 | 100nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | C0603C104K5RACAUTO | {}
+C2 | 1uF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | CGA3E1X7R1E105K080AC | {}
+C3 | 1nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | C0603C102K5RACTU | {}
+C4 | 100nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | C0603C104K5RACAUTO | {}
+C5 | 100nF | Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder | CGA5L2NP01H104J160AA | {}
+C6 | 1nF | Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder | 12065C102KAT2A | {}
+C7 | 1uF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | CGA3E1X7R1E105K080AC | {}
+C8 | 1nF | Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder | 12065C102KAT2A | {}
+C9 | 1uF | Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder | 12063C105KAT2A | {}
+C10 | 10nF | Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder | C0805X103JCRAC3316 | {}
+C11 | 10nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | C0603C104K5RACAUTO | {}
+C12 | 1nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | C0603C102K5RACTU | {}
+C13 | 100nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | C0603C104K5RACAUTO | {}
+C14 | 100nF | Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder | CGA5L2NP01H104J160AA | {}
+C15 | 1nF | Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder | 12065C102KAT2A | {}
+C16 | 100nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | C0603C104K5RACAUTO | {}
+C17 | 1nF | Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder | 12065C102KAT2A | {}
+C18 | 1uF | Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder | 12063C105KAT2A | {}
+C19 | 1nF | Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder | 12065C102KAT2A | {}
+C20 | 100nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | C0603C104K5RACAUTO | {}
+C21 | 10nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | C0603C104K5RACAUTO | {}
+C22 | 1uF | Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder | 12063C105KAT2A | {}
+C23 | 10nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | C0603C104K5RACAUTO | {}
+C24 | 100nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | C0603C104K5RACAUTO | {}
+C25 | 10nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | C0603C104K5RACAUTO | {}
+C26 | 10nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | C0603C104K5RACAUTO | {}
+C27 | 100nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | C0603C104K5RACAUTO | {}
+C28 | 10nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | C0603C104K5RACAUTO | {}
+C29 | 10nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | C0603C104K5RACAUTO | {}
+C30 | 100nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | C0603C104K5RACAUTO | {}
+C31 | 10nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | C0603C104K5RACAUTO | {}
+C32 | 1uF | Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder | 12063C105KAT2A | {}
+C48 | 100nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | CC0603KRX7R9BB104 | {'LCSC': 'C14663'}
+C49 | 100nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | CC0603KRX7R9BB104 | {'LCSC': 'C14663'}
+FB1 | FerriteBead_Small | Inductor_SMD:L_0402_1005Metric_Pad0.77x0.64mm_HandSolder | 74269244182 | {}
+FB2 | FerriteBead_Small | Inductor_SMD:L_0402_1005Metric_Pad0.77x0.64mm_HandSolder | 74269244182 | {}
+FB3 | FerriteBead_Small | Inductor_SMD:L_0402_1005Metric_Pad0.77x0.64mm_HandSolder | 74269244182 | {}
+FB4 | FerriteBead_Small | Inductor_SMD:L_0402_1005Metric_Pad0.77x0.64mm_HandSolder | 74269244182 | {}
+FB5 | FerriteBead_Small | Inductor_SMD:L_0402_1005Metric_Pad0.77x0.64mm_HandSolder | 74269244182 | {}
+FB6 | FerriteBead_Small | Inductor_SMD:L_0402_1005Metric_Pad0.77x0.64mm_HandSolder | 74269244182 | {}
+FB9 | 0R (FB opt.) | Inductor_SMD:L_0603_1608Metric_Pad1.05x0.95mm_HandSolder | 0603WAF0000T5E | {'LCSC': 'C21189'}
+FB10 | 0R (FB opt.) | Inductor_SMD:L_0603_1608Metric_Pad1.05x0.95mm_HandSolder | 0603WAF0000T5E | {'LCSC': 'C21189'}
+FB11 | 0R (FB opt.) | Inductor_SMD:L_0603_1608Metric_Pad1.05x0.95mm_HandSolder | 0603WAF0000T5E | {'LCSC': 'C21189'}
+FB12 | 0R (FB opt.) | Inductor_SMD:L_0603_1608Metric_Pad1.05x0.95mm_HandSolder | 0603WAF0000T5E | {'LCSC': 'C21189'}
+H1 | MountingHole | MountingHole:MountingHole_2.2mm_M2_DIN965_Pad_TopBottom |  | {}
+H2 | MountingHole | MountingHole:MountingHole_2.2mm_M2_DIN965_Pad_TopBottom |  | {}
+H3 | MountingHole | MountingHole:MountingHole_2.2mm_M2_DIN965_Pad_TopBottom |  | {}
+H4 | MountingHole | MountingHole:MountingHole_2.2mm_M2_DIN965_Pad_TopBottom |  | {}
+J1 | Screw_Terminal_01x02 | TerminalBlock_RND:TerminalBlock_RND_205-00232_1x02_P5.08mm_Horizontal | TBJ05-02-1-G-G  | {}
+J2 | Screw_Terminal_01x08 | Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical |  | {}
+J3 | Conn_01x04_MountingPin | Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal |  | {}
+J6 | Screw_Terminal_01x02 | TerminalBlock_RND:TerminalBlock_RND_205-00232_1x02_P5.08mm_Horizontal | TBJ05-02-1-G-G  | {}
+R1 | 47k | Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder | AA0805FR-0747KL  | {}
+R2 | 47k | Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder | AA0805FR-0747KL  | {}
+R3 | 100 | Resistor_SMD:R_0805_2012Metric |  | {}
+R4 | 100 | Resistor_SMD:R_0805_2012Metric |  | {}
+R5 | 100 | Resistor_SMD:R_0805_2012Metric |  | {}
+R6 | 100 | Resistor_SMD:R_0805_2012Metric |  | {}
+R7 | 0 | Resistor_SMD:R_0805_2012Metric |  | {}
+R8 | 4.7k | Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder | 560112120002 | {}
+R9 | 4.7k | Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder | 560112120002 | {}
+R10 | 0 | Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder | 0805W8F0000T5E | {}
+R11 | 100 | Resistor_SMD:R_0805_2012Metric |  | {}
+R12 | 100 | Resistor_SMD:R_0805_2012Metric |  | {}
+R13 | 100 | Resistor_SMD:R_0805_2012Metric |  | {}
+R14 | 100 | Resistor_SMD:R_0805_2012Metric |  | {}
+R15 | 0 | Resistor_SMD:R_0805_2012Metric |  | {}
+R18 | 0 | Resistor_SMD:R_0805_2012Metric |  | {}
+R32 | 0 | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603WAF0000T5E | {'LCSC': 'C21189'}
+R33 | 0 | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603WAF0000T5E | {'LCSC': 'C21189'}
+R34 | 0 | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603WAF0000T5E | {'LCSC': 'C21189'}
+R35 | 0 | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603WAF0000T5E | {'LCSC': 'C21189'}
+R36 | 0 | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603WAF0000T5E | {'LCSC': 'C21189'}
+R37 | 0 | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603WAF0000T5E | {'LCSC': 'C21189'}
+Ri2 | 10 | Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder | CRT0805ABY-10R0ELF  | {}
+Ri3 | Shunt | Resistor_SMD:R_2010_5025Metric_Pad1.40x2.65mm_HandSolder | TLRP2H20WR010FTE | {}
+Ri4 | 10 | Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder | CRT0805ABY-10R0ELF  | {}
+Rv1 | 499K | Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder | ERA-6AED4993V  | {}
+Rv2 | 499K | Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder | ERA-6AED4993V  | {}
+Rv3 | 4.7k | Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder | 560112120002 | {}
+TP18 | OutP_v | TestPoint:TestPoint_Pad_D1.5mm |  | {}
+TP19 | OutN_v | TestPoint:TestPoint_Pad_D1.5mm |  | {}
+TP20 | OutP_I | TestPoint:TestPoint_Pad_D1.5mm |  | {}
+TP21 | OutN_I | TestPoint:TestPoint_Pad_D1.5mm |  | {}
+U1 | ADS1115IDGS | Package_SO:TSSOP-10_3x3mm_P0.5mm |  | {}
+U2 | ADS1115IDGS | Package_SO:TSSOP-10_3x3mm_P0.5mm |  | {}
+Ui1 | AMC3301DWER | Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm | AMC3301DWER  | {}
+Uv1 | AMC3330QDWERQ1 | Package_SO:SOIC-16W_7.5x10.3mm_P1.27mm | AMC3330 | {}
+C33 | 10uF | Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder | CL21A106KAYNNNE | {'LCSC': 'C15850'}
+C34 | 100nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | CC0603KRX7R9BB104 | {'LCSC': 'C14663'}
+C35 | 1uF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | CL10A105KB8NNNC | {'LCSC': 'C15849'}
+C36 | 1uF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | CL10A105KB8NNNC | {'LCSC': 'C15849'}
+C37 | 1uF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | CL10A105KB8NNNC | {'LCSC': 'C15849'}
+C38 | 10uF | Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder | CL21A106KAYNNNE | {'LCSC': 'C15850'}
+C39 | 1uF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | CL10A105KB8NNNC | {'LCSC': 'C15849'}
+C40 | 10uF | Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder | CL21A106KAYNNNE | {'LCSC': 'C15850'}
+C41 | 1uF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | CL10A105KB8NNNC | {'LCSC': 'C15849'}
+C42 | 1uF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | CL10A105KB8NNNC | {'LCSC': 'C15849'}
+C43 | 1nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | CL10B102KB8NNNC | {'LCSC': 'C1588'}
+C44 | 100nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | CC0603KRX7R9BB104 | {'LCSC': 'C14663'}
+C45 | 1nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | CL10B102KB8NNNC | {'LCSC': 'C1588'}
+C46 | 100nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | CC0603KRX7R9BB104 | {'LCSC': 'C14663'}
+D1 | SS34 | Diode_SMD:D_SMA_Handsoldering | SS34 | {'LCSC': 'C8678'}
+FB7 | 0R (FB opt.) | Inductor_SMD:L_0603_1608Metric_Pad1.05x0.95mm_HandSolder | 0603WAF0000T5E | {'LCSC': 'C21189'}
+FB8 | 0R (FB opt.) | Inductor_SMD:L_0603_1608Metric_Pad1.05x0.95mm_HandSolder | 0603WAF0000T5E | {'LCSC': 'C21189'}
+J4 | PWR IN | Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical | B-2100S04P-A110 | {'LCSC': 'C124378'}
+JP1 | INST PWR SEL | Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical | TSW-103-07-G-D (or any 2x3 2.54 mm) | {}
+JP2 | V ON | Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical |  | {}
+JP3 | I ON | Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical |  | {}
+R19 | 10k | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603WAF1002T5E | {'LCSC': 'C25804'}
+R20 | 4.7k | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603WAF4701T5E | {'LCSC': 'C23162'}
+R21 | 4.7k | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603WAF4701T5E | {'LCSC': 'C23162'}
+TP1 | 5V_SYS | TestPoint:TestPoint_Pad_D1.5mm |  | {}
+TP2 | 3V3_ADC | TestPoint:TestPoint_Pad_D1.5mm |  | {}
+TP3 | 3V3_AMP | TestPoint:TestPoint_Pad_D1.5mm |  | {}
+TP4 | 3V3_AMP_V_SW | TestPoint:TestPoint_Pad_D1.5mm |  | {}
+TP5 | 3V3_AMP_I_SW | TestPoint:TestPoint_Pad_D1.5mm |  | {}
+TP6 | EXT_3V3 | TestPoint:TestPoint_Pad_D1.5mm |  | {}
+TP7 | GND | TestPoint:TestPoint_Pad_D1.5mm |  | {}
+TP8 | GND | TestPoint:TestPoint_Pad_D1.5mm |  | {}
+U3 | TPS7A2033PDBVR | Package_TO_SOT_SMD:SOT-23-5 | TPS7A2033PDBVR | {'LCSC': 'C2862740'}
+U4 | TPS7A2033PDBVR | Package_TO_SOT_SMD:SOT-23-5 | TPS7A2033PDBVR | {'LCSC': 'C2862740'}
+U5 | LM66100DCK | Package_TO_SOT_SMD:SOT-363_SC-70-6 | LM66100DCKR | {'LCSC': 'C2869734'}
+U6 | TPS22918DBVR | Package_TO_SOT_SMD:SOT-23-6 | TPS22918DBVR | {'LCSC': 'C131941'}
+U7 | TPS22918DBVR | Package_TO_SOT_SMD:SOT-23-6 | TPS22918DBVR | {'LCSC': 'C131941'}
+C47 | 100nF | Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder | CC0603KRX7R9BB104 | {'LCSC': 'C14663'}
+J5 | UART 3V3 | Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical | B-2100S04P-A110 | {'LCSC': 'C124378'}
+J7 | MISC | Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical | TSW-108-07-G-S (or any 1x8 2.54 mm) | {}
+JP4 | MCU<->I2C | Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm |  | {}
+JP5 | I2C PU | Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm |  | {}
+JP6 | I2C VCC | Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm_NumberLabels |  | {}
+JP7 | UART VCC | Jumper:SolderJumper-3_P1.3mm_Open_RoundedPad1.0x1.5mm_NumberLabels |  | {}
+Q1 | BSS138 | Package_TO_SOT_SMD:SOT-23 | BSS138 | {'LCSC': 'C52895'}
+Q2 | BSS138 | Package_TO_SOT_SMD:SOT-23 | BSS138 | {'LCSC': 'C52895'}
+R22 | 1k | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603WAF1001T5E | {'LCSC': 'C21190'}
+R23 | 1k | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603WAF1001T5E | {'LCSC': 'C21190'}
+R24 | 1k | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603WAF1001T5E | {'LCSC': 'C21190'}
+R25 | 1k | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603WAF1001T5E | {'LCSC': 'C21190'}
+R26 | 1k | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603WAF1001T5E | {'LCSC': 'C21190'}
+R27 | 10k | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603WAF1002T5E | {'LCSC': 'C25804'}
+R28 | 10k | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603WAF1002T5E | {'LCSC': 'C25804'}
+R29 | 10k | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603WAF1002T5E | {'LCSC': 'C25804'}
+R30 | 10k | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603WAF1002T5E | {'LCSC': 'C25804'}
+R31 | 100k | Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder | 0603WAF1003T5E | {'LCSC': 'C25803'}
+TP9 | 3V3_MCU | TestPoint:TestPoint_Pad_D1.5mm |  | {}
+TP10 | SDA | TestPoint:TestPoint_Pad_D1.5mm |  | {}
+TP11 | SCL | TestPoint:TestPoint_Pad_D1.5mm |  | {}
+TP12 | UART_TX | TestPoint:TestPoint_Pad_D1.5mm |  | {}
+TP13 | UART_RX | TestPoint:TestPoint_Pad_D1.5mm |  | {}
+TP14 | ALERT_V | TestPoint:TestPoint_Pad_D1.5mm |  | {}
+TP15 | ALERT_I | TestPoint:TestPoint_Pad_D1.5mm |  | {}
+TP16 | DIAG_V | TestPoint:TestPoint_Pad_D1.5mm |  | {}
+TP17 | DIAG_I | TestPoint:TestPoint_Pad_D1.5mm |  | {}
+U8 | XIAO ESP32-S3 (socketed) | AMCs_XIAO:XIAO-DIP-Socketed | 113991114 (XIAO ESP32S3) | {}
+
+/Analog front end/ADDR_I : R18.1() R35.1() R36.1() R37.1() U2.1(ADDR_1)
+/Analog front end/ADDR_V : R10.1() R32.1() R33.1() R34.1() U1.1(ADDR_1)
+/Analog front end/OutN_I : J2.8(Pin_8_8) R14.1() R6.1() TP21.1(1_1) Ui1.10(OUTN_10)
+/Analog front end/OutN_v : J2.6(Pin_6_6) R12.1() R4.1() TP19.1(1_1) Uv1.10(OUTN_10)
+/Analog front end/OutP_I : J2.7(Pin_7_7) R13.1() R5.1() TP20.1(1_1) Ui1.11(OUTP_11)
+/Analog front end/OutP_v : J2.5(Pin_5_5) R11.1() R3.1() TP18.1(1_1) Uv1.11(OUTP_11)
+/Analog front end/VDD_ADC_I : C32.2() C49.1() FB10.2() R18.2() U2.8(VDD_8)
+/Analog front end/VDD_ADC_V : C22.2() C48.1() FB9.2() R32.2() U1.8(VDD_8)
+/Analog front end/VDD_AMC_I : C8.2() C9.2() FB12.2() R1.1() Ui1.12(VDD_12)
+/Analog front end/VDD_AMC_V : C17.2() C18.2() FB11.2() R2.1() Uv1.12(VDD_12)
+/MCU and interfaces/3V3_MCU : C47.1() JP4.1(A_1) JP6.1(A_1) JP7.1(A_1) R27.2() R28.2() R29.2() R30.2() TP9.1(1_1) U8.12(3V3_12)
+/MCU and interfaces/EN_I_MCU : R26.1() U8.10(D9/MISO_10)
+/MCU and interfaces/EN_V_MCU : R25.1() U8.9(D8/SCK_9)
+/MCU and interfaces/I2C_ISO_G : JP4.2(B_2) Q1.1(G_1) Q2.1(G_1) R31.1()
+/MCU and interfaces/RX_MCU : R24.1() U8.8(D7/RX_8)
+/MCU and interfaces/SCL_MCU : Q2.2(S_2) R30.1() U8.6(D5/SCL_6)
+/MCU and interfaces/SDA_MCU : Q1.2(S_2) R29.1() U8.5(D4/SDA_5)
+/MCU and interfaces/TRIG : J7.1(Pin_1_1) R22.2()
+/MCU and interfaces/TRIG_MCU : R22.1() U8.4(D3/A3_4)
+/MCU and interfaces/TX_MCU : R23.1() U8.7(D6/TX_7)
+/MCU and interfaces/UART_RX : J5.2(Pin_2_2) R24.2() TP13.1(1_1)
+/MCU and interfaces/UART_TX : J5.1(Pin_1_1) R23.2() TP12.1(1_1)
+/MCU and interfaces/UART_VCC : J5.4(Pin_4_4) JP7.2(C_2)
+/Power/3V3_AMP : C42.1() JP1.4(Pin_4_4) JP2.2(Pin_2_2) JP3.2(Pin_2_2) TP3.1(1_1) U6.1(VIN_1) U7.1(VIN_1)
+/Power/5V_LDO_ADC : C37.1() FB7.2() U3.1(IN_1) U3.3(EN_3)
+/Power/5V_LDO_AMP : C39.1() FB8.2() U4.1(IN_1) U4.3(EN_3)
+/Power/CT_I : C45.1() U7.4(CT_4)
+/Power/CT_V : C43.1() U6.4(CT_4)
+/Power/EXT_3V3 : C36.1() JP1.5(Pin_5_5) JP1.6(Pin_6_6) R19.2() TP6.1(1_1) U5.6(VOUT_6)
+/Power/LDO_ADC : C38.1() JP1.1(Pin_1_1) U3.5(OUT_5)
+/Power/LDO_AMP : C40.1() JP1.2(Pin_2_2) U4.5(OUT_5)
+/Power/LM_CE : R19.1() U5.3(~{CE}_3)
+3V3_ADC : C41.1() FB10.1() FB9.1() JP1.3(Pin_3_3) JP5.1(A_1) TP2.1(1_1)
+3V3_AMP_I_SW : C46.1() FB12.1() TP5.1(1_1) U7.5(QOD_5) U7.6(VOUT_6)
+3V3_AMP_V_SW : C44.1() FB11.1() TP4.1(1_1) U6.5(QOD_5) U6.6(VOUT_6)
+5V_SYS : C33.1() C34.1() D1.1(K_1) FB7.1() FB8.1() TP1.1(1_1) U8.14(5V/VBUS_14)
+ALERT_I : J7.5(Pin_5_5) R15.2() R28.1() TP15.1(1_1) U8.3(D2/A2_3)
+ALERT_V : J7.4(Pin_4_4) R27.1() R7.2() TP14.1(1_1) U8.2(D1/A1_2)
+AMP_I_EN : J7.3(Pin_3_3) JP3.1(Pin_1_1) R21.1() R26.2() U7.3(ON_3)
+AMP_V_EN : J7.2(Pin_2_2) JP2.1(Pin_1_1) R20.1() R25.2() U6.3(ON_3)
+DIAG_I : J7.7(Pin_7_7) R1.2() TP17.1(1_1) U8.11(D10/MOSI_11) Ui1.14(DIAG_14)
+DIAG_V : J7.6(Pin_6_6) R2.2() TP16.1(1_1) U8.1(D0/A0_1) Uv1.14(DIAG_14)
+EXT_3V3_IN : C35.1() J4.3(Pin_3_3) JP6.3(B_3) U5.1(VIN_1)
+EXT_5V_IN : D1.2(A_2) J4.1(Pin_1_1) JP7.3(B_3)
+GND : C11.2() C16.1() C17.1() C18.1() C21.1() C22.1() C23.2() C25.1() C26.2() C28.1() C29.2() C31.1() C32.1() C33.2() C34.2() C35.2() C36.2() C37.2() C38.2() C39.2() C4.1() C40.2() C41.2() C42.2() C43.2() C44.2() C45.2() C46.2() C47.2() C48.2() C49.2() C8.1() C9.1() J2.2(Pin_2_2) J3.1(Pin_1_1) J3.MP(MountPin_MP) J4.2(Pin_2_2) J4.4(Pin_4_4) J5.3(Pin_3_3) J7.8(Pin_8_8) R10.2() R20.2() R21.2() R31.2() R35.2() TP7.1(1_1) TP8.1(1_1) U1.3(GND_3) U2.3(GND_3) U3.2(GND_2) U4.2(GND_2) U5.2(GND_2) U5.5(ST_5) U6.2(GND_2) U7.2(GND_2) U8.13(GND_13) Ui1.15(DCDC_GND_15) Ui1.9(GND_9) Uv1.15(DCDC_GND_15) Uv1.9(GND_9)
+I2C_PU : JP5.2(B_2) R8.1() R9.1()
+I2C_VCC : J2.1(Pin_1_1) J3.2(Pin_2_2) JP6.2(C_2)
+Net-(FB1-Pad2) : FB1.2() Ri2.1()
+Net-(FB2-Pad2) : FB2.2() Ri4.1()
+Net-(FB4-Pad1) : FB4.1() Rv1.2() Rv3.1()
+Net-(FB5-Pad1) : FB5.1() FB6.1() Rv2.1() Rv3.2()
+Net-(J1-Pin_1) : FB1.1() J1.1(Pin_1_1) Ri3.2()
+Net-(J1-Pin_2) : FB2.1() FB3.1() J1.2(Pin_2_2) Ri3.1()
+Net-(J6-Pin_1) : J6.1(Pin_1_1) Rv1.1()
+Net-(J6-Pin_2) : J6.2(Pin_2_2) Rv2.2()
+Net-(U1-AIN0) : C11.1() C20.2() R3.2() U1.4(AIN0_4)
+Net-(U1-AIN1) : C20.1() C21.2() R4.2() U1.5(AIN1_5)
+Net-(U1-AIN2) : C23.1() C24.2() R5.2() U1.6(AIN2_6)
+Net-(U1-AIN3) : C24.1() C25.2() R6.2() U1.7(AIN3_7)
+Net-(U1-ALERT{slash}RDY) : R7.1() U1.2(ALERT/RDY_2)
+Net-(U2-AIN0) : C26.1() C27.2() R11.2() U2.4(AIN0_4)
+Net-(U2-AIN1) : C27.1() C28.2() R12.2() U2.5(AIN1_5)
+Net-(U2-AIN2) : C29.1() C30.2() R13.2() U2.6(AIN2_6)
+Net-(U2-AIN3) : C30.1() C31.2() R14.2() U2.7(AIN3_7)
+Net-(U2-ALERT{slash}RDY) : R15.1() U2.2(ALERT/RDY_2)
+Net-(Ui1-DCDC_HGND) : C1.1() C2.1() C3.1() C5.1() C6.1() FB3.2() Ui1.2(DCDC_HGND_2) Ui1.8(HGND_8)
+Net-(Ui1-DCDC_IN) : C4.2() Ui1.13(LDO_OUT_13) Ui1.16(DCDC_IN_16)
+Net-(Ui1-DCDC_OUT) : C1.2() C2.2() C3.2() Ui1.1(DCDC_OUT_1) Ui1.3(HLDO_IN_3)
+Net-(Ui1-HLDO_OUT) : C5.2() C6.2() Ui1.5(HLDO_OUT_5)
+Net-(Ui1-INN) : C10.1() Ri4.2() Ui1.7(INN_7)
+Net-(Ui1-INP) : C10.2() Ri2.2() Ui1.6(INP_6)
+Net-(Uv1-DCDC_HGND) : C12.1() C13.1() C14.1() C15.1() C7.1() FB6.2() Uv1.2(DCDC_HGND_2) Uv1.8(HGND_8)
+Net-(Uv1-DCDC_IN) : C16.2() Uv1.13(LDO_OUT_13) Uv1.16(DCDC_IN_16)
+Net-(Uv1-DCDC_OUT) : C12.2() C13.2() C7.2() Uv1.1(DCDC_OUT_1) Uv1.3(HLDO_IN_3)
+Net-(Uv1-HLDO_OUT) : C14.2() C15.2() Uv1.5(HLDO_OUT_5)
+Net-(Uv1-INN) : C19.1() FB5.2() Uv1.7(INN_7)
+Net-(Uv1-INP) : C19.2() FB4.2() Uv1.6(INP_6)
+SCL : J2.3(Pin_3_3) J3.4(Pin_4_4) Q2.3(D_3) R34.2() R37.2() R8.2() TP11.1(1_1) U1.10(SCL_10) U2.10(SCL_10)
+SDA : J2.4(Pin_4_4) J3.3(Pin_3_3) Q1.3(D_3) R33.2() R36.2() R9.2() TP10.1(1_1) U1.9(SDA_9) U2.9(SDA_9)
+unconnected-(U3-NC-Pad4) : U3.4(NC_4)
+unconnected-(U4-NC-Pad4) : U4.4(NC_4)
+unconnected-(U5-NC-Pad4) : U5.4(NC_4)
+unconnected-(Ui1-NC-Pad4) : Ui1.4(NC_4)
+unconnected-(Uv1-NC-Pad4) : Uv1.4(NC_4)

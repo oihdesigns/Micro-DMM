@@ -660,7 +660,7 @@
         "uuid": "e44e921c-165a-460b-bf6d-4326faaaad22"
       }
     ],
-    "used_designators": "Rs1-14,Uv1,C1-25,Ui1,Cs1-6,RN1-4,FB1-6,R1-11,J1-2,J6-12,Ri2-4,Us2-3,H1-6,Rv1-3,U1",
+    "used_designators": "Rs1-14,Uv1,C1-32,Ui1,Cs1-6,RN1-4,FB1-6,R1-22,J1-3,J6-12,Ri2-4,Us2-3,H1-6,Rv1-3,U1-2,#PWR3",
     "variants": []
   },
   "sheets": [

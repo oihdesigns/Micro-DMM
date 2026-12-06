@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "AMCs_XIAO")(type "KiCad")(uri "${KIPRJMOD}/AMCs_XIAO.pretty")(options "")(descr "AMCs_XIAO_board project footprints (XIAO socket)"))
+)

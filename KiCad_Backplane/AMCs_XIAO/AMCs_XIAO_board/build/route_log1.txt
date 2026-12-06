@@ -1,0 +1,78 @@
+/Analog front end/OutP_v           {'connections': 3, 'routed': 3}
+/Analog front end/OutN_v           {'connections': 3, 'routed': 3, 'vias': 4}
+Net-(U1-AIN0)                      {'connections': 3, 'routed': 3}
+Net-(U1-AIN1)                      {'connections': 3, 'routed': 3}
+/Analog front end/OutP_I           {'connections': 3, 'routed': 3, 'vias': 3}
+/Analog front end/OutN_I           {'connections': 3, 'routed': 3, 'vias': 2}
+Net-(U2-AIN2)                      {'connections': 3, 'routed': 3}
+Net-(U2-AIN3)                      {'connections': 3, 'routed': 3}
+/Analog front end/VDD_ADC_V        {'connections': 4, 'routed': 3, 'failed': 1, 'vias': 4}
+/Analog front end/VDD_ADC_I        {'connections': 4, 'routed': 3, 'failed': 1}
+/Analog front end/VDD_AMC_V        {'connections': 4, 'routed': 4, 'vias': 6}
+/Analog front end/VDD_AMC_I        {'connections': 4, 'routed': 4, 'vias': 4}
+/Analog front end/ADDR_V           {'connections': 4, 'routed': 4, 'vias': 2}
+/Analog front end/ADDR_I           {'connections': 4, 'routed': 4, 'vias': 2}
+skip Net-(U1-ALERT/RDY)
+skip Net-(U2-ALERT/RDY)
+EXT_5V_IN                          {'connections': 2, 'routed': 2}
+5V_SYS                             {'connections': 6, 'routed': 6}
+/Power/5V_LDO_ADC                  {'connections': 3, 'routed': 3}
+/Power/5V_LDO_AMP                  {'connections': 3, 'routed': 2, 'failed': 1}
+/Power/LDO_ADC                     {'connections': 2, 'routed': 2, 'vias': 1}
+/Power/LDO_AMP                     {'connections': 2, 'routed': 2, 'vias': 1}
+EXT_3V3_IN                         {'connections': 3, 'routed': 3, 'vias': 3}
+/Power/EXT_3V3                     {'connections': 5, 'routed': 5, 'vias': 5}
+/Power/LM_CE                       {'connections': 1, 'routed': 1}
+3V3_ADC                            {'connections': 5, 'routed': 5, 'vias': 6}
+/Power/3V3_AMP                     {'connections': 6, 'routed': 6, 'vias': 9}
+/Power/CT_V                        {'connections': 1, 'routed': 1}
+/Power/CT_I                        {'connections': 1, 'routed': 1}
+3V3_AMP_V_SW                       {'connections': 4, 'routed': 4, 'vias': 6}
+3V3_AMP_I_SW                       {'connections': 4, 'routed': 4, 'vias': 6}
+SDA                                {'connections': 8, 'routed': 8, 'vias': 7}
+SCL                                {'connections': 8, 'routed': 8, 'vias': 8}
+I2C_PU                             {'connections': 2, 'routed': 2, 'vias': 2}
+I2C_VCC                            {'connections': 2, 'routed': 2, 'vias': 3}
+/MCU and interfaces/I2C_ISO_G      {'connections': 3, 'routed': 3}
+/MCU and interfaces/SDA_MCU        {'connections': 2, 'routed': 2, 'vias': 2}
+/MCU and interfaces/SCL_MCU        {'connections': 2, 'routed': 2, 'vias': 4}
+/MCU and interfaces/3V3_MCU        {'connections': 9, 'routed': 9, 'vias': 6}
+AMP_V_EN                           {'connections': 4, 'routed': 4, 'vias': 4}
+AMP_I_EN                           {'connections': 4, 'routed': 4, 'vias': 6}
+/MCU and interfaces/EN_V_MCU       {'connections': 1, 'routed': 1}
+/MCU and interfaces/EN_I_MCU       {'connections': 1, 'routed': 1, 'vias': 2}
+ALERT_V                            {'connections': 4, 'routed': 4, 'vias': 7}
+ALERT_I                            {'connections': 4, 'routed': 4, 'vias': 12}
+DIAG_V                             {'connections': 2, 'routed': 2, 'vias': 1}
+DIAG_I                             {'connections': 2, 'routed': 2, 'vias': 2}
+/MCU and interfaces/TRIG           {'connections': 1, 'routed': 1, 'vias': 4}
+/MCU and interfaces/TRIG_MCU       {'connections': 1, 'routed': 1, 'vias': 2}
+/MCU and interfaces/UART_TX        {'connections': 2, 'routed': 2, 'vias': 3}
+/MCU and interfaces/UART_RX        {'connections': 2, 'routed': 2, 'vias': 7}
+/MCU and interfaces/TX_MCU         {'connections': 1, 'routed': 1, 'vias': 6}
+/MCU and interfaces/RX_MCU         {'connections': 1, 'failed': 1}
+/MCU and interfaces/UART_VCC       {'connections': 1, 'routed': 1}
+---- retry on B.Cu
+/Analog front end/VDD_ADC_V        {'connections': 1, 'failed': 1}
+/Analog front end/VDD_ADC_I        {'connections': 1, 'failed': 1}
+/Power/5V_LDO_AMP                  {'connections': 1, 'failed': 1}
+/MCU and interfaces/RX_MCU         {'connections': 1, 'failed': 1}
+saved
+FAILED/PARTIAL: {
+"/Analog front end/VDD_ADC_V": {
+"connections": 1,
+"failed": 1
+},
+"/Analog front end/VDD_ADC_I": {
+"connections": 1,
+"failed": 1
+},
+"/Power/5V_LDO_AMP": {
+"connections": 1,
+"failed": 1
+},
+"/MCU and interfaces/RX_MCU": {
+"connections": 1,
+"failed": 1
+}
+}
