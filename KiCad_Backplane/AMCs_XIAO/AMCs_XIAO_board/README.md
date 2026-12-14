@@ -10,10 +10,11 @@ Rev A, Dec 2026. Based on `DualAMCBoard_v2`. The isolated front end is unchanged
 | File | What |
 |---|---|
 | `AMCs_XIAO_board.kicad_pro/.kicad_sch` | Hierarchical schematic: root sheet + `analog.kicad_sch` (v2 front end) + `power.kicad_sch` + `mcu_io.kicad_sch`. **ERC: 0 violations.** |
-| `AMCs_XIAO_board.kicad_pcb` | 4-layer board, 124.4 × 47.1 mm. All parts are placed and the plane layers are set up. **The new parts are not routed yet** (see §5). |
+| `AMCs_XIAO_board.kicad_pcb` | 4-layer board, 124.4 × 47.1 mm. Placed and **fully routed** (finished by hand 2026-12-05/06). **DRC: 0 errors, 0 warnings, 0 unconnected, schematic parity 0** (see §5). |
 | `bom.csv` | BOM with design PN, MPN to order, LCSC number and 1-piece cost. |
 | `build/AMCs_XIAO_board_schematic.pdf` | Schematic PDF. |
-| `tools/` | Generators. `design.py` holds the new parts, `build_sch.py` builds the schematic, `build_pcb.py` builds the placed board, `make_bom.py` builds the BOM. `tools/src/` holds the frozen v2 sources. **Re-running `build_pcb.py` overwrites the board, including any routing.** |
+| `fab/` | JLCPCB order files: Gerber zip, JLC BOM, CPL (`tools/make_jlc.py`). See `fab/README.md`. |
+| `tools/` | Generators. `design.py` holds the new parts, `build_sch.py` builds the schematic, `build_pcb.py` builds the placed board, `make_bom.py` builds the BOM, `silkfix.py` cleans the silkscreen on the routed board. `tools/src/` holds the frozen v2 sources. **Re-running `build_pcb.py` overwrites the board, including any routing.** |
 
 Rebuild:
 
@@ -21,9 +22,12 @@ Rebuild:
 py -3 tools/build_sch.py
 kicad-cli sch export netlist -o build/AMCs_XIAO_board.net AMCs_XIAO_board.kicad_sch
 py -3 tools/build_pcb.py
-kicad-cli sch export bom --fields "Reference,Value,Footprint,PN,Manufacturer,LCSC,QUANTITY,DNP" --group-by "Value,Footprint,PN,DNP" -o build/bom_raw.csv AMCs_XIAO_board.kicad_sch
+kicad-cli sch export bom --fields "Reference,Value,Footprint,PN,Manufacturer,LCSC,QUANTITY,DNP" --labels "Refs,Value,Footprint,PN,Mfr,LCSC,Qty,DNP" --group-by "Value,Footprint,PN,DNP" -o build/bom_raw.csv AMCs_XIAO_board.kicad_sch
 py -3 tools/make_bom.py
 ```
+
+- The board was saved by Backplane KiCad **bp.13.5**. Older runtimes (bp.6) refuse to open it, so run DRC and exports with the bp.13.5 `kicad-cli`.
+- The routed `.kicad_pcb` is now the master copy. Only the BOM steps are safe to re-run.
 
 ---
 
@@ -137,7 +141,18 @@ py -3 tools/make_bom.py
 - **ADCs stay powered:** 3V3_ADC never passes through a switch. While an amp is off, the ADCs, the I2C bus and ALERT/RDY keep working; the ADC simply reads its own input with the AMC outputs at 0 V.
 - **Settling after enable:** the AMC needs its internal isolated DC/DC and modulator to start. Budget at least 1 ms (switch) + the AMC start-up time before trusting data. DIAG goes high, meaning OK, once the high side is up. The firmware should wait for DIAG = high and then discard the first ADC conversion.
 
-## 4. I2C
+## 4. ADC channels and I2C
+
+**One ADC per AMC (no cross-wiring).**
+
+| ADC | Address | Input | Pins | ADS1115 MUX[2:0] (config bits 14:12) |
+|---|---|---|---|---|
+| U1 | 0x48 | Uv1 AMC3330 (voltage) through R3/R4 100 Ω, C20 100 nF differential (C11/C21 to GND are DNP) | AIN0 = OutP_v, AIN1 = OutN_v | `000` (AIN0 − AIN1) |
+| U2 | 0x49 | Ui1 AMC3301 (current) through R13/R14 100 Ω, C30 100 nF differential (C29/C31 to GND are DNP) | AIN2 = OutP_I, AIN3 = OutN_I | `011` (AIN2 − AIN3) |
+
+- The unused inputs (U1 AIN2/AIN3, U2 AIN0/AIN1) are no-connect. Never select them; they float.
+- Both pairs also go to J2.5–J2.8 and to TP18–TP21 for an external ADC or a scope.
+
 
 - **Shared bus:**
   - U1 (V) is at **0x48**: its ADDR pin goes to GND through R10 (0 Ω).
@@ -160,17 +175,26 @@ py -3 tools/make_bom.py
 
 ## 5. Placement and routing
 
-**Current state of the board:**
+**Current state of the board (2026-12-06):**
 - Outline: 124.4 × 47.1 mm, 4 layers.
 - The isolated v2 front end is kept exactly: same positions, same routing.
-- Netlist parity with the schematic: 0.
-- All new parts are placed, but **225 connections are still ratsnest only**.
+- **Fully routed.** The analog pairs, the stitching and most of the power were routed over IPC; the rest was finished by hand.
+  - F.Cu: ~1.6 m of track. B.Cu: ~1.0 m. In2.Cu: 79 mm (ALERT_I, LDO_AMP, 3V3_AMP). 199 vias.
+- **DRC (bp.13.5, zones refilled, schematic parity on): 0 errors, 0 warnings, 0 unconnected items, parity 0.**
+- **ERC:** 0 errors. Opening the schematic in a newer runtime shows `lib_symbol_mismatch` warnings, because the library symbols are newer than the embedded copies. Harmless.
 
-**DRC:**
-- No clearance or short errors.
-- 1 `starved_thermal` (C9), inherited from v2.
-- 4 short dangling stubs on the AMC outputs: v2's unfinished routing towards its old J2.
-- Silkscreen and text-size warnings.
+**Layer use as built:**
+
+| Layer | Use |
+|---|---|
+| F.Cu | Signals, analog pairs, most power. |
+| In1.Cu | GND_L2: solid plane, the reference for F.Cu. |
+| In2.Cu | GND_L3 plane plus three short power/signal runs (ALERT_I, LDO_AMP, 3V3_AMP). The plane still fills as one piece. |
+| B.Cu | GND_BOT pour plus signals. |
+
+- **Next revision:** route signals and power on **In2** and keep **B.Cu** as near-solid GND. In JLC's 1.6 mm 4-layer stackup, In2 sits ~0.2 mm above B.Cu, so B.Cu is In2's natural reference plane. In1/F.Cu are the same tight pair on the other side.
+- **Silkscreen:** every visible silk text is ≥ 0.8 mm high with a 0.15 mm stroke. Each header pin has a vertical label above it (J2, J7, J4, J5), with group titles above (I2C 3V3, AMC OUT, PWR IN, UART). The XIAO outline segments that crossed its pads or overhung the edge were moved to F.Fab, in both the board and `AMCs_XIAO.pretty`.
+- **Test points:** TP18–TP21 (OutP_v, OutN_v, OutP_I, OutN_I) sit directly above J2.5–J2.8 at y = 118.0 mm.
 
 **Placement:**
 - XIAO at the right edge with the USB-C overhanging the edge.
@@ -178,7 +202,7 @@ py -3 tools/make_bom.py
 - Power column (LDOs, JP1, switches, LM66100) between the low-voltage side of the ADCs and the XIAO.
 - The isolation barrier is at x = 144.5 mm.
 
-**Rules for finishing the routing:**
+**Routing rules (followed in this layout; keep them for any rework):**
 1. **Isolation barrier:**
    - No copper on any layer between the AMC high-side and low-side pin rows.
    - The two high-side areas (HGND of Uv1 and of Ui1) are separate islands; never join them to each other or to GND.
@@ -189,7 +213,7 @@ py -3 tools/make_bom.py
    - The ESP32-S3 XIAO uses a U.FL antenna; the C6 has an on-board ceramic antenna at that end.
    - Keep the analog parts and the AMC outputs away from the XIAO; route the 5 V/3V3_MCU feed along the bottom.
 3. **Analog outputs:**
-   - Route each OutP/OutN pair as a tight differential pair from the AMC to its 100 Ω filter (R3–R6, R11–R14) and on to the ADS1115.
+   - Route each OutP/OutN pair as a tight differential pair from the AMC to its 100 Ω filter (R3/R4 for V, R13/R14 for I) and on to its own ADS1115.
    - Keep them on F.Cu over the In1 GND plane and away from the I2C, UART and 5 V traces.
 4. **Power traces:** 5V_SYS and the LDO inputs/outputs at ≥ 0.4 mm. LDO output capacitors within 2 mm of their pins.
 5. **Ground returns:**
@@ -269,12 +293,12 @@ py -3 tools/make_bom.py
    - AMC3301DWER has ~355 in stock; buy early.
    - The design's Uv1 is the automotive AMC3330QDWERQ1 ($14, ~18 in stock); the BOM orders the pin-identical AMC3330DWER ($5.42).
 8. **v2 problems carried over unchanged** (not fixed here, so the v2 analog can be compared):
-   - *Cross-wiring:* both ADCs are wired to both AMCs. Each ADS1115 sees OutP/N_v on AIN0/1 and OutP/N_I on AIN2/3. To make each ADC dedicated, DNP R5/R6/C23–C25 on U1 and R11/R12/C26–C28 on U2.
-   - *Capacitor value/PN mismatch:* C11, C21, C23, C25, C26, C28, C29 and C31 are drawn as 10 nF, but their PN is a 100 nF part. They are DNP, so decide before fitting.
+   - *Capacitor value/PN mismatch:* C11, C21, C29 and C31 are drawn as 10 nF, but their PN is a 100 nF part. They are DNP, so decide before fitting.
    - *Divider tolerance:* Rv3 (4.7 k, sets the V-channel divider ratio) was a 1% part in v2. The BOM orders 0.1% thin film to match Rv1/Rv2.
    - *R10:* now 0 Ω (it is U1's ADDR → GND strap).
-9. **The ESP32-S3 boot log appears on D6/UART_TX at reset** (see §2).
-10. **No indicator LEDs were added.** The rails are observed at TP1–TP9 instead.
+9. **v2's ADC cross-wiring was removed** (rev A change): v2 fed both AMCs to both ADS1115s. R5/R6/R11/R12 and C23–C28 are deleted, so each ADC now sees only its own AMC (§4).
+10. **The ESP32-S3 boot log appears on D6/UART_TX at reset** (see §2).
+11. **No indicator LEDs were added.** The rails are observed at TP1–TP9 instead.
 
 ## 9. Bring-up procedure
 
@@ -301,8 +325,8 @@ py -3 tools/make_bom.py
    - Check D8/D9 low during boot: TP4/TP5 must stay at 0 V through reset and while the boot button is held.
 7. **Firmware smoke test:**
    1. I2C scan.
-   2. Set D8 high, wait for DIAG_V = high, read ADC 0x48 AIN0–1 with inputs shorted (offset).
-   3. Repeat with D9 for the I channel.
+   2. Set D8 high, wait for DIAG_V = high, read ADC 0x48 with MUX = AIN0 − AIN1 and the inputs shorted (offset).
+   3. Repeat with D9 for the I channel: ADC 0x49, MUX = AIN2 − AIN3.
    4. Set the ADS1115 comparator to RDY mode and confirm ALERT_V/ALERT_I edges on D1/D2.
 8. **USB + EXT together:** confirm no reverse current into J4. With 5.0 V EXT and a normal USB port, the J4 current should be ~0.
 9. **Isolation:** only after steps 1–8, and only with an appropriate HV setup and enclosure, apply the measurement inputs.

@@ -1,0 +1,11 @@
+(version 1)
+# Isolation boundary (spec section 19): DUT-domain and K4 floating copper keep >= 0.8 mm from everything else
+(rule "dut_domain_to_host"
+    (condition "A.NetClass == 'Isolated' && B.NetClass != 'Isolated' && B.Type != 'NPTH'")
+    (constraint clearance (min 0.8mm)))
+(rule "k4_contacts_between_poles"
+    (condition "A.NetName == 'K4_*' && B.NetName == 'K4_*' && A.NetName != B.NetName")
+    (constraint clearance (min 0.5mm)))
+(rule "k4_vs_dut"
+    (condition "A.NetName == 'K4_*' && B.NetName == '*_ISOLATED'")
+    (constraint clearance (min 1.5mm)))

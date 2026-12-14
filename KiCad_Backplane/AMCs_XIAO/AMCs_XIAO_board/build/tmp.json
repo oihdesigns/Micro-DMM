@@ -1,0 +1,444 @@
+** Drc report for review.kicad_pcb **
+** Created on 2026-12-06T06:35:17 **
+** Report includes: Errors, Warnings **
+
+** Found 124 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(108.2040 mm, 77.7240 mm): Rectangle on Edge.Cuts
+    @(230.6860 mm, 94.2650 mm): Arc of U8 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(108.2040 mm, 77.7240 mm): Rectangle on Edge.Cuts
+    @(232.5910 mm, 108.2350 mm): Segment of U8 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(108.2040 mm, 77.7240 mm): Rectangle on Edge.Cuts
+    @(232.5910 mm, 108.2350 mm): Segment of U8 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(108.2040 mm, 77.7240 mm): Rectangle on Edge.Cuts
+    @(230.6860 mm, 108.2350 mm): Arc of U8 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(108.2040 mm, 77.7240 mm): Rectangle on Edge.Cuts
+    @(232.4200 mm, 92.3040 mm): Circle of U8 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(108.2040 mm, 77.7240 mm): Rectangle on Edge.Cuts
+    @(234.1440 mm, 105.7480 mm): Segment of U8 on F.Silkscreen
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(108.2040 mm, 77.7240 mm): Rectangle on Edge.Cuts
+    @(232.6030 mm, 96.7520 mm): Segment of U8 on F.Silkscreen
+[lib_footprint_issues]: The current configuration does not include the footprint library 'AMCs_XIAO'
+    Local override; warning
+    @(222.0500 mm, 101.2500 mm): Footprint U8
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(109.7280 mm, 83.3120 mm): PCB text '+' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(109.9820 mm, 97.5360 mm): PCB text '+' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(110.9980 mm, 97.5360 mm): PCB text 'Input: V' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(112.5220 mm, 83.0580 mm): PCB text 'Input: I' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(114.2680 mm, 79.7560 mm): PCB text 'AMC3301 Board (I Sense)' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(114.3000 mm, 113.6650 mm): PCB text 'AMC3330 Board (V Sense)' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(114.8080 mm, 109.6490 mm): Reference field of J6
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(117.3480 mm, 94.9960 mm): Reference field of J1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(120.1420 mm, 85.0900 mm): Reference field of Ri3
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(120.3960 mm, 98.2190 mm): Reference field of Rv1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(120.3960 mm, 110.1570 mm): Reference field of Rv2
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(120.6500 mm, 106.3470 mm): Reference field of Rv3
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(121.8880 mm, 95.5040 mm): Reference field of FB3
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(122.9040 mm, 82.8040 mm): Reference field of FB1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(123.1900 mm, 104.0610 mm): Reference field of FB5
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(123.4440 mm, 101.7750 mm): Reference field of FB4
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(124.6175 mm, 89.1540 mm): Reference field of FB2
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(124.9200 mm, 93.9490 mm): Reference field of Ri4
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(124.9360 mm, 83.9480 mm): Reference field of Ri2
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(124.9680 mm, 109.3950 mm): Reference field of FB6
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(126.1110 mm, 100.3300 mm): Reference field of C19
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(127.7300 mm, 94.9960 mm): Reference field of C6
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(127.7620 mm, 107.3630 mm): Reference field of C14
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(127.9840 mm, 85.3440 mm): Reference field of C10
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(127.9840 mm, 92.4560 mm): Reference field of C5
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(128.0160 mm, 110.4900 mm): Reference field of C15
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(128.9540 mm, 99.9970 mm): Reference field of C7
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(128.9540 mm, 102.2830 mm): Reference field of C12
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(129.0070 mm, 104.8230 mm): Reference field of C13
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(129.5080 mm, 87.3760 mm): Reference field of C3
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(129.5080 mm, 89.9160 mm): Reference field of C1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(131.7940 mm, 83.5660 mm): Reference field of C2
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(138.6840 mm, 112.5220 mm): Reference field of Uv1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(138.9060 mm, 97.9170 mm): Reference field of Ui1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(145.0000 mm, 119.9000 mm): PCB text 'I2C 3V3: VCC GND SCL SDA | AMC OUT V+ V- I+ I-' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(145.1200 mm, 122.3000 mm): Reference field of J2
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(149.7010 mm, 97.2820 mm): Reference field of C8
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(149.7521 mm, 112.1076 mm): Reference field of C17
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(150.8440 mm, 86.3600 mm): Reference field of C4
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(151.3840 mm, 101.1856 mm): Reference field of C16
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(152.1140 mm, 88.6460 mm): Reference field of R1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(152.1651 mm, 103.4716 mm): Reference field of R2
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(152.8760 mm, 97.2820 mm): Reference field of C9
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(152.9271 mm, 112.1076 mm): Reference field of C18
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(156.0830 mm, 98.6800 mm): Reference field of R3
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(156.2100 mm, 104.5210 mm): Reference field of R4
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(157.3160 mm, 93.0910 mm): Reference field of U1
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(157.6070 mm, 97.6630 mm): Reference field of C11
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(157.6070 mm, 105.9180 mm): Reference field of C21
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(160.7820 mm, 98.9330 mm): Reference field of C20
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(162.3060 mm, 122.5550 mm): PCB text '+' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(162.4330 mm, 95.7580 mm): Reference field of C22
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(162.5600 mm, 120.0150 mm): PCB text 'Diff' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(163.1950 mm, 103.2510 mm): Reference field of R10
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(166.6270 mm, 102.6160 mm): Reference field of R7
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(170.0000 mm, 123.6000 mm): PCB text 'AMCs_XIAO_board rev A' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(177.5540 mm, 87.3780 mm): Reference field of R9
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(179.9540 mm, 87.3940 mm): Reference field of R8
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(180.5000 mm, 120.0000 mm): PCB text 'TRG V_EN I_EN RDY_V RDY_I DG_V DG_I GND' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(181.5000 mm, 94.2500 mm): PCB text 'EXT' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(182.6000 mm, 88.0000 mm): PCB text 'LDO' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(182.6000 mm, 96.0000 mm): PCB text 'INST PWR' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(197.0000 mm, 119.0000 mm): PCB text '3.3V LOGIC ONLY' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(200.2000 mm, 119.9000 mm): PCB text 'PWR IN: 5V GND 3V3 GND' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(202.4000 mm, 79.6000 mm): PCB text 'V ON' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(202.4000 mm, 109.6000 mm): PCB text 'I ON' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(212.0000 mm, 119.9000 mm): PCB text 'UART: TX RX GND VCC' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)
+    Rule: board setup constraints silk text height; warning
+    @(231.2000 mm, 101.2500 mm): PCB text 'USB-C' on F.Silkscreen
+[text_height]: Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6350 mm)
+    Rule: board setup constraints silk text height; warning
+    @(233.3500 mm, 101.2500 mm): Reference field of U8
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(152.8760 mm, 97.2820 mm): Reference field of C9
+    @(152.6750 mm, 97.3500 mm): Pad 2 [/Analog front end/VDD_AMC_I] of FB12 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(162.5600 mm, 120.0150 mm): PCB text 'Diff' on F.Silkscreen
+    @(162.7400 mm, 118.0000 mm): Pad 1 [/Analog front end/OutP_I] of TP20 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(162.3060 mm, 122.5550 mm): PCB text '+' on F.Silkscreen
+    @(162.7400 mm, 122.3000 mm): PTH pad 7 [/Analog front end/OutP_I] of J2
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(163.1950 mm, 103.2510 mm): Reference field of R10
+    @(162.4000 mm, 103.6875 mm): Pad 2 [/Analog front end/VDD_ADC_V] of R32 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(170.0000 mm, 123.6000 mm): PCB text 'AMCs_XIAO_board rev A' on F.Silkscreen
+    @(169.7000 mm, 122.8750 mm): Pad MP [GND] of J3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(170.0000 mm, 123.6000 mm): PCB text 'AMCs_XIAO_board rev A' on F.Silkscreen
+    @(175.3000 mm, 122.8750 mm): Pad MP [GND] of J3 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(178.8450 mm, 100.2030 mm): Reference field of R18
+    @(179.7350 mm, 99.1635 mm): Pad 1 [Net-(U2-ALERT/RDY)] of R15 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(178.8450 mm, 100.2030 mm): Reference field of R18
+    @(179.7350 mm, 100.9885 mm): Pad 2 [ALERT_I] of R15 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(182.6000 mm, 88.0000 mm): PCB text 'LDO' on F.Silkscreen
+    @(184.4000 mm, 89.0000 mm): PTH pad 1 [/Power/LDO_ADC] of JP1
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(185.6700 mm, 86.6200 mm): Reference field of JP1
+    @(185.5250 mm, 85.8000 mm): Pad 1 [5V_SYS] of FB7 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(186.4000 mm, 104.6000 mm): Reference field of U4
+    @(185.3750 mm, 104.0000 mm): Pad 2 [/Power/5V_LDO_AMP] of FB8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(186.4000 mm, 104.6000 mm): Reference field of U4
+    @(187.1250 mm, 104.0000 mm): Pad 1 [5V_SYS] of FB8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(196.6000 mm, 104.6000 mm): Reference field of U7
+    @(195.7375 mm, 103.7000 mm): Pad 1 [/Power/CT_I] of C45 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(196.6000 mm, 104.6000 mm): Reference field of U7
+    @(197.4625 mm, 103.7000 mm): Pad 2 [GND] of C45 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(198.8200 mm, 122.3000 mm): Reference field of J4
+    @(197.3800 mm, 122.3000 mm): PTH pad 8 [GND] of J7
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(210.2200 mm, 122.3000 mm): Reference field of J5
+    @(208.8200 mm, 122.3000 mm): PTH pad 4 [GND] of J4
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(212.6000 mm, 86.6000 mm): Reference field of Q1
+    @(212.2000 mm, 85.5125 mm): Pad 1 [/MCU and interfaces/TX_MCU] of R23 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(213.5410 mm, 92.3600 mm): Segment of U8 on F.Silkscreen
+    @(214.4300 mm, 92.8450 mm): Pad 7 [/MCU and interfaces/TX_MCU] of U8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(213.5410 mm, 110.1400 mm): Segment of U8 on F.Silkscreen
+    @(214.4300 mm, 109.6550 mm): Pad 8 [/MCU and interfaces/RX_MCU] of U8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(213.5410 mm, 92.3600 mm): Segment of U8 on F.Silkscreen
+    @(216.9700 mm, 92.8450 mm): Pad 6 [/MCU and interfaces/SCL_MCU] of U8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(217.2000 mm, 86.6000 mm): Reference field of Q2
+    @(216.6000 mm, 85.5125 mm): Pad 1 [ALERT_V] of R27 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(213.5410 mm, 110.1400 mm): Segment of U8 on F.Silkscreen
+    @(216.9700 mm, 109.6550 mm): Pad 9 [/MCU and interfaces/EN_V_MCU] of U8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(213.5410 mm, 92.3600 mm): Segment of U8 on F.Silkscreen
+    @(219.5100 mm, 92.8450 mm): Pad 5 [/MCU and interfaces/SDA_MCU] of U8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(213.5410 mm, 110.1400 mm): Segment of U8 on F.Silkscreen
+    @(219.5100 mm, 109.6550 mm): Pad 10 [/MCU and interfaces/EN_I_MCU] of U8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(213.5410 mm, 92.3600 mm): Segment of U8 on F.Silkscreen
+    @(222.0500 mm, 92.8450 mm): Pad 4 [/MCU and interfaces/TRIG_MCU] of U8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(213.5410 mm, 110.1400 mm): Segment of U8 on F.Silkscreen
+    @(222.0500 mm, 109.6550 mm): Pad 11 [DIAG_I] of U8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(213.5410 mm, 92.3600 mm): Segment of U8 on F.Silkscreen
+    @(224.5900 mm, 92.8450 mm): Pad 3 [ALERT_I] of U8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(213.5410 mm, 110.1400 mm): Segment of U8 on F.Silkscreen
+    @(224.5900 mm, 109.6550 mm): Pad 12 [/MCU and interfaces/3V3_MCU] of U8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(213.5410 mm, 92.3600 mm): Segment of U8 on F.Silkscreen
+    @(227.1300 mm, 92.8450 mm): Pad 2 [ALERT_V] of U8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(213.5410 mm, 110.1400 mm): Segment of U8 on F.Silkscreen
+    @(227.1300 mm, 109.6550 mm): Pad 13 [GND] of U8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(213.5410 mm, 92.3600 mm): Segment of U8 on F.Silkscreen
+    @(229.6700 mm, 92.8450 mm): Pad 1 [DIAG_V] of U8 on F.Cu
+[silk_over_copper]: Silkscreen clipped by solder mask
+    Local override; warning
+    @(213.5410 mm, 110.1400 mm): Segment of U8 on F.Silkscreen
+    @(229.6700 mm, 109.6550 mm): Pad 14 [5V_SYS] of U8 on F.Cu
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(162.5600 mm, 120.0150 mm): PCB text 'Diff' on F.Silkscreen
+    @(162.7400 mm, 118.0000 mm): Circle of TP20 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(162.5600 mm, 120.0150 mm): PCB text 'Diff' on F.Silkscreen
+    @(145.0000 mm, 119.9000 mm): PCB text 'I2C 3V3: VCC GND SCL SDA | AMC OUT V+ V- I+ I-' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(148.7700 mm, 123.6800 mm): Segment of J2 on F.Silkscreen
+    @(170.0000 mm, 123.6000 mm): PCB text 'AMCs_XIAO_board rev A' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(170.5600 mm, 123.6850 mm): Segment of J3 on F.Silkscreen
+    @(170.0000 mm, 123.6000 mm): PCB text 'AMCs_XIAO_board rev A' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(178.8450 mm, 100.2030 mm): Reference field of R18
+    @(179.0000 mm, 99.8489 mm): Segment of R15 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(183.0200 mm, 89.0000 mm): Segment of JP1 on F.Silkscreen
+    @(182.6000 mm, 88.0000 mm): PCB text 'LDO' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(182.6000 mm, 88.0000 mm): PCB text 'LDO' on F.Silkscreen
+    @(183.0200 mm, 87.6200 mm): Segment of JP1 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(186.4000 mm, 104.6000 mm): Reference field of U4
+    @(186.4213 mm, 104.5100 mm): Segment of FB8 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(185.6700 mm, 86.6200 mm): Reference field of JP1
+    @(186.2287 mm, 86.3100 mm): Segment of FB7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(196.4537 mm, 104.2100 mm): Segment of C45 on F.Silkscreen
+    @(196.6000 mm, 104.6000 mm): Reference field of U7
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(198.8200 mm, 122.3000 mm): Reference field of J4
+    @(198.7600 mm, 123.6800 mm): Segment of J7 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.0200 mm, 109.7200 mm): Segment of JP3 on F.Silkscreen
+    @(202.4000 mm, 109.6000 mm): PCB text 'I ON' on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.4000 mm, 79.6000 mm): PCB text 'V ON' on F.Silkscreen
+    @(202.0200 mm, 79.8200 mm): Segment of JP2 on F.Silkscreen
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(202.4000 mm, 79.6000 mm): PCB text 'V ON' on F.Silkscreen
+    @(203.4000 mm, 78.8200 mm): Reference field of JP2
+[silk_overlap]: Silkscreen clearance
+    Rule: board setup constraints silk; warning
+    @(210.2000 mm, 123.6800 mm): Segment of J4 on F.Silkscreen
+    @(210.2200 mm, 122.3000 mm): Reference field of J5
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

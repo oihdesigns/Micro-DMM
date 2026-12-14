@@ -1,0 +1,699 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-06T06:32:47",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.99.0",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/e44e921c-165a-460b-bf6d-4326faaaad22",
+            "violations": []
+        },
+        {
+            "path": "/Analog front end/",
+            "uuid_path": "/e44e921c-165a-460b-bf6d-4326faaaad22/097cafae-da7b-5e3f-83a8-ce977bcd7d48",
+            "violations": [
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C48 [C_Small]",
+                            "pos": {
+                                "x": 35.56,
+                                "y": 190.5
+                            },
+                            "uuid": "9f741d17-4bc6-51e6-acaa-3ce9edd5d95f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C49 [C_Small]",
+                            "pos": {
+                                "x": 58.42,
+                                "y": 190.5
+                            },
+                            "uuid": "44d4a4a7-641e-5920-bc4b-2068d7b2c8b1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C10 [C_Small]",
+                            "pos": {
+                                "x": 77.47,
+                                "y": 55.88
+                            },
+                            "uuid": "358697f1-1336-4cf5-968b-04bd95e01349"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C19 [C_Small]",
+                            "pos": {
+                                "x": 78.74,
+                                "y": 132.08
+                            },
+                            "uuid": "4e4b8db7-7417-4270-84b8-6adda3af64d2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C2 [C_Small]",
+                            "pos": {
+                                "x": 95.25,
+                                "y": 31.75
+                            },
+                            "uuid": "2731243c-e3f3-4575-b440-24ab43e3caba"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C3 [C_Small]",
+                            "pos": {
+                                "x": 95.25,
+                                "y": 38.1
+                            },
+                            "uuid": "b2fad147-bced-4b2e-8b8c-89b84c8c6644"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C1 [C_Small]",
+                            "pos": {
+                                "x": 95.25,
+                                "y": 45.72
+                            },
+                            "uuid": "56c2e329-9513-499b-b0e6-d756ceeee2c5"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C5 [C_Small]",
+                            "pos": {
+                                "x": 95.25,
+                                "y": 52.07
+                            },
+                            "uuid": "4f3467e4-9b6a-4917-8517-f9cd2624919f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C6 [C_Small]",
+                            "pos": {
+                                "x": 95.25,
+                                "y": 58.42
+                            },
+                            "uuid": "97c060e7-396c-4bcc-b906-cb14198e1088"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C7 [C_Small]",
+                            "pos": {
+                                "x": 96.52,
+                                "y": 107.95
+                            },
+                            "uuid": "0784a6ea-8c14-43ee-afd6-27a00e211bd1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C12 [C_Small]",
+                            "pos": {
+                                "x": 96.52,
+                                "y": 114.3
+                            },
+                            "uuid": "1483bfa0-2fd5-4c2b-890d-c69bc7743f35"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C13 [C_Small]",
+                            "pos": {
+                                "x": 96.52,
+                                "y": 121.92
+                            },
+                            "uuid": "752e7907-1645-46c8-b1cb-1a6aa1a8babd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C14 [C_Small]",
+                            "pos": {
+                                "x": 96.52,
+                                "y": 128.27
+                            },
+                            "uuid": "625c8e42-db89-4d93-9f19-6593a96fac9e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C15 [C_Small]",
+                            "pos": {
+                                "x": 96.52,
+                                "y": 134.62
+                            },
+                            "uuid": "9fb1256e-2acf-4314-8342-ed676c005af2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C17 [C_Small]",
+                            "pos": {
+                                "x": 144.78,
+                                "y": 99.06
+                            },
+                            "uuid": "d8ce15eb-fd8e-4631-b052-1b3aae077d2f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C4 [C_Small]",
+                            "pos": {
+                                "x": 153.67,
+                                "y": 39.37
+                            },
+                            "uuid": "2b79d9eb-e898-4cae-9a87-56d45eba4ce3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C18 [C_Small]",
+                            "pos": {
+                                "x": 153.67,
+                                "y": 99.06
+                            },
+                            "uuid": "c6593e18-9041-45da-91ce-a38af885857c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C16 [C_Small]",
+                            "pos": {
+                                "x": 154.94,
+                                "y": 115.57
+                            },
+                            "uuid": "712ec289-a5a0-41a9-8141-4cc7fed87c79"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C8 [C_Small]",
+                            "pos": {
+                                "x": 165.1,
+                                "y": 44.45
+                            },
+                            "uuid": "15e0f6cf-e7bf-4aed-b61d-ccaa37f79a6a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C9 [C_Small]",
+                            "pos": {
+                                "x": 173.99,
+                                "y": 44.45
+                            },
+                            "uuid": "b48e5c45-dcce-4846-bc7f-5b0a7a3f839d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C29 [C_Small]",
+                            "pos": {
+                                "x": 205.74,
+                                "y": 45.72
+                            },
+                            "uuid": "1b89a7dd-a935-401c-9f23-eb79660b7de3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C30 [C_Small]",
+                            "pos": {
+                                "x": 205.74,
+                                "y": 52.07
+                            },
+                            "uuid": "6faddf21-e56b-4cbf-8d99-2819da48d040"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C31 [C_Small]",
+                            "pos": {
+                                "x": 205.74,
+                                "y": 58.42
+                            },
+                            "uuid": "5b1f79ca-6e97-4a54-ba9a-33103617a8e8"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C11 [C_Small]",
+                            "pos": {
+                                "x": 205.74,
+                                "y": 80.01
+                            },
+                            "uuid": "3b6fab62-a95f-41d4-b166-93327c292bc1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C20 [C_Small]",
+                            "pos": {
+                                "x": 205.74,
+                                "y": 86.36
+                            },
+                            "uuid": "497c51ce-31db-47a4-a89a-0d435c9f9f49"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C21 [C_Small]",
+                            "pos": {
+                                "x": 205.74,
+                                "y": 92.71
+                            },
+                            "uuid": "b7986631-fbf4-4b54-a5de-f77293fcecfc"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C32 [C_Small]",
+                            "pos": {
+                                "x": 260.35,
+                                "y": 21.59
+                            },
+                            "uuid": "18690500-c44a-4faa-bb12-aea8ebe58c82"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C22 [C_Small]",
+                            "pos": {
+                                "x": 260.35,
+                                "y": 82.55
+                            },
+                            "uuid": "d16a8003-3a9b-4eb9-8900-5e8981a799bf"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                }
+            ]
+        },
+        {
+            "path": "/Power/",
+            "uuid_path": "/e44e921c-165a-460b-bf6d-4326faaaad22/1b3a6ab1-419f-511c-a12e-3428011efa28",
+            "violations": [
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C33 [C_Small]",
+                            "pos": {
+                                "x": 25.4,
+                                "y": 91.44
+                            },
+                            "uuid": "66cbf514-240e-5f4b-93b6-ea3581120e9b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C37 [C_Small]",
+                            "pos": {
+                                "x": 25.4,
+                                "y": 175.26
+                            },
+                            "uuid": "26be6685-cc1d-56a5-b1f5-befa761619d6"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C34 [C_Small]",
+                            "pos": {
+                                "x": 48.26,
+                                "y": 91.44
+                            },
+                            "uuid": "e9f3b7fa-7e36-5af7-a6d0-d64ece25428a"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C38 [C_Small]",
+                            "pos": {
+                                "x": 48.26,
+                                "y": 175.26
+                            },
+                            "uuid": "9ec05f6b-ec97-59ed-be4d-ff8036f2e6cd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C35 [C_Small]",
+                            "pos": {
+                                "x": 71.12,
+                                "y": 91.44
+                            },
+                            "uuid": "4e0e396b-fd1b-5194-9cf9-2a34fbab762c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C39 [C_Small]",
+                            "pos": {
+                                "x": 71.12,
+                                "y": 175.26
+                            },
+                            "uuid": "3739cb11-b816-507e-9821-51c4132c6da7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C36 [C_Small]",
+                            "pos": {
+                                "x": 93.98,
+                                "y": 91.44
+                            },
+                            "uuid": "3ad1a46d-10ea-5b52-b4cd-151e186df943"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C40 [C_Small]",
+                            "pos": {
+                                "x": 93.98,
+                                "y": 175.26
+                            },
+                            "uuid": "3ff665a6-f439-5b65-a545-1b3e1682d9dd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C41 [C_Small]",
+                            "pos": {
+                                "x": 226.06,
+                                "y": 83.82
+                            },
+                            "uuid": "7b09bd7f-2e57-5e87-8cd5-177fd13dde51"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C43 [C_Small]",
+                            "pos": {
+                                "x": 226.06,
+                                "y": 167.64
+                            },
+                            "uuid": "0f9a35e1-5011-59fc-b357-097f509fce6c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C45 [C_Small]",
+                            "pos": {
+                                "x": 226.06,
+                                "y": 251.46
+                            },
+                            "uuid": "c984b7a5-3a26-54f2-863c-bd19ce5bbec4"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C42 [C_Small]",
+                            "pos": {
+                                "x": 248.92,
+                                "y": 83.82
+                            },
+                            "uuid": "5999d023-f73e-5013-afdd-68ff551920de"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C44 [C_Small]",
+                            "pos": {
+                                "x": 248.92,
+                                "y": 167.64
+                            },
+                            "uuid": "da724a34-30ca-519c-86f3-46a3520e2dd3"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                },
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C46 [C_Small]",
+                            "pos": {
+                                "x": 248.92,
+                                "y": 251.46
+                            },
+                            "uuid": "8efba19a-dc86-50a7-8ece-e24554ddce70"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                }
+            ]
+        },
+        {
+            "path": "/MCU and interfaces/",
+            "uuid_path": "/e44e921c-165a-460b-bf6d-4326faaaad22/d71b41e5-b96d-5751-b501-ad612bcdbea8",
+            "violations": [
+                {
+                    "description": "Symbol 'C_Small' doesn't match copy in library 'Device'",
+                    "items": [
+                        {
+                            "description": "Symbol C47 [C_Small]",
+                            "pos": {
+                                "x": 25.4,
+                                "y": 93.98
+                            },
+                            "uuid": "7e1c6a3b-2fa5-5689-8e09-18e6a99e293c"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "lib_symbol_mismatch"
+                }
+            ]
+        }
+    ],
+    "source": "AMCs_XIAO_board.kicad_sch"
+}

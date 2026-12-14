@@ -1,0 +1,147 @@
+USB_UP_DP                  {'connections': 4, 'routed': 4}
+USB_UP_DM                  {'connections': 4, 'routed': 3, 'failed': 1}
+RP_USB_DP                  {'connections': 1, 'failed': 1}
+RP_USB_DM                  {'connections': 1, 'routed': 1}
+USB_DN1_DP                 {'connections': 1, 'routed': 1}
+USB_DN1_DM                 {'connections': 1, 'routed': 1, 'vias': 2}
+USB_DN2_DP                 {'connections': 1, 'failed': 1}
+USB_DN2_DM                 {'connections': 1, 'failed': 1}
+CC1                        {'connections': 1, 'routed': 1}
+CC2                        {'connections': 1, 'routed': 1}
+HOST_VBUS                  {'connections': 9, 'routed': 2, 'failed': 7}
+EXT_IN                     {'connections': 1, 'routed': 1}
+EXT_5V                     {'connections': 8, 'routed': 5, 'failed': 3, 'vias': 4}
+SYS_5V                     {'connections': 26, 'routed': 21, 'failed': 5, 'vias': 8}
+DUT_VBUS_PROTECTED         {'connections': 5, 'routed': 3, 'failed': 2, 'vias': 2}
+DUT_VBUS_SENSED            {'connections': 1, 'failed': 1}
+SENSE_P                    {'connections': 2, 'routed': 2}
+SENSE_N                    {'connections': 3, 'routed': 3}
+INA_INP                    {'connections': 2, 'routed': 2, 'vias': 4}
+INA_INN                    {'connections': 2, 'routed': 1, 'failed': 1, 'vias': 2}
+RP_1V1                     {'connections': 5, 'routed': 5, 'vias': 2}
+RP_XIN                     {'connections': 2, 'routed': 2, 'vias': 4}
+RP_XOUT                    {'connections': 1, 'failed': 1}
+RP_XOUT_C                  {'connections': 2, 'routed': 2}
+HUB_XI                     {'connections': 2, 'routed': 2, 'vias': 2}
+HUB_XO                     {'connections': 2, 'failed': 2}
+QSPI_SS                    {'connections': 3, 'routed': 3, 'vias': 2}
+QSPI_SCLK                  {'connections': 1, 'routed': 1, 'vias': 2}
+QSPI_SD0                   {'connections': 1, 'failed': 1}
+QSPI_SD1                   {'connections': 1, 'routed': 1, 'vias': 2}
+QSPI_SD2                   {'connections': 1, 'failed': 1}
+QSPI_SD3                   {'connections': 1, 'routed': 1, 'vias': 2}
+K1_COIL                    {'connections': 2, 'routed': 2}
+K2_COIL                    {'connections': 2, 'routed': 2}
+K3_COIL                    {'connections': 2, 'routed': 2, 'vias': 2}
+K4_COIL                    {'connections': 3, 'routed': 3, 'vias': 4}
+AUX1_OUT                   {'connections': 2, 'routed': 2}
+AUX2_OUT                   {'connections': 2, 'routed': 2, 'vias': 2}
+AUX3_OUT                   {'connections': 2, 'routed': 2, 'vias': 3}
+AUX4_OUT                   {'connections': 2, 'routed': 2}
+AUX1_DRV                   {'connections': 1, 'routed': 1, 'vias': 2}
+AUX1_GATE                  {'connections': 2, 'routed': 2, 'vias': 2}
+AUX2_DRV                   {'connections': 1, 'routed': 1, 'vias': 4}
+AUX2_GATE                  {'connections': 2, 'routed': 2, 'vias': 2}
+AUX3_DRV                   {'connections': 1, 'routed': 1, 'vias': 2}
+AUX3_GATE                  {'connections': 2, 'routed': 2, 'vias': 2}
+AUX4_DRV                   {'connections': 1, 'routed': 1, 'vias': 4}
+AUX4_GATE                  {'connections': 2, 'routed': 2, 'vias': 2}
+BOOTSEL_BTN                {'connections': 2, 'routed': 2, 'vias': 2}
+BTN_AUX                    {'connections': 3, 'routed': 2, 'failed': 1}
+BTN_RESET                  {'connections': 3, 'routed': 1, 'failed': 2}
+BTN_USB                    {'connections': 3, 'routed': 1, 'failed': 2, 'vias': 2}
+EXP_GP27                   {'connections': 1, 'routed': 1, 'vias': 3}
+EXP_GP28                   {'connections': 1, 'routed': 1, 'vias': 3}
+EXP_SCL                    {'connections': 2, 'routed': 2, 'vias': 8}
+EXP_SDA                    {'connections': 2, 'routed': 2, 'vias': 2}
+EXT_PFET_G                 {'connections': 1, 'routed': 1}
+EXT_PR1                    {'connections': 2, 'routed': 2}
+EXT_SENSE                  {'connections': 3, 'routed': 3, 'vias': 6}
+HUB_CFG_SEL1               {'connections': 1, 'routed': 1, 'vias': 2}
+HUB_CRFILT                 {'connections': 1, 'failed': 1}
+HUB_PLLFILT                {'connections': 1, 'failed': 1}
+HUB_RBIAS                  {'connections': 1, 'failed': 1}
+HUB_RESET_N                {'connections': 5, 'routed': 4, 'failed': 1, 'vias': 6}
+HUB_SCL                    {'connections': 3, 'routed': 1, 'failed': 2, 'vias': 2}
+HUB_SDA                    {'connections': 3, 'failed': 3}
+HUB_SMB_PU                 {'connections': 2, 'routed': 1, 'failed': 1, 'vias': 2}
+HUB_SUSP_IND               {'connections': 2, 'routed': 2, 'vias': 2}
+HUB_VBUS_DET               {'connections': 2, 'routed': 2, 'vias': 2}
+ILIM_HI                    {'connections': 1, 'routed': 1, 'vias': 2}
+INA_ALERT                  {'connections': 3, 'routed': 1, 'failed': 2}
+INA_SCL                    {'connections': 3, 'routed': 1, 'failed': 2, 'vias': 2}
+INA_SDA                    {'connections': 3, 'routed': 1, 'failed': 2, 'vias': 2}
+K1_DRV                     {'connections': 2, 'routed': 1, 'failed': 1}
+K1_GATE                    {'connections': 2, 'routed': 2, 'vias': 4}
+K2_DRV                     {'connections': 2, 'routed': 2, 'vias': 4}
+K2_FB                      {'connections': 3, 'routed': 2, 'failed': 1, 'vias': 4}
+K2_GATE                    {'connections': 2, 'routed': 2, 'vias': 4}
+K3_DRV                     {'connections': 2, 'routed': 2, 'vias': 2}
+K3_GATE                    {'connections': 2, 'routed': 1, 'failed': 1, 'vias': 2}
+K4_DRV                     {'connections': 2, 'routed': 1, 'failed': 1, 'vias': 2}
+K4_GATE                    {'connections': 2, 'routed': 2, 'vias': 4}
+LED_AUX_A                  {'connections': 1, 'routed': 1, 'vias': 4}
+LED_CONN                   {'connections': 1, 'failed': 1}
+LED_CONN_A                 {'connections': 1, 'routed': 1}
+LED_HUB_A                  {'connections': 1, 'failed': 1}
+LED_ISO                    {'connections': 1, 'failed': 1}
+LED_ISO_A                  {'connections': 1, 'routed': 1}
+LED_PWR_A                  {'connections': 1, 'routed': 1, 'vias': 2}
+PORT_EN                    {'connections': 3, 'routed': 3, 'vias': 6}
+PORT_FAULT_N               {'connections': 3, 'routed': 1, 'failed': 2, 'vias': 2}
+PORT_ILIM                  {'connections': 2, 'routed': 2}
+PRTPWR2                    {'connections': 1, 'routed': 1}
+RUN                        {'connections': 5, 'routed': 5, 'vias': 16}
+SHIELD_HOST                {'connections': 5, 'routed': 5, 'vias': 2}
+SWCLK                      {'connections': 2, 'failed': 2}
+SWDIO                      {'connections': 2, 'routed': 1, 'failed': 1}
+UART_RX                    {'connections': 2, 'routed': 1, 'failed': 1, 'vias': 1}
+UART_TX                    {'connections': 2, 'routed': 1, 'failed': 1, 'vias': 1}
+VBUS_INHIBIT               {'connections': 2, 'failed': 2}
+SYS_3V3                    {'connections': 57, 'routed': 16, 'failed': 41, 'vias': 15}
+GND                        {'connections': 118, 'routed': 67, 'failed': 51, 'vias': 52, 'timed_out': True}
+---- retry on B.Cu
+USB_UP_DM                  {'connections': 1, 'failed': 1}
+RP_USB_DP                  {'connections': 1, 'failed': 1}
+USB_DN2_DP                 {'connections': 1, 'failed': 1}
+USB_DN2_DM                 {'connections': 1, 'failed': 1}
+HOST_VBUS                  {'connections': 7, 'failed': 7}
+EXT_5V                     {'connections': 3, 'failed': 3}
+SYS_5V                     {'connections': 5, 'routed': 1, 'failed': 4, 'vias': 1}
+DUT_VBUS_PROTECTED         {'connections': 2, 'failed': 2}
+DUT_VBUS_SENSED            {'connections': 1, 'failed': 1}
+INA_INN                    {'connections': 1, 'routed': 1, 'vias': 4}
+RP_XOUT                    {'connections': 1, 'failed': 1}
+HUB_XO                     {'connections': 2, 'failed': 2}
+QSPI_SD0                   {'connections': 1, 'failed': 1}
+QSPI_SD2                   {'connections': 1, 'failed': 1}
+BTN_AUX                    {'connections': 1, 'failed': 1}
+BTN_RESET                  {'connections': 2, 'failed': 2}
+BTN_USB                    {'connections': 2, 'failed': 2}
+HUB_CRFILT                 {'connections': 1, 'failed': 1}
+HUB_PLLFILT                {'connections': 1, 'failed': 1}
+HUB_RBIAS                  {'connections': 1, 'failed': 1}
+HUB_RESET_N                {'connections': 1, 'failed': 1}
+HUB_SCL                    {'connections': 2, 'failed': 2}
+HUB_SDA                    {'connections': 3, 'failed': 3}
+HUB_SMB_PU                 {'connections': 1, 'failed': 1}
+INA_ALERT                  {'connections': 2, 'failed': 2}
+INA_SCL                    {'connections': 2, 'failed': 2}
+INA_SDA                    {'connections': 2, 'failed': 2}
+K1_DRV                     {'connections': 1, 'failed': 1}
+K2_FB                      {'connections': 1, 'failed': 1}
+K3_GATE                    {'connections': 1, 'failed': 1}
+K4_DRV                     {'connections': 1, 'failed': 1}
+LED_CONN                   {'connections': 1, 'failed': 1}
+LED_HUB_A                  {'connections': 1, 'failed': 1}
+LED_ISO                    {'connections': 1, 'failed': 1}
+PORT_FAULT_N               {'connections': 2, 'failed': 2}
+SWCLK                      {'connections': 2, 'failed': 2}
+SWDIO                      {'connections': 1, 'failed': 1}
+UART_RX                    {'connections': 1, 'failed': 1}
+UART_TX                    {'connections': 1, 'failed': 1}
+VBUS_INHIBIT               {'connections': 2, 'failed': 2}
+SYS_3V3                    {'connections': 39, 'failed': 39}
+GND                        {'connections': 51, 'routed': 5, 'failed': 46, 'vias': 10}
+saved
+FAILED/PARTIAL: {"USB_UP_DM": {"connections": 1, "failed": 1}, "RP_USB_DP": {"connections": 1, "failed": 1}, "USB_DN2_DP": {"connections": 1, "failed": 1}, "USB_DN2_DM": {"connections": 1, "failed": 1}, "HOST_VBUS": {"connections": 7, "failed": 7}, "EXT_5V": {"connections": 3, "failed": 3}, "SYS_5V": {"connections": 5, "routed": 1, "failed": 4, "vias": 1}, "DUT_VBUS_PROTECTED": {"connections": 2, "failed": 2}, "DUT_VBUS_SENSED": {"connections": 1, "failed": 1}, "RP_XOUT": {"connections": 1, "failed": 1}, "HUB_XO": {"connections": 2, "failed": 2}, "QSPI_SD0": {"connections": 1, "failed": 1}, "QSPI_SD2": {"connections": 1, "failed": 1}, "BTN_AUX": {"connections": 1, "failed": 1}, "BTN_RESET": {"connections": 2, "failed": 2}, "BTN_USB": {"connections": 2, "failed": 2}, "HUB_CRFILT": {"connections": 1, "failed": 1}, "HUB_PLLFILT": {"connections": 1, "failed": 1}, "HUB_RBIAS": {"connections": 1, "failed": 1}, "HUB_RESET_N": {"connections": 1, "failed": 1}, "HUB_SCL": {"connections": 2, "failed": 2}, "HUB_SDA": {"connections": 3, "failed": 3}, "HUB_SMB_PU": {"connections": 1, "failed": 1}, "INA_ALERT": {"connections": 2, "failed": 2}, "INA_SCL": {"connections": 2, "failed": 2}, "INA_SDA": {"connections": 2, "failed": 2}, "K1_DRV": {"connections": 1, "failed": 1}, "K2_FB": {"connections": 1, "failed": 1}, "K3_GATE": {"connections": 1, "failed": 1}, "K4_DRV": {"connections": 1, "failed": 1}, "LED_CONN": {"connections": 1, "failed": 1}, "LED_HUB_A": {"connections": 1, "failed": 1}, "LED_ISO": {"connections": 1, "failed": 1}, "PORT_FAULT_N": {"connections": 2, "failed": 2}, "SWCLK": {"connections": 2, "failed": 2}, "SWDIO": {"connections": 1, "failed": 1}, "UART_RX": {"connections": 1, "failed": 1}, "UART_TX": {"connections": 1, "failed": 1}, "VBUS_INHIBIT": {"connections": 2, "failed": 2}, "SYS_3V3": {"connections": 39, "failed": 39}, "GND": {"connections": 51, "routed": 5, "failed": 46, "vias": 10}}

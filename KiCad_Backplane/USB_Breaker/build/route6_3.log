@@ -1,0 +1,50 @@
+RP_USB_DP                  {'connections': 1, 'routed': 1}
+RP_USB_DM                  {'connections': 1, 'failed': 1, 'why': ['no path keeps every clearance, after rip-up and retry']}
+RP_XOUT                    {'connections': 1, 'routed': 1}
+RP_XIN                     {'connections': 2, 'routed': 2, 'vias': 2}
+RP_1V1                     {'connections': 5, 'routed': 5, 'vias': 4}
+QSPI_SD0                   {'connections': 1, 'routed': 1, 'vias': 2}
+QSPI_SD1                   {'connections': 1, 'routed': 1, 'vias': 2}
+QSPI_SD2                   {'connections': 1, 'routed': 1, 'vias': 2}
+QSPI_SD3                   {'connections': 1, 'routed': 1, 'vias': 2}
+QSPI_SCLK                  {'connections': 1, 'failed': 1, 'why': ['no path keeps every clearance, after rip-up and retry']}
+QSPI_SS                    {'connections': 3, 'routed': 3, 'vias': 4}
+RUN                        {'connections': 5, 'routed': 5, 'vias': 4}
+SWCLK                      {'connections': 2, 'routed': 1, 'failed': 1, 'why': ['no path keeps every clearance, after rip-up and retry']}
+SWDIO                      {'connections': 2, 'routed': 1, 'failed': 1, 'why': ['no path keeps every clearance, after rip-up and retry']}
+UART_TX                    {'connections': 2, 'routed': 2, 'vias': 3}
+UART_RX                    {'connections': 2, 'routed': 2, 'vias': 3}
+LED_ISO                    {'connections': 1, 'routed': 1, 'vias': 2}
+LED_CONN                   {'connections': 1, 'routed': 1, 'vias': 2}
+BTN_AUX                    {'connections': 3, 'routed': 2, 'failed': 1, 'vias': 2, 'why': ['no path keeps every clearance, after rip-up and retry']}
+BTN_RESET                  {'connections': 3, 'routed': 1, 'failed': 2, 'why': ['no path keeps every clearance, after rip-up and retry']}
+BTN_USB                    {'connections': 3, 'routed': 3, 'vias': 4}
+K1_DRV                     {'connections': 2, 'routed': 2}
+VBUS_INHIBIT               {'connections': 2, 'routed': 2, 'vias': 4}
+PORT_FAULT_N               {'connections': 3, 'routed': 3, 'vias': 5}
+INA_SDA                    {'connections': 3, 'routed': 3, 'vias': 5}
+INA_SCL                    {'connections': 3, 'routed': 3, 'vias': 5}
+INA_ALERT                  {'connections': 3, 'routed': 2, 'failed': 1, 'vias': 2, 'why': ['no path keeps every clearance, after rip-up and retry']}
+HUB_SCL                    {'connections': 3, 'routed': 1, 'failed': 2, 'why': ['no path keeps every clearance, after rip-up and retry']}
+HUB_SDA                    {'connections': 3, 'routed': 1, 'failed': 2, 'vias': 2, 'why': ['no path keeps every clearance, after rip-up and retry']}
+HUB_SMB_PU                 {'connections': 2, 'routed': 1, 'failed': 1, 'vias': 2, 'why': ['no path keeps every clearance, after rip-up and retry']}
+HUB_RESET_N                {'connections': 5, 'routed': 4, 'failed': 1, 'vias': 4, 'why': ['no path keeps every clearance, after rip-up and retry']}
+AUX1_DRV                   {'connections': 1, 'routed': 1, 'vias': 2}
+AUX2_DRV                   {'connections': 1, 'routed': 1, 'vias': 2}
+AUX3_DRV                   {'connections': 1, 'failed': 1, 'why': ['no path keeps every clearance, after rip-up and retry']}
+AUX4_DRV                   {'connections': 1, 'routed': 1, 'vias': 2}
+EXP_GP27                   {'connections': 1, 'failed': 1, 'why': ['no path keeps every clearance, after rip-up and retry']}
+EXP_GP28                   {'connections': 1, 'failed': 1, 'why': ['no path keeps every clearance, after rip-up and retry']}
+EXP_SCL                    {'connections': 2, 'routed': 2, 'vias': 3}
+EXP_SDA                    {'connections': 2, 'routed': 1, 'failed': 1, 'vias': 1, 'why': ['no path keeps every clearance, after rip-up and retry']}
+EXT_SENSE                  {'connections': 3, 'routed': 2, 'failed': 1, 'vias': 2, 'why': ['no path keeps every clearance, after rip-up and retry']}
+K2_DRV                     {'connections': 2, 'routed': 2}
+K2_FB                      {'connections': 3, 'routed': 2, 'failed': 1, 'why': ['no path keeps every clearance, after rip-up and retry']}
+K3_DRV                     {'connections': 2, 'routed': 2, 'vias': 2}
+K4_DRV                     {'connections': 2, 'routed': 1, 'failed': 1, 'why': ['no path keeps every clearance, after rip-up and retry']}
+USB_DN2_DP                 {'connections': 1, 'routed': 1, 'vias': 3}
+USB_DN2_DM                 {'connections': 1, 'failed': 1, 'why': ['no path keeps every clearance, after rip-up and retry']}
+SYS_5V                     {'connections': 26, 'routed': 25, 'failed': 1, 'vias': 26, 'why': ['no path keeps every clearance, after rip-up and retry']}
+DUT_VBUS_PROTECTED         {'connections': 5, 'routed': 5, 'vias': 6}
+saved
+FAILED/PARTIAL: {"RP_USB_DM": {"connections": 1, "failed": 1, "why": ["no path keeps every clearance, after rip-up and retry"]}, "QSPI_SCLK": {"connections": 1, "failed": 1, "why": ["no path keeps every clearance, after rip-up and retry"]}, "SWCLK": {"connections": 2, "routed": 1, "failed": 1, "why": ["no path keeps every clearance, after rip-up and retry"]}, "SWDIO": {"connections": 2, "routed": 1, "failed": 1, "why": ["no path keeps every clearance, after rip-up and retry"]}, "BTN_AUX": {"connections": 3, "routed": 2, "failed": 1, "vias": 2, "why": ["no path keeps every clearance, after rip-up and retry"]}, "BTN_RESET": {"connections": 3, "routed": 1, "failed": 2, "why": ["no path keeps every clearance, after rip-up and retry"]}, "INA_ALERT": {"connections": 3, "routed": 2, "failed": 1, "vias": 2, "why": ["no path keeps every clearance, after rip-up and retry"]}, "HUB_SCL": {"connections": 3, "routed": 1, "failed": 2, "why": ["no path keeps every clearance, after rip-up and retry"]}, "HUB_SDA": {"connections": 3, "routed": 1, "failed": 2, "vias": 2, "why": ["no path keeps every clearance, after rip-up and retry"]}, "HUB_SMB_PU": {"connections": 2, "routed": 1, "failed": 1, "vias": 2, "why": ["no path keeps every clearance, after rip-up and retry"]}, "HUB_RESET_N": {"connections": 5, "routed": 4, "failed": 1, "vias": 4, "why": ["no path keeps every clearance, after rip-up and retry"]}, "AUX3_DRV": {"connections": 1, "failed": 1, "why": ["no path keeps every clearance, after rip-up and retry"]}, "EXP_GP27": {"connections": 1, "failed": 1, "why": ["no path keeps every clearance, after rip-up and retry"]}, "EXP_GP28": {"connections": 1, "failed": 1, "why": ["no path keeps every clearance, after rip-up and retry"]}, "EXP_SDA": {"connections": 2, "routed": 1, "failed": 1, "vias": 1, "why": ["no path keeps every clearance, after rip-up and retry"]}, "EXT_SENSE": {"connections": 3, "routed": 2, "failed": 1, "vias": 2, "why": ["no path keeps every clearance, after rip-up and retry"]}, "K2_FB": {"connections": 3, "routed": 2, "failed": 1, "why": ["no path keeps every clearance, after rip-up and retry"]}, "K4_DRV": {"connections": 2, "routed": 1, "failed": 1, "why": ["no path keeps every clearance, after rip-up and retry"]}, "USB_DN2_DM": {"connections": 1, "failed": 1, "why": ["no path keeps every clearance, after rip-up and retry"]}, "SYS_5V": {"connections": 26, "routed": 25, "failed": 1, "vias": 26, "why": ["no path keeps every clearance, after rip-up and retry"]}}

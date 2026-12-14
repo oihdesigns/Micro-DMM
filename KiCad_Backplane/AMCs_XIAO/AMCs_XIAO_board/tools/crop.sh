@@ -1,6 +1,6 @@
 #!/bin/sh
 # tools/crop.sh out.png x0 y0 x1 y1 [layers] [dpi]   -- render a board region (mm), zone fills stripped
-K="/c/Users/Nick/AppData/Local/Programs/Backplane-KiCad/10.99.0-bp.6/bin/kicad-cli.exe"
+K="/c/Program Files/KiCad/backplane-kicad-windows-x86_64-10.99.0-bp.13.5/bin/kicad-cli.exe"
 L=${6:-F.Cu,B.Cu,F.Fab,Edge.Cuts}
 py -3 -c "
 import sys; sys.path.insert(0,'tools'); import sexp

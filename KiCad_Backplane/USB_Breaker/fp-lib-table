@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "USB_Breaker")(type "KiCad")(uri "${KIPRJMOD}/USB_Breaker.pretty")(options "")(descr "USB_Breaker project footprints"))
+)

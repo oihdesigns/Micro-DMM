@@ -1,0 +1,5145 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-13T16:33:42",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.99.0",
+    "schematic_parity": [],
+    "source": "USB_Breaker.kicad_pcb",
+    "unconnected_items": [
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [SYS_5V] of U2 on F.Cu",
+                    "pos": {
+                        "x": 114.26,
+                        "y": 127.25
+                    },
+                    "uuid": "6307ef26-314a-510a-a7cb-e4fd8f6c4541"
+                },
+                {
+                    "description": "Track [SYS_5V] on F.Cu, length 0.5600 mm",
+                    "pos": {
+                        "x": 115.74,
+                        "y": 127.25
+                    },
+                    "uuid": "e1328d7b-c010-4972-b922-79f65435a709"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 3 [USB_DN2_DM] of U4 on F.Cu",
+                    "pos": {
+                        "x": 121.0,
+                        "y": 115.9375
+                    },
+                    "uuid": "648031f2-88c3-5127-be8a-3be0aae53384"
+                },
+                {
+                    "description": "Pad 8 [USB_DN2_DM] of K3 on F.Cu",
+                    "pos": {
+                        "x": 168.0,
+                        "y": 136.28
+                    },
+                    "uuid": "a89ba5da-0ba3-5aef-9e14-d64cb7682bc6"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 6 [EXP_GP27] of J7",
+                    "pos": {
+                        "x": 122.7,
+                        "y": 102.6
+                    },
+                    "uuid": "8f453d37-552a-5f52-b1f8-26fb25c5f29e"
+                },
+                {
+                    "description": "Pad 39 [EXP_GP27] of U5 on F.Cu",
+                    "pos": {
+                        "x": 143.4375,
+                        "y": 123.6
+                    },
+                    "uuid": "ea7c9fd3-1445-51b2-ab8e-f63843ca785c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [HUB_SCL] on F.Cu, length 4.4548 mm",
+                    "pos": {
+                        "x": 124.175,
+                        "y": 110.8
+                    },
+                    "uuid": "05a6f0cc-df92-4832-b1fc-eff38d31ef4a"
+                },
+                {
+                    "description": "Pad 9 [HUB_SCL] of U5 on F.Cu",
+                    "pos": {
+                        "x": 136.5625,
+                        "y": 125.6
+                    },
+                    "uuid": "b20ba546-64b5-5c6f-962d-75e777c99f09"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "PTH pad 7 [EXP_GP28] of J7",
+                    "pos": {
+                        "x": 125.24,
+                        "y": 102.6
+                    },
+                    "uuid": "065b0399-7ebd-5fa4-82d3-6e3fbab24874"
+                },
+                {
+                    "description": "Pad 40 [EXP_GP28] of U5 on F.Cu",
+                    "pos": {
+                        "x": 143.4375,
+                        "y": 123.2
+                    },
+                    "uuid": "3fccedb3-667b-5966-807a-97c9fb30264d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 6 [QSPI_SCLK] of U6 on F.Cu",
+                    "pos": {
+                        "x": 132.25,
+                        "y": 116.575
+                    },
+                    "uuid": "fc7c94a5-5cbf-535b-b305-82a08d746a7b"
+                },
+                {
+                    "description": "Pad 52 [QSPI_SCLK] of U5 on F.Cu",
+                    "pos": {
+                        "x": 139.0,
+                        "y": 121.5625
+                    },
+                    "uuid": "24498aea-7b80-52b0-93ba-6aec716e7e4b"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 4 [EXP_SDA] of U5 on F.Cu",
+                    "pos": {
+                        "x": 136.5625,
+                        "y": 123.6
+                    },
+                    "uuid": "3e9365d3-6fff-531b-b14c-4f002583edc9"
+                },
+                {
+                    "description": "Track [EXP_SDA] on F.Cu, length 0.4243 mm",
+                    "pos": {
+                        "x": 132.85,
+                        "y": 111.125
+                    },
+                    "uuid": "b8932410-9bbc-40d4-9c80-ed469842dc77"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 8 [HUB_SDA] of U5 on F.Cu",
+                    "pos": {
+                        "x": 136.5625,
+                        "y": 125.2
+                    },
+                    "uuid": "9d9be77b-81de-5f7b-8c12-474a568e2b54"
+                },
+                {
+                    "description": "Pad 2 [HUB_SDA] of R19 on F.Cu",
+                    "pos": {
+                        "x": 146.9,
+                        "y": 119.075
+                    },
+                    "uuid": "76089e58-9a8b-5ea7-994f-54b8a30d85a1"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 8 [HUB_SDA] of U5 on F.Cu",
+                    "pos": {
+                        "x": 136.5625,
+                        "y": 125.2
+                    },
+                    "uuid": "9d9be77b-81de-5f7b-8c12-474a568e2b54"
+                },
+                {
+                    "description": "Track [HUB_SDA] on F.Cu, length 0.9899 mm",
+                    "pos": {
+                        "x": 128.625,
+                        "y": 112.8
+                    },
+                    "uuid": "dc5183ee-8197-4121-840d-c9a33d01253c"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 9 [HUB_SCL] of U5 on F.Cu",
+                    "pos": {
+                        "x": 136.5625,
+                        "y": 125.6
+                    },
+                    "uuid": "b20ba546-64b5-5c6f-962d-75e777c99f09"
+                },
+                {
+                    "description": "Pad 2 [HUB_SCL] of R20 on F.Cu",
+                    "pos": {
+                        "x": 148.375,
+                        "y": 126.05
+                    },
+                    "uuid": "b4197f10-9a12-5b5d-aaf0-f4f4c7553e77"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 11 [HUB_RESET_N] of U5 on F.Cu",
+                    "pos": {
+                        "x": 136.5625,
+                        "y": 126.4
+                    },
+                    "uuid": "82a2ab41-1359-583f-a943-6a929610ec74"
+                },
+                {
+                    "description": "Track [HUB_RESET_N] on F.Cu, length 0.5250 mm",
+                    "pos": {
+                        "x": 131.25,
+                        "y": 111.45
+                    },
+                    "uuid": "15d6da33-5dee-40af-8a2d-a895481bdda7"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 16 [K4_DRV] of U5 on F.Cu",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 128.4375
+                    },
+                    "uuid": "0a6b416e-304d-55b8-9236-14dfb0b8ed14"
+                },
+                {
+                    "description": "Track [K4_DRV] on F.Cu, length 0.6000 mm",
+                    "pos": {
+                        "x": 137.7,
+                        "y": 139.075
+                    },
+                    "uuid": "6865043d-14ee-4d0c-98a6-c7c091102dac"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [RP_USB_DM] of R23 on F.Cu",
+                    "pos": {
+                        "x": 140.95,
+                        "y": 115.075
+                    },
+                    "uuid": "9b3076b3-f4d1-50ca-bc4c-53afe55f98e9"
+                },
+                {
+                    "description": "Pad 46 [RP_USB_DM] of U5 on F.Cu",
+                    "pos": {
+                        "x": 141.4,
+                        "y": 121.5625
+                    },
+                    "uuid": "d2708a6c-da36-5589-8e27-f1152bce32c5"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 25 [SWDIO] of U5 on F.Cu",
+                    "pos": {
+                        "x": 141.4,
+                        "y": 128.4375
+                    },
+                    "uuid": "59833081-21ce-565c-a10e-dd2e5f6a74d6"
+                },
+                {
+                    "description": "Track [SWDIO] on F.Cu, length 0.9617 mm",
+                    "pos": {
+                        "x": 154.4,
+                        "y": 121.05
+                    },
+                    "uuid": "055ec5c1-d9cc-4fda-9bbd-3af2ecea64b0"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 27 [AUX3_DRV] of U5 on F.Cu",
+                    "pos": {
+                        "x": 142.2,
+                        "y": 128.4375
+                    },
+                    "uuid": "3e0939a4-4758-5fbf-a45e-f8a89d53922e"
+                },
+                {
+                    "description": "Pad 1 [AUX3_DRV] of R55 on F.Cu",
+                    "pos": {
+                        "x": 149.725,
+                        "y": 127.75
+                    },
+                    "uuid": "01d8ba3d-0ea0-57da-9b44-55503f623b0a"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 30 [BTN_RESET] of U5 on F.Cu",
+                    "pos": {
+                        "x": 143.4375,
+                        "y": 127.2
+                    },
+                    "uuid": "f88bd4a7-38f9-5c89-87ec-b23dad651c9d"
+                },
+                {
+                    "description": "Track [BTN_RESET] on F.Cu, length 6.0000 mm",
+                    "pos": {
+                        "x": 171.6,
+                        "y": 159.725
+                    },
+                    "uuid": "439af217-2dbf-43e2-aaac-78ecead63872"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 1 [HUB_SMB_PU] of R19 on F.Cu",
+                    "pos": {
+                        "x": 146.9,
+                        "y": 120.725
+                    },
+                    "uuid": "3f4e62b5-cbc7-535d-9e1c-b226d94c0abe"
+                },
+                {
+                    "description": "Track [HUB_SMB_PU] on In2.Cu, length 0.7000 mm",
+                    "pos": {
+                        "x": 143.925,
+                        "y": 121.85
+                    },
+                    "uuid": "3086f80e-a66b-4d01-89df-c087bbf0c183"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [EXT_SENSE] on F.Cu, length 2.1213 mm",
+                    "pos": {
+                        "x": 148.425,
+                        "y": 124.1
+                    },
+                    "uuid": "a17ea435-5f2b-42c6-a7ab-5cc9cf8a3355"
+                },
+                {
+                    "description": "Pad 38 [EXT_SENSE] of U5 on F.Cu",
+                    "pos": {
+                        "x": 143.4375,
+                        "y": 124.0
+                    },
+                    "uuid": "d78f856e-db7f-5931-9645-8e5316518358"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Pad 2 [BTN_RESET] of R60 on F.Cu",
+                    "pos": {
+                        "x": 147.3,
+                        "y": 115.875
+                    },
+                    "uuid": "24b344d4-e9da-52af-86e1-4d0dc17dd7f3"
+                },
+                {
+                    "description": "Pad 30 [BTN_RESET] of U5 on F.Cu",
+                    "pos": {
+                        "x": 143.4375,
+                        "y": 127.2
+                    },
+                    "uuid": "f88bd4a7-38f9-5c89-87ec-b23dad651c9d"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [SWCLK] on F.Cu, length 2.3500 mm",
+                    "pos": {
+                        "x": 150.0,
+                        "y": 120.35
+                    },
+                    "uuid": "86259b6f-da73-4e03-9981-cff1f92ba122"
+                },
+                {
+                    "description": "Pad 24 [SWCLK] of U5 on F.Cu",
+                    "pos": {
+                        "x": 141.0,
+                        "y": 128.4375
+                    },
+                    "uuid": "97692c8b-1194-5418-a539-111ae2bf5c17"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [INA_ALERT] on F.Cu, length 1.5750 mm",
+                    "pos": {
+                        "x": 154.5,
+                        "y": 158.35
+                    },
+                    "uuid": "7512be10-3ebc-4c14-b3bd-7d059f5ef068"
+                },
+                {
+                    "description": "Track [INA_ALERT] on F.Cu, length 1.0500 mm",
+                    "pos": {
+                        "x": 136.5625,
+                        "y": 126.8
+                    },
+                    "uuid": "d65732eb-395f-4a0d-b7bf-da5397c0c757"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [BTN_AUX] on F.Cu, length 13.3643 mm",
+                    "pos": {
+                        "x": 164.575,
+                        "y": 133.5
+                    },
+                    "uuid": "45c43b6c-1787-4a5f-b4f4-b203d143f8e2"
+                },
+                {
+                    "description": "Pad 31 [BTN_AUX] of U5 on F.Cu",
+                    "pos": {
+                        "x": 143.4375,
+                        "y": 126.8
+                    },
+                    "uuid": "3d972654-c2e9-5b61-b068-7d03ead55d83"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        },
+        {
+            "description": "Missing connection between items",
+            "items": [
+                {
+                    "description": "Track [K2_FB] on F.Cu, length 0.7250 mm",
+                    "pos": {
+                        "x": 159.7,
+                        "y": 151.075
+                    },
+                    "uuid": "3021a8a2-3407-4863-ab5c-42ed62c5ca4b"
+                },
+                {
+                    "description": "Pad 35 [K2_FB] of U5 on F.Cu",
+                    "pos": {
+                        "x": 143.4375,
+                        "y": 125.2
+                    },
+                    "uuid": "a4d286e4-d2bb-5564-90e6-e652623b81fe"
+                }
+            ],
+            "severity": "error",
+            "type": "unconnected_items"
+        }
+    ],
+    "violations": [
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [DUT_DP_ISOLATED] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 178.0,
+                        "y": 131.5
+                    },
+                    "uuid": "b1716477-b0d1-5d47-9108-a5659e6db282"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 100.0
+                    },
+                    "uuid": "5b91ad81-a8e6-5e3e-a2bb-a2d026b8bb64"
+                },
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 101.2,
+                        "y": 108.3
+                    },
+                    "uuid": "7abeef8d-db92-4e88-b3d6-7c7e4efa4938"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 100.0
+                    },
+                    "uuid": "5b91ad81-a8e6-5e3e-a2bb-a2d026b8bb64"
+                },
+                {
+                    "description": "Segment of J1 on F.Silkscreen",
+                    "pos": {
+                        "x": 101.2,
+                        "y": 117.7
+                    },
+                    "uuid": "bd122681-67e3-4c23-b564-57e345c7c818"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 100.0
+                    },
+                    "uuid": "5b91ad81-a8e6-5e3e-a2bb-a2d026b8bb64"
+                },
+                {
+                    "description": "Polygon of J2 on F.Silkscreen",
+                    "pos": {
+                        "x": 100.28,
+                        "y": 128.0
+                    },
+                    "uuid": "7a62eded-ef31-48c8-93b7-faf955800668"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 100.0
+                    },
+                    "uuid": "5b91ad81-a8e6-5e3e-a2bb-a2d026b8bb64"
+                },
+                {
+                    "description": "Reference field of U3",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 141.6
+                    },
+                    "uuid": "095b50a5-76ce-476b-aa10-37a37fa441f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Silkscreen clipped by board edge",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 100.0,
+                        "y": 100.0
+                    },
+                    "uuid": "5b91ad81-a8e6-5e3e-a2bb-a2d026b8bb64"
+                },
+                {
+                    "description": "Polygon of J5 on F.Silkscreen",
+                    "pos": {
+                        "x": 111.5,
+                        "y": 164.72
+                    },
+                    "uuid": "4baa8306-04c8-45aa-a203-3ddf6d818c4d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_edge_clearance"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [SYS_3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 140.6,
+                        "y": 120.6
+                    },
+                    "uuid": "4f5a6467-ac93-5666-8f27-1a0f1b0ca4b7"
+                },
+                {
+                    "description": "Via [SYS_3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 140.2,
+                        "y": 120.6
+                    },
+                    "uuid": "cb6ca29c-6b1e-5f3c-893b-db2300403f06"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled hole too close to other hole (board setup constraints min 0.2500 mm; actual 0.2000 mm)",
+            "items": [
+                {
+                    "description": "Via [SYS_3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.6,
+                        "y": 120.6
+                    },
+                    "uuid": "40cb959e-5372-5b19-95c0-ce90e84c2f4f"
+                },
+                {
+                    "description": "Via [SYS_3V3] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 142.2,
+                        "y": 120.6
+                    },
+                    "uuid": "73eba468-e4b6-5e44-8e1f-c5a4b766299c"
+                }
+            ],
+            "severity": "warning",
+            "type": "hole_to_hole"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.32,
+                        "y": 109.75
+                    },
+                    "uuid": "32ac4a33-fd0b-5132-8135-497b5b08ddaf"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.32,
+                        "y": 109.75
+                    },
+                    "uuid": "a84b87a5-2d14-5b7e-b901-3a6fa8c9ea36"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Drilled holes co-located",
+            "items": [
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.32,
+                        "y": 116.25
+                    },
+                    "uuid": "918704db-527c-5d31-9286-a648f21aea6d"
+                },
+                {
+                    "description": "Via [GND] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 108.32,
+                        "y": 116.25
+                    },
+                    "uuid": "eb565e99-f9ea-5b89-810b-a5d3ce28eee0"
+                }
+            ],
+            "severity": "warning",
+            "type": "holes_co_located"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U3",
+                    "pos": {
+                        "x": 100.3,
+                        "y": 141.6
+                    },
+                    "uuid": "095b50a5-76ce-476b-aa10-37a37fa441f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'EXT 5V IN' on F.Silkscreen",
+                    "pos": {
+                        "x": 101.6,
+                        "y": 129.75
+                    },
+                    "uuid": "2ce00645-c2bf-5cc6-8719-b64cb156370a"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D3",
+                    "pos": {
+                        "x": 102.1,
+                        "y": 149.17
+                    },
+                    "uuid": "c22b6606-e14e-54fd-bc69-82abe98e8ae7"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D10",
+                    "pos": {
+                        "x": 105.8,
+                        "y": 155.77
+                    },
+                    "uuid": "35ef568f-b7ca-5b1a-ae1d-7eafb4b4c1a3"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "PCB text '+5V' on F.Silkscreen",
+                    "pos": {
+                        "x": 107.2,
+                        "y": 128.0
+                    },
+                    "uuid": "9c403311-1648-5bf0-ab75-fe6ee7db3dda"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'GND' on F.Silkscreen",
+                    "pos": {
+                        "x": 107.2,
+                        "y": 131.5
+                    },
+                    "uuid": "eb1cfe7e-8521-53eb-96ef-c827ff76d6dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J7",
+                    "pos": {
+                        "x": 107.62,
+                        "y": 102.6
+                    },
+                    "uuid": "8a1e137a-f48c-5d3c-8215-5ee8060f5db8"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D1",
+                    "pos": {
+                        "x": 110.823,
+                        "y": 116.195
+                    },
+                    "uuid": "ba6fc0fe-3dcf-4071-a3db-32bac24f436c"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J2",
+                    "pos": {
+                        "x": 108.52,
+                        "y": 129.75
+                    },
+                    "uuid": "e2038bd3-e87d-567f-80f3-645123f99ea9"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J1",
+                    "pos": {
+                        "x": 108.845,
+                        "y": 113.0
+                    },
+                    "uuid": "a144ce76-cc23-44fb-8108-bf18e64a4c3d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '3V3' on F.Silkscreen",
+                    "pos": {
+                        "x": 110.0,
+                        "y": 104.6
+                    },
+                    "uuid": "6187c0c3-fc32-58f5-bd8b-cc21e2bd8b13"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D1",
+                    "pos": {
+                        "x": 110.823,
+                        "y": 116.195
+                    },
+                    "uuid": "ba6fc0fe-3dcf-4071-a3db-32bac24f436c"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U1",
+                    "pos": {
+                        "x": 111.4,
+                        "y": 115.4
+                    },
+                    "uuid": "cc568f9d-c173-59e9-9726-2c48b5e99262"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'NC1' on F.Silkscreen",
+                    "pos": {
+                        "x": 111.5,
+                        "y": 159.0
+                    },
+                    "uuid": "0b9a76ba-f94f-59a3-8081-b25f588bd830"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'TX' on F.Silkscreen",
+                    "pos": {
+                        "x": 112.54,
+                        "y": 104.6
+                    },
+                    "uuid": "5d9a73ff-c4c2-5705-996e-388ce3c8c79a"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q1",
+                    "pos": {
+                        "x": 113.2,
+                        "y": 131.2
+                    },
+                    "uuid": "780b3e38-9499-541f-a73c-35fb521d6d1c"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U2",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 125.3
+                    },
+                    "uuid": "f0167ac4-5c70-43c2-b60c-1d0f74c31e43"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'COM1' on F.Silkscreen",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 159.0
+                    },
+                    "uuid": "4acde0ed-583c-5d20-a8b8-0e6a41b34c1d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'RX' on F.Silkscreen",
+                    "pos": {
+                        "x": 115.08,
+                        "y": 104.6
+                    },
+                    "uuid": "63214910-b05d-573e-8de1-4442c2e130e8"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Y1",
+                    "pos": {
+                        "x": 115.6,
+                        "y": 117.35
+                    },
+                    "uuid": "c5b44bf1-eecd-5840-8021-25e7af098e71"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q7",
+                    "pos": {
+                        "x": 116.7,
+                        "y": 135.4
+                    },
+                    "uuid": "74e31be2-b4d2-506b-b9bb-22d0b50f0de7"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'SDA' on F.Silkscreen",
+                    "pos": {
+                        "x": 117.62,
+                        "y": 104.6
+                    },
+                    "uuid": "2225c1b0-ad57-5360-be24-c145da6b18e3"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U4",
+                    "pos": {
+                        "x": 117.7,
+                        "y": 113.0
+                    },
+                    "uuid": "cc203e05-1088-56ef-a3ae-09fa2637b75d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D6",
+                    "pos": {
+                        "x": 159.55,
+                        "y": 120.35
+                    },
+                    "uuid": "5c813cbc-84b5-45a4-a0aa-35d3573110db"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'NO1' on F.Silkscreen",
+                    "pos": {
+                        "x": 118.5,
+                        "y": 159.0
+                    },
+                    "uuid": "d0916177-835b-51f9-8a9e-ba4b3f16bd72"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'HOST REFERENCED - 3.3V ONLY, NOT 5V TOLERANT' on F.Silkscreen",
+                    "pos": {
+                        "x": 118.9,
+                        "y": 100.75
+                    },
+                    "uuid": "04b30925-c709-5a62-b5a9-1eaffad3d4c4"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'SCL' on F.Silkscreen",
+                    "pos": {
+                        "x": 120.16,
+                        "y": 104.6
+                    },
+                    "uuid": "19f56667-7355-5447-8a78-23277a2c60eb"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J5",
+                    "pos": {
+                        "x": 120.25,
+                        "y": 156.48
+                    },
+                    "uuid": "e60ce39a-4f26-53bc-884e-ee435e1b3ac2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'K4 FLOATING CONTACTS <=30VDC 1A' on F.Silkscreen",
+                    "pos": {
+                        "x": 120.25,
+                        "y": 164.1
+                    },
+                    "uuid": "e9e62426-044a-59c3-a4c6-01d5c5125d13"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of K4",
+                    "pos": {
+                        "x": 120.4,
+                        "y": 140.6
+                    },
+                    "uuid": "37c3f61a-9c3c-5867-ae57-be0ab88cab79"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D5",
+                    "pos": {
+                        "x": 120.72,
+                        "y": 121.05
+                    },
+                    "uuid": "5ff33a25-27b4-55d1-ba60-d4a65a453381"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'NC2' on F.Silkscreen",
+                    "pos": {
+                        "x": 122.0,
+                        "y": 159.0
+                    },
+                    "uuid": "e34d17f0-8026-5582-b24a-b9680dfee5eb"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'GP27' on F.Silkscreen",
+                    "pos": {
+                        "x": 122.7,
+                        "y": 104.6
+                    },
+                    "uuid": "6704d6b1-ba81-5307-bdd2-df5ba6f03c40"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'GP28' on F.Silkscreen",
+                    "pos": {
+                        "x": 125.24,
+                        "y": 104.6
+                    },
+                    "uuid": "bb885458-4077-5b0e-a164-85d25537dbd6"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'COM2' on F.Silkscreen",
+                    "pos": {
+                        "x": 125.5,
+                        "y": 159.0
+                    },
+                    "uuid": "29d41439-ddf2-5fda-8cac-ad94be42493b"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'GND' on F.Silkscreen",
+                    "pos": {
+                        "x": 127.78,
+                        "y": 104.6
+                    },
+                    "uuid": "c1cd5d38-6192-5833-b591-fffb6dae1a70"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'NO2' on F.Silkscreen",
+                    "pos": {
+                        "x": 129.0,
+                        "y": 159.0
+                    },
+                    "uuid": "c4b5df47-70af-5981-a943-07f9e31415ff"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of SW4",
+                    "pos": {
+                        "x": 174.6,
+                        "y": 157.85
+                    },
+                    "uuid": "0fc88032-8838-49cb-b728-e0b2251840d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'USB_Breaker rev A' on B.Silkscreen",
+                    "pos": {
+                        "x": 130.0,
+                        "y": 164.1
+                    },
+                    "uuid": "f502e35f-53a4-537f-9319-d5e24d3457db"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U6",
+                    "pos": {
+                        "x": 130.05,
+                        "y": 118.0
+                    },
+                    "uuid": "8ba86603-eca2-5eb3-85f7-42feb0ea023d"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D4",
+                    "pos": {
+                        "x": 130.2,
+                        "y": 109.6
+                    },
+                    "uuid": "79190826-681c-4fdc-b12c-3f8b6154fbab"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J6",
+                    "pos": {
+                        "x": 133.62,
+                        "y": 102.6
+                    },
+                    "uuid": "4a29d616-0462-5756-859c-e72ed4baf962"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D6",
+                    "pos": {
+                        "x": 159.55,
+                        "y": 120.35
+                    },
+                    "uuid": "5c813cbc-84b5-45a4-a0aa-35d3573110db"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)",
+            "items": [
+                {
+                    "description": "PCB text '+5V' on F.Silkscreen",
+                    "pos": {
+                        "x": 136.0,
+                        "y": 104.6
+                    },
+                    "uuid": "2150aa86-d919-58fe-8912-4dbab1ae4336"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'AUX1' on F.Silkscreen",
+                    "pos": {
+                        "x": 138.54,
+                        "y": 104.6
+                    },
+                    "uuid": "f28b4937-f144-5f6f-a757-0ca8f8138619"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q6",
+                    "pos": {
+                        "x": 138.85,
+                        "y": 148.85
+                    },
+                    "uuid": "361ed038-b459-5a73-a084-45e4bb2eea76"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Y2",
+                    "pos": {
+                        "x": 139.0,
+                        "y": 132.35
+                    },
+                    "uuid": "fc785d50-6302-5190-b271-35728013a7ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D6",
+                    "pos": {
+                        "x": 159.55,
+                        "y": 120.35
+                    },
+                    "uuid": "5c813cbc-84b5-45a4-a0aa-35d3573110db"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q8",
+                    "pos": {
+                        "x": 139.65,
+                        "y": 103.9
+                    },
+                    "uuid": "c372200d-a43e-5797-b799-5ee030a0e4c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U5",
+                    "pos": {
+                        "x": 140.0,
+                        "y": 120.17
+                    },
+                    "uuid": "1c962e63-c887-5f00-aefc-087b13006425"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'AUX2' on F.Silkscreen",
+                    "pos": {
+                        "x": 141.08,
+                        "y": 104.6
+                    },
+                    "uuid": "d1d21a63-984f-5ff4-a7d5-5cde74f94a53"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'AUX OUT open-drain 100mA ea' on F.Silkscreen",
+                    "pos": {
+                        "x": 142.35,
+                        "y": 100.75
+                    },
+                    "uuid": "2ea63746-c3b8-566d-8074-a68b3b5bfafb"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'AUX3' on F.Silkscreen",
+                    "pos": {
+                        "x": 143.62,
+                        "y": 104.6
+                    },
+                    "uuid": "c19e99d1-8833-5a41-b2af-f99fceb70dcf"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q9",
+                    "pos": {
+                        "x": 143.95,
+                        "y": 104.15
+                    },
+                    "uuid": "a4ab71bf-91a8-5dc2-b335-808cee792868"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U8",
+                    "pos": {
+                        "x": 145.0,
+                        "y": 153.45
+                    },
+                    "uuid": "6ee4f3ba-4d16-5cbb-9e7b-1bedd793e2cc"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D6",
+                    "pos": {
+                        "x": 159.55,
+                        "y": 120.35
+                    },
+                    "uuid": "5c813cbc-84b5-45a4-a0aa-35d3573110db"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q5",
+                    "pos": {
+                        "x": 145.95,
+                        "y": 146.85
+                    },
+                    "uuid": "7683aafa-3034-5afe-b480-737b35306b36"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'AUX4' on F.Silkscreen",
+                    "pos": {
+                        "x": 146.16,
+                        "y": 104.6
+                    },
+                    "uuid": "46abcb89-c073-5b72-9ca8-8ac3e2bfd5c7"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'Not a safety isolation device. NC relays reconnect the DUT on power loss.' on B.Silkscreen",
+                    "pos": {
+                        "x": 147.5,
+                        "y": 162.4
+                    },
+                    "uuid": "f8d82725-9d5a-51cd-85ac-1659cc5242da"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J3",
+                    "pos": {
+                        "x": 147.62,
+                        "y": 118.0
+                    },
+                    "uuid": "c4d7b5a3-1fa1-5d4f-99b0-5e0882b491a5"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q10",
+                    "pos": {
+                        "x": 148.15,
+                        "y": 104.1
+                    },
+                    "uuid": "c80dc0e5-3b8d-536d-b68d-b013f90df5c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of SW4",
+                    "pos": {
+                        "x": 174.6,
+                        "y": 157.85
+                    },
+                    "uuid": "0fc88032-8838-49cb-b728-e0b2251840d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'GND' on F.Silkscreen",
+                    "pos": {
+                        "x": 148.7,
+                        "y": 104.6
+                    },
+                    "uuid": "9e5ec7d7-1177-5563-bde4-ac2de27a54f8"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D6",
+                    "pos": {
+                        "x": 159.55,
+                        "y": 120.35
+                    },
+                    "uuid": "5c813cbc-84b5-45a4-a0aa-35d3573110db"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q11",
+                    "pos": {
+                        "x": 150.05,
+                        "y": 102.25
+                    },
+                    "uuid": "60354f9f-fa09-5f5a-a6c8-44c51e9b8fb8"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U9",
+                    "pos": {
+                        "x": 152.05,
+                        "y": 156.2
+                    },
+                    "uuid": "4ddf386f-8386-5afe-8499-ea673289ff97"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D6",
+                    "pos": {
+                        "x": 159.55,
+                        "y": 120.35
+                    },
+                    "uuid": "5c813cbc-84b5-45a4-a0aa-35d3573110db"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D6",
+                    "pos": {
+                        "x": 159.55,
+                        "y": 120.35
+                    },
+                    "uuid": "5c813cbc-84b5-45a4-a0aa-35d3573110db"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q3",
+                    "pos": {
+                        "x": 161.65,
+                        "y": 154.5
+                    },
+                    "uuid": "abf7407b-7a66-5b49-96d0-0ca291dfcc1c"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q2",
+                    "pos": {
+                        "x": 164.05,
+                        "y": 120.55
+                    },
+                    "uuid": "3eecd2e0-336b-588d-bb50-00f3f54d47c2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of Q4",
+                    "pos": {
+                        "x": 164.05,
+                        "y": 137.55
+                    },
+                    "uuid": "671a746e-0d5c-5803-9df2-c3626fb1eb85"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of SW4",
+                    "pos": {
+                        "x": 174.6,
+                        "y": 157.85
+                    },
+                    "uuid": "0fc88032-8838-49cb-b728-e0b2251840d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'USB TOGGLE' on F.Silkscreen",
+                    "pos": {
+                        "x": 165.6,
+                        "y": 158.0
+                    },
+                    "uuid": "eb9b5626-b5d9-50cd-8ae1-f40532cc5715"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D6",
+                    "pos": {
+                        "x": 159.55,
+                        "y": 120.35
+                    },
+                    "uuid": "5c813cbc-84b5-45a4-a0aa-35d3573110db"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of K4",
+                    "pos": {
+                        "x": 120.4,
+                        "y": 140.6
+                    },
+                    "uuid": "37c3f61a-9c3c-5867-ae57-be0ab88cab79"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of K4",
+                    "pos": {
+                        "x": 120.4,
+                        "y": 140.6
+                    },
+                    "uuid": "37c3f61a-9c3c-5867-ae57-be0ab88cab79"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of K4",
+                    "pos": {
+                        "x": 120.4,
+                        "y": 140.6
+                    },
+                    "uuid": "37c3f61a-9c3c-5867-ae57-be0ab88cab79"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D15",
+                    "pos": {
+                        "x": 168.67,
+                        "y": 162.4
+                    },
+                    "uuid": "e606cbfb-6e77-54fc-a671-4a883f3d6d10"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'CONN' on F.Silkscreen",
+                    "pos": {
+                        "x": 170.1,
+                        "y": 159.4
+                    },
+                    "uuid": "186b56f0-3b7d-5ac5-98ef-0070e1c6fbb9"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of SW4",
+                    "pos": {
+                        "x": 174.6,
+                        "y": 157.85
+                    },
+                    "uuid": "0fc88032-8838-49cb-b728-e0b2251840d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'DUT RESET' on F.Silkscreen",
+                    "pos": {
+                        "x": 174.6,
+                        "y": 158.0
+                    },
+                    "uuid": "f0a9d9fb-3659-59ac-965a-2f18aad17f89"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of D16",
+                    "pos": {
+                        "x": 177.67,
+                        "y": 162.4
+                    },
+                    "uuid": "e4d0056d-1d79-53a8-8d83-574712831874"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of U7",
+                    "pos": {
+                        "x": 178.2,
+                        "y": 130.1
+                    },
+                    "uuid": "78252f22-7105-531e-8caf-b2eb76ccf2d4"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'ISOL' on F.Silkscreen",
+                    "pos": {
+                        "x": 179.1,
+                        "y": 159.4
+                    },
+                    "uuid": "77050e2f-b824-5932-9ac8-328de63978b2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of J4",
+                    "pos": {
+                        "x": 180.8,
+                        "y": 132.5
+                    },
+                    "uuid": "59930078-21e5-59ca-b200-9edd5eb9d446"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of SW4",
+                    "pos": {
+                        "x": 174.6,
+                        "y": 157.85
+                    },
+                    "uuid": "0fc88032-8838-49cb-b728-e0b2251840d2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'AUX TOGGLE' on F.Silkscreen",
+                    "pos": {
+                        "x": 183.6,
+                        "y": 158.0
+                    },
+                    "uuid": "bfe5cfc7-8a42-5618-b7b4-a1e71860bab2"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'ISOLATED DUT DOMAIN' on F.Silkscreen",
+                    "pos": {
+                        "x": 188.8,
+                        "y": 123.1
+                    },
+                    "uuid": "88db1460-a544-59a8-9e34-bd1fd8087c8a"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)",
+            "items": [
+                {
+                    "description": "PCB text 'NC = CONNECTED' on F.Silkscreen",
+                    "pos": {
+                        "x": 188.8,
+                        "y": 142.1
+                    },
+                    "uuid": "3e863295-4e31-503c-b088-096b1cb9a73c"
+                }
+            ],
+            "severity": "warning",
+            "type": "text_height"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of D3",
+                    "pos": {
+                        "x": 102.1,
+                        "y": 149.17
+                    },
+                    "uuid": "c22b6606-e14e-54fd-bc69-82abe98e8ae7"
+                },
+                {
+                    "description": "Pad 1 [SYS_5V] of C8 on F.Cu",
+                    "pos": {
+                        "x": 102.5,
+                        "y": 148.85
+                    },
+                    "uuid": "abdb312e-d260-5442-af16-2b07cae57339"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                },
+                {
+                    "description": "Pad 1 [SYS_3V3] of C10 on F.Cu",
+                    "pos": {
+                        "x": 104.675,
+                        "y": 150.85
+                    },
+                    "uuid": "91cea851-e448-501b-95d2-96113615d1e1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of D10",
+                    "pos": {
+                        "x": 105.8,
+                        "y": 155.77
+                    },
+                    "uuid": "35ef568f-b7ca-5b1a-ae1d-7eafb4b4c1a3"
+                },
+                {
+                    "description": "Pad 1 [SYS_5V] of R50 on F.Cu",
+                    "pos": {
+                        "x": 104.975,
+                        "y": 155.05
+                    },
+                    "uuid": "eaf77f62-7b86-5dff-a749-fc2505d07de4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of D10",
+                    "pos": {
+                        "x": 105.8,
+                        "y": 155.77
+                    },
+                    "uuid": "35ef568f-b7ca-5b1a-ae1d-7eafb4b4c1a3"
+                },
+                {
+                    "description": "Pad 2 [LED_AUX_A] of R50 on F.Cu",
+                    "pos": {
+                        "x": 106.625,
+                        "y": 155.05
+                    },
+                    "uuid": "3c9ecde9-8a8d-5cb1-b957-393037dafc09"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                },
+                {
+                    "description": "PTH pad SH [SHIELD_HOST] of J1",
+                    "pos": {
+                        "x": 106.33,
+                        "y": 117.32
+                    },
+                    "uuid": "36880318-a899-5302-952c-b6f2ffc13bfb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                },
+                {
+                    "description": "Pad 3 [EXT_IN] of Q1 on F.Cu",
+                    "pos": {
+                        "x": 110.8,
+                        "y": 132.1375
+                    },
+                    "uuid": "b0b1c407-3d29-5dd1-a472-1ff693448561"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of D1",
+                    "pos": {
+                        "x": 110.823,
+                        "y": 116.195
+                    },
+                    "uuid": "ba6fc0fe-3dcf-4071-a3db-32bac24f436c"
+                },
+                {
+                    "description": "Pad 2 [GND] of R2 on F.Cu",
+                    "pos": {
+                        "x": 111.025,
+                        "y": 115.8
+                    },
+                    "uuid": "99d36008-61c1-5257-8de0-af0889268dbd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U1",
+                    "pos": {
+                        "x": 111.4,
+                        "y": 115.4
+                    },
+                    "uuid": "cc568f9d-c173-59e9-9726-2c48b5e99262"
+                },
+                {
+                    "description": "Pad 2 [GND] of R2 on F.Cu",
+                    "pos": {
+                        "x": 111.025,
+                        "y": 115.8
+                    },
+                    "uuid": "99d36008-61c1-5257-8de0-af0889268dbd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Q1",
+                    "pos": {
+                        "x": 113.2,
+                        "y": 131.2
+                    },
+                    "uuid": "780b3e38-9499-541f-a73c-35fb521d6d1c"
+                },
+                {
+                    "description": "Pad 1 [EXT_PFET_G] of R4 on F.Cu",
+                    "pos": {
+                        "x": 113.375,
+                        "y": 130.25
+                    },
+                    "uuid": "70462e55-eb1a-57ef-8702-ceb9e03292c7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U2",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 125.3
+                    },
+                    "uuid": "f0167ac4-5c70-43c2-b60c-1d0f74c31e43"
+                },
+                {
+                    "description": "Pad 1 [EXT_5V] of C4 on F.Cu",
+                    "pos": {
+                        "x": 114.525,
+                        "y": 124.8
+                    },
+                    "uuid": "b38cbee3-6b46-5496-a98b-6e978f69cafd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                },
+                {
+                    "description": "Pad 1 [HUB_XI] of Y1 on F.Cu",
+                    "pos": {
+                        "x": 114.5,
+                        "y": 120.65
+                    },
+                    "uuid": "e8b207b4-f37e-542c-9575-e6f1ed893141"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'RX' on F.Silkscreen",
+                    "pos": {
+                        "x": 115.08,
+                        "y": 104.6
+                    },
+                    "uuid": "63214910-b05d-573e-8de1-4442c2e130e8"
+                },
+                {
+                    "description": "Pad 2 [GND] of C21 on F.Cu",
+                    "pos": {
+                        "x": 115.3,
+                        "y": 105.925
+                    },
+                    "uuid": "435c6f31-d79b-5783-8d4d-4d5ae487ade0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U2",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 125.3
+                    },
+                    "uuid": "f0167ac4-5c70-43c2-b60c-1d0f74c31e43"
+                },
+                {
+                    "description": "Pad 2 [GND] of C4 on F.Cu",
+                    "pos": {
+                        "x": 116.075,
+                        "y": 124.8
+                    },
+                    "uuid": "0dc7c249-ea5d-59fa-839a-60e67e653036"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Y1",
+                    "pos": {
+                        "x": 115.6,
+                        "y": 117.35
+                    },
+                    "uuid": "c5b44bf1-eecd-5840-8021-25e7af098e71"
+                },
+                {
+                    "description": "Pad 1 [SYS_3V3] of C14 on F.Cu",
+                    "pos": {
+                        "x": 116.2,
+                        "y": 116.83
+                    },
+                    "uuid": "331cad26-e4e0-5fce-851f-fb6f82ccdb22"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                },
+                {
+                    "description": "Pad 2 [GND] of Y1 on F.Cu",
+                    "pos": {
+                        "x": 116.7,
+                        "y": 120.65
+                    },
+                    "uuid": "4f6d68cf-62e8-5762-9add-a84ff97738ea"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of D6",
+                    "pos": {
+                        "x": 159.55,
+                        "y": 120.35
+                    },
+                    "uuid": "5c813cbc-84b5-45a4-a0aa-35d3573110db"
+                },
+                {
+                    "description": "Pad 3 [K4_COIL] of Q7 on F.Cu",
+                    "pos": {
+                        "x": 117.6375,
+                        "y": 137.8
+                    },
+                    "uuid": "27a5a4ef-f3e5-52a1-b043-2bf8db7c9386"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'GP27' on F.Silkscreen",
+                    "pos": {
+                        "x": 122.7,
+                        "y": 104.6
+                    },
+                    "uuid": "6704d6b1-ba81-5307-bdd2-df5ba6f03c40"
+                },
+                {
+                    "description": "Pad 1 [HOST_VBUS] of R11 on F.Cu",
+                    "pos": {
+                        "x": 122.425,
+                        "y": 106.9
+                    },
+                    "uuid": "1b2ca67b-2bcb-5832-9421-ec3b2ecb2735"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'GP28' on F.Silkscreen",
+                    "pos": {
+                        "x": 125.24,
+                        "y": 104.6
+                    },
+                    "uuid": "bb885458-4077-5b0e-a164-85d25537dbd6"
+                },
+                {
+                    "description": "Pad 2 [GND] of R12 on F.Cu",
+                    "pos": {
+                        "x": 125.75,
+                        "y": 105.275
+                    },
+                    "uuid": "e2464329-9c21-5b3d-a759-d5cca9b2fc04"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'GP28' on F.Silkscreen",
+                    "pos": {
+                        "x": 125.24,
+                        "y": 104.6
+                    },
+                    "uuid": "bb885458-4077-5b0e-a164-85d25537dbd6"
+                },
+                {
+                    "description": "Pad 1 [HUB_VBUS_DET] of R12 on F.Cu",
+                    "pos": {
+                        "x": 125.75,
+                        "y": 106.925
+                    },
+                    "uuid": "54e8e601-5dc4-5da8-8de3-ac16afbeb99d"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                },
+                {
+                    "description": "Pad 1 [SYS_3V3] of R45 on F.Cu",
+                    "pos": {
+                        "x": 125.975,
+                        "y": 123.85
+                    },
+                    "uuid": "2cdc10a1-8021-5dbe-add0-44ff6ed0b50c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                },
+                {
+                    "description": "Pad 2 [INA_SDA] of R45 on F.Cu",
+                    "pos": {
+                        "x": 127.625,
+                        "y": 123.85
+                    },
+                    "uuid": "23b548a0-761d-5ff5-9859-f1bb84c8fd9c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'GND' on F.Silkscreen",
+                    "pos": {
+                        "x": 127.78,
+                        "y": 104.6
+                    },
+                    "uuid": "c1cd5d38-6192-5833-b591-fffb6dae1a70"
+                },
+                {
+                    "description": "Pad 2 [GND] of C22 on F.Cu",
+                    "pos": {
+                        "x": 127.45,
+                        "y": 105.275
+                    },
+                    "uuid": "673d8da4-681c-5a49-b0d5-893a50c22c7f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U6",
+                    "pos": {
+                        "x": 130.05,
+                        "y": 118.0
+                    },
+                    "uuid": "8ba86603-eca2-5eb3-85f7-42feb0ea023d"
+                },
+                {
+                    "description": "Pad 1 [SYS_3V3] of C23 on F.Cu",
+                    "pos": {
+                        "x": 129.6,
+                        "y": 117.58
+                    },
+                    "uuid": "daabab72-aa98-564e-b963-6c69e931d926"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of D4",
+                    "pos": {
+                        "x": 130.2,
+                        "y": 109.6
+                    },
+                    "uuid": "79190826-681c-4fdc-b12c-3f8b6154fbab"
+                },
+                {
+                    "description": "Pad 2 [HUB_RESET_N] of R13 on F.Cu",
+                    "pos": {
+                        "x": 129.675,
+                        "y": 109.35
+                    },
+                    "uuid": "3106c170-1185-59f4-8563-705bca591608"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                },
+                {
+                    "description": "Pad 1 [SYS_5V] of C50 on F.Cu",
+                    "pos": {
+                        "x": 131.05,
+                        "y": 101.4
+                    },
+                    "uuid": "3a920b1d-56ad-5a49-a79f-ea89478dd792"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text '+5V' on F.Silkscreen",
+                    "pos": {
+                        "x": 136.0,
+                        "y": 104.6
+                    },
+                    "uuid": "2150aa86-d919-58fe-8912-4dbab1ae4336"
+                },
+                {
+                    "description": "Pad 2 [AUX1_OUT] of D11 on F.Cu",
+                    "pos": {
+                        "x": 136.65,
+                        "y": 105.95
+                    },
+                    "uuid": "5e21557a-7327-570d-8c35-7522713acf33"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                },
+                {
+                    "description": "Pad 1 [K4_DRV] of R48 on F.Cu",
+                    "pos": {
+                        "x": 137.7,
+                        "y": 139.075
+                    },
+                    "uuid": "19dc840a-0a97-5006-bb3c-b35cac9ed151"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of Y2",
+                    "pos": {
+                        "x": 139.0,
+                        "y": 132.35
+                    },
+                    "uuid": "fc785d50-6302-5190-b271-35728013a7ae"
+                },
+                {
+                    "description": "Pad 1 [RP_XOUT] of R21 on F.Cu",
+                    "pos": {
+                        "x": 138.325,
+                        "y": 132.05
+                    },
+                    "uuid": "a9848141-832f-59e1-8e0f-7853e1ac93b5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'AUX1' on F.Silkscreen",
+                    "pos": {
+                        "x": 138.54,
+                        "y": 104.6
+                    },
+                    "uuid": "f28b4937-f144-5f6f-a757-0ca8f8138619"
+                },
+                {
+                    "description": "Pad 1 [AUX1_GATE] of Q8 on F.Cu",
+                    "pos": {
+                        "x": 138.7125,
+                        "y": 105.35
+                    },
+                    "uuid": "fd2b67d0-6164-5d02-bb0a-a587d3c8b1aa"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of D6",
+                    "pos": {
+                        "x": 159.55,
+                        "y": 120.35
+                    },
+                    "uuid": "5c813cbc-84b5-45a4-a0aa-35d3573110db"
+                },
+                {
+                    "description": "Pad 2 [GND] of Q8 on F.Cu",
+                    "pos": {
+                        "x": 138.7125,
+                        "y": 107.25
+                    },
+                    "uuid": "659f0a4f-515f-546a-8c91-8461ef549399"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'AUX2' on F.Silkscreen",
+                    "pos": {
+                        "x": 141.08,
+                        "y": 104.6
+                    },
+                    "uuid": "d1d21a63-984f-5ff4-a7d5-5cde74f94a53"
+                },
+                {
+                    "description": "Pad 3 [AUX1_OUT] of Q8 on F.Cu",
+                    "pos": {
+                        "x": 140.5875,
+                        "y": 106.3
+                    },
+                    "uuid": "c013071b-3d49-5628-9ca1-3cbc3c6d114e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'AUX3' on F.Silkscreen",
+                    "pos": {
+                        "x": 143.62,
+                        "y": 104.6
+                    },
+                    "uuid": "c19e99d1-8833-5a41-b2af-f99fceb70dcf"
+                },
+                {
+                    "description": "Pad 1 [AUX2_GATE] of Q9 on F.Cu",
+                    "pos": {
+                        "x": 143.0125,
+                        "y": 105.6
+                    },
+                    "uuid": "60f17cd7-bf07-5a18-95d4-ee3e7af516fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U8",
+                    "pos": {
+                        "x": 145.0,
+                        "y": 153.45
+                    },
+                    "uuid": "6ee4f3ba-4d16-5cbb-9e7b-1bedd793e2cc"
+                },
+                {
+                    "description": "Pad 1 [SYS_5V] of C44 on F.Cu",
+                    "pos": {
+                        "x": 144.125,
+                        "y": 154.1
+                    },
+                    "uuid": "d992272c-7e19-5d1e-a756-a6f686bd0528"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U8",
+                    "pos": {
+                        "x": 145.0,
+                        "y": 153.45
+                    },
+                    "uuid": "6ee4f3ba-4d16-5cbb-9e7b-1bedd793e2cc"
+                },
+                {
+                    "description": "Pad 2 [GND] of C44 on F.Cu",
+                    "pos": {
+                        "x": 145.675,
+                        "y": 154.1
+                    },
+                    "uuid": "a3b0bc65-3b9b-54ca-8c56-61fd14be07ec"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of D6",
+                    "pos": {
+                        "x": 159.55,
+                        "y": 120.35
+                    },
+                    "uuid": "5c813cbc-84b5-45a4-a0aa-35d3573110db"
+                },
+                {
+                    "description": "Pad 2 [GND] of Q10 on F.Cu",
+                    "pos": {
+                        "x": 147.2125,
+                        "y": 107.45
+                    },
+                    "uuid": "4536b3bf-08ba-5165-80b5-247d659d2d2a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of J3",
+                    "pos": {
+                        "x": 147.62,
+                        "y": 118.0
+                    },
+                    "uuid": "c4d7b5a3-1fa1-5d4f-99b0-5e0882b491a5"
+                },
+                {
+                    "description": "Pad 1 [SYS_3V3] of R60 on F.Cu",
+                    "pos": {
+                        "x": 147.3,
+                        "y": 117.525
+                    },
+                    "uuid": "cc43b300-5eae-58f8-915e-765f79986213"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                },
+                {
+                    "description": "Pad 1 [DUT_VBUS_PROTECTED] of C45 on F.Cu",
+                    "pos": {
+                        "x": 147.75,
+                        "y": 155.25
+                    },
+                    "uuid": "f1b8e0f8-173d-5a19-be60-6b49a293661f"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'GND' on F.Silkscreen",
+                    "pos": {
+                        "x": 148.7,
+                        "y": 104.6
+                    },
+                    "uuid": "9e5ec7d7-1177-5563-bde4-ac2de27a54f8"
+                },
+                {
+                    "description": "Pad 3 [AUX3_OUT] of Q10 on F.Cu",
+                    "pos": {
+                        "x": 149.0875,
+                        "y": 106.5
+                    },
+                    "uuid": "6b1c76e0-b4ef-592d-aa09-c71fb545c8c4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of D6",
+                    "pos": {
+                        "x": 159.55,
+                        "y": 120.35
+                    },
+                    "uuid": "5c813cbc-84b5-45a4-a0aa-35d3573110db"
+                },
+                {
+                    "description": "Pad 3 [AUX3_OUT] of Q10 on F.Cu",
+                    "pos": {
+                        "x": 149.0875,
+                        "y": 106.5
+                    },
+                    "uuid": "6b1c76e0-b4ef-592d-aa09-c71fb545c8c4"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                },
+                {
+                    "description": "Pad 2 [GND] of C45 on F.Cu",
+                    "pos": {
+                        "x": 149.65,
+                        "y": 155.25
+                    },
+                    "uuid": "c6f04737-a9f5-531d-9b3b-076c4f2db16a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                },
+                {
+                    "description": "Pad 1 [RUN] of SW2 on F.Cu",
+                    "pos": {
+                        "x": 150.125,
+                        "y": 136.5
+                    },
+                    "uuid": "239d8a71-a0ef-57dc-ab08-4270d9b2f7c7"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                },
+                {
+                    "description": "Pad 1 [INA_INP] of C48 on F.Cu",
+                    "pos": {
+                        "x": 151.4,
+                        "y": 158.475
+                    },
+                    "uuid": "a2a559a1-5faf-514a-b2ca-0493591fa9f1"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of U9",
+                    "pos": {
+                        "x": 152.05,
+                        "y": 156.2
+                    },
+                    "uuid": "4ddf386f-8386-5afe-8499-ea673289ff97"
+                },
+                {
+                    "description": "Pad 2 [INA_INN] of C48 on F.Cu",
+                    "pos": {
+                        "x": 151.4,
+                        "y": 156.925
+                    },
+                    "uuid": "c8a6e4ae-38b8-5383-8547-6597ee6cce5c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                },
+                {
+                    "description": "Pad 1 [SYS_3V3] of C49 on F.Cu",
+                    "pos": {
+                        "x": 158.7,
+                        "y": 156.225
+                    },
+                    "uuid": "5b0e8e76-859d-5d28-b52c-325275c5c79e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of D6",
+                    "pos": {
+                        "x": 159.55,
+                        "y": 120.35
+                    },
+                    "uuid": "5c813cbc-84b5-45a4-a0aa-35d3573110db"
+                },
+                {
+                    "description": "Pad 7 [unconnected-(K2-NO2-Pad7)] of K2 on F.Cu",
+                    "pos": {
+                        "x": 165.46,
+                        "y": 153.28
+                    },
+                    "uuid": "a2e3a401-d85f-50de-b97a-3dabdb8f8a33"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of K4",
+                    "pos": {
+                        "x": 120.4,
+                        "y": 140.6
+                    },
+                    "uuid": "37c3f61a-9c3c-5867-ae57-be0ab88cab79"
+                },
+                {
+                    "description": "Pad 2 [GND] of C39 on F.Cu",
+                    "pos": {
+                        "x": 168.0,
+                        "y": 122.0
+                    },
+                    "uuid": "7c4221c8-0b35-54f6-8c16-8563190adb46"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of K4",
+                    "pos": {
+                        "x": 120.4,
+                        "y": 140.6
+                    },
+                    "uuid": "37c3f61a-9c3c-5867-ae57-be0ab88cab79"
+                },
+                {
+                    "description": "Pad 2 [K2_COIL] of D7 on F.Cu",
+                    "pos": {
+                        "x": 167.8,
+                        "y": 156.45
+                    },
+                    "uuid": "c7b04672-cdd2-5636-92f8-b601a3c74871"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of D15",
+                    "pos": {
+                        "x": 168.67,
+                        "y": 162.4
+                    },
+                    "uuid": "e606cbfb-6e77-54fc-a671-4a883f3d6d10"
+                },
+                {
+                    "description": "Pad 2 [GND] of SW3 on F.Cu",
+                    "pos": {
+                        "x": 168.6,
+                        "y": 163.475
+                    },
+                    "uuid": "110e4d0d-5d9b-51f0-a499-038094001dcb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'CONN' on F.Silkscreen",
+                    "pos": {
+                        "x": 170.1,
+                        "y": 159.4
+                    },
+                    "uuid": "186b56f0-3b7d-5ac5-98ef-0070e1c6fbb9"
+                },
+                {
+                    "description": "Pad 1 [BTN_USB] of SW3 on F.Cu",
+                    "pos": {
+                        "x": 168.6,
+                        "y": 159.725
+                    },
+                    "uuid": "7cd5f9b8-a981-5951-aa42-d52351c37e7b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'CONN' on F.Silkscreen",
+                    "pos": {
+                        "x": 170.1,
+                        "y": 159.4
+                    },
+                    "uuid": "186b56f0-3b7d-5ac5-98ef-0070e1c6fbb9"
+                },
+                {
+                    "description": "Pad 1 [BTN_RESET] of SW4 on F.Cu",
+                    "pos": {
+                        "x": 171.6,
+                        "y": 159.725
+                    },
+                    "uuid": "29dc0581-6a2e-539d-b1dc-9a3eaeadcfe5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "Reference field of D16",
+                    "pos": {
+                        "x": 177.67,
+                        "y": 162.4
+                    },
+                    "uuid": "e4d0056d-1d79-53a8-8d83-574712831874"
+                },
+                {
+                    "description": "Pad 2 [GND] of SW4 on F.Cu",
+                    "pos": {
+                        "x": 177.6,
+                        "y": 163.475
+                    },
+                    "uuid": "e77086a4-fbd7-5097-8c24-f847dbaaa6d5"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'ISOLATED DUT DOMAIN' on F.Silkscreen",
+                    "pos": {
+                        "x": 188.8,
+                        "y": 123.1
+                    },
+                    "uuid": "88db1460-a544-59a8-9e34-bd1fd8087c8a"
+                },
+                {
+                    "description": "Pad 1 [DUT_SHIELD_ISOLATED] of R34 on F.Cu",
+                    "pos": {
+                        "x": 188.6,
+                        "y": 123.325
+                    },
+                    "uuid": "eaf42447-0635-5112-9911-ee61a348d750"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clipped by solder mask",
+            "items": [
+                {
+                    "description": "PCB text 'ISOLATED DUT DOMAIN' on F.Silkscreen",
+                    "pos": {
+                        "x": 188.8,
+                        "y": 123.1
+                    },
+                    "uuid": "88db1460-a544-59a8-9e34-bd1fd8087c8a"
+                },
+                {
+                    "description": "Pad 1 [DUT_SHIELD_ISOLATED] of C42 on F.Cu",
+                    "pos": {
+                        "x": 190.4,
+                        "y": 123.275
+                    },
+                    "uuid": "3bd71cc9-8072-5b06-9582-9aee3747df9a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_over_copper"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J2 on F.Silkscreen",
+                    "pos": {
+                        "x": 101.9,
+                        "y": 125.78
+                    },
+                    "uuid": "2b701733-44de-422c-9f86-5bda812d55e6"
+                },
+                {
+                    "description": "PCB text 'EXT 5V IN' on F.Silkscreen",
+                    "pos": {
+                        "x": 101.6,
+                        "y": 129.75
+                    },
+                    "uuid": "2ce00645-c2bf-5cc6-8719-b64cb156370a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C10 on F.Silkscreen",
+                    "pos": {
+                        "x": 105.30942,
+                        "y": 151.36
+                    },
+                    "uuid": "ab69f310-ed89-4fcd-8a0e-2d49dd768123"
+                },
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of D10",
+                    "pos": {
+                        "x": 105.8,
+                        "y": 155.77
+                    },
+                    "uuid": "35ef568f-b7ca-5b1a-ae1d-7eafb4b4c1a3"
+                },
+                {
+                    "description": "Segment of R50 on F.Silkscreen",
+                    "pos": {
+                        "x": 105.562742,
+                        "y": 155.5725
+                    },
+                    "uuid": "966694cd-ee58-425a-ac13-3314f285e223"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J2 on F.Silkscreen",
+                    "pos": {
+                        "x": 107.52,
+                        "y": 125.78
+                    },
+                    "uuid": "9be9ebf5-9ccc-4a36-9004-ef1c6614961f"
+                },
+                {
+                    "description": "Reference field of D1",
+                    "pos": {
+                        "x": 110.823,
+                        "y": 116.195
+                    },
+                    "uuid": "ba6fc0fe-3dcf-4071-a3db-32bac24f436c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J2 on F.Silkscreen",
+                    "pos": {
+                        "x": 107.52,
+                        "y": 125.78
+                    },
+                    "uuid": "9be9ebf5-9ccc-4a36-9004-ef1c6614961f"
+                },
+                {
+                    "description": "PCB text '+5V' on F.Silkscreen",
+                    "pos": {
+                        "x": 107.2,
+                        "y": 128.0
+                    },
+                    "uuid": "9c403311-1648-5bf0-ab75-fe6ee7db3dda"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J2 on F.Silkscreen",
+                    "pos": {
+                        "x": 107.52,
+                        "y": 125.78
+                    },
+                    "uuid": "9be9ebf5-9ccc-4a36-9004-ef1c6614961f"
+                },
+                {
+                    "description": "PCB text 'GND' on F.Silkscreen",
+                    "pos": {
+                        "x": 107.2,
+                        "y": 131.5
+                    },
+                    "uuid": "eb1cfe7e-8521-53eb-96ef-c827ff76d6dd"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D1 on F.Silkscreen",
+                    "pos": {
+                        "x": 108.74,
+                        "y": 117.1
+                    },
+                    "uuid": "ac1ec15f-fd78-49fd-bfd5-8a430ee2f97d"
+                },
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of D1 on F.Silkscreen",
+                    "pos": {
+                        "x": 108.74,
+                        "y": 119.1
+                    },
+                    "uuid": "5f079926-14ad-4e24-bcf7-919617cd5d4a"
+                },
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R2 on F.Silkscreen",
+                    "pos": {
+                        "x": 109.962742,
+                        "y": 116.3225
+                    },
+                    "uuid": "9bf5c671-b83a-4ef7-827a-af142590de27"
+                },
+                {
+                    "description": "Reference field of D1",
+                    "pos": {
+                        "x": 110.823,
+                        "y": 116.195
+                    },
+                    "uuid": "ba6fc0fe-3dcf-4071-a3db-32bac24f436c"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of D1",
+                    "pos": {
+                        "x": 110.823,
+                        "y": 116.195
+                    },
+                    "uuid": "ba6fc0fe-3dcf-4071-a3db-32bac24f436c"
+                },
+                {
+                    "description": "Reference field of U1",
+                    "pos": {
+                        "x": 111.4,
+                        "y": 115.4
+                    },
+                    "uuid": "cc568f9d-c173-59e9-9726-2c48b5e99262"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of Y1 on F.Silkscreen",
+                    "pos": {
+                        "x": 113.54,
+                        "y": 121.51
+                    },
+                    "uuid": "58473610-b7af-4d8b-9e5c-ccd77c6928fe"
+                },
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C4 on F.Silkscreen",
+                    "pos": {
+                        "x": 115.15942,
+                        "y": 125.31
+                    },
+                    "uuid": "b2da1a7d-01be-4853-9c9b-46dd9ca763c7"
+                },
+                {
+                    "description": "Reference field of U2",
+                    "pos": {
+                        "x": 115.0,
+                        "y": 125.3
+                    },
+                    "uuid": "f0167ac4-5c70-43c2-b60c-1d0f74c31e43"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R11 on F.Silkscreen",
+                    "pos": {
+                        "x": 123.012742,
+                        "y": 106.3775
+                    },
+                    "uuid": "1ba92bbe-95e7-45a1-960a-49bef9961533"
+                },
+                {
+                    "description": "PCB text 'GP27' on F.Silkscreen",
+                    "pos": {
+                        "x": 122.7,
+                        "y": 104.6
+                    },
+                    "uuid": "6704d6b1-ba81-5307-bdd2-df5ba6f03c40"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R12 on F.Silkscreen",
+                    "pos": {
+                        "x": 125.2275,
+                        "y": 106.337258
+                    },
+                    "uuid": "07798e2a-a776-45ab-a380-6371e2071049"
+                },
+                {
+                    "description": "PCB text 'GP28' on F.Silkscreen",
+                    "pos": {
+                        "x": 125.24,
+                        "y": 104.6
+                    },
+                    "uuid": "bb885458-4077-5b0e-a164-85d25537dbd6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R45 on F.Silkscreen",
+                    "pos": {
+                        "x": 126.562742,
+                        "y": 124.3725
+                    },
+                    "uuid": "380e1364-fae5-4763-8bb7-14620e868210"
+                },
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Circle of TP23 on F.Silkscreen",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 141.15
+                    },
+                    "uuid": "232e49b3-175c-43f1-906b-a67d81adeac2"
+                },
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'GND' on F.Silkscreen",
+                    "pos": {
+                        "x": 127.78,
+                        "y": 104.6
+                    },
+                    "uuid": "c1cd5d38-6192-5833-b591-fffb6dae1a70"
+                },
+                {
+                    "description": "Segment of C22 on F.Silkscreen",
+                    "pos": {
+                        "x": 127.96,
+                        "y": 106.19058
+                    },
+                    "uuid": "f9b91c8f-978a-473f-9a49-a12313149576"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of SW4",
+                    "pos": {
+                        "x": 174.6,
+                        "y": 157.85
+                    },
+                    "uuid": "0fc88032-8838-49cb-b728-e0b2251840d2"
+                },
+                {
+                    "description": "Circle of TP23 on F.Silkscreen",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 141.15
+                    },
+                    "uuid": "232e49b3-175c-43f1-906b-a67d81adeac2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SW4 on F.Silkscreen",
+                    "pos": {
+                        "x": 176.35,
+                        "y": 163.9
+                    },
+                    "uuid": "5b6164bf-5fe5-4953-b766-377eb7c94d4b"
+                },
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C50 on F.Silkscreen",
+                    "pos": {
+                        "x": 131.738748,
+                        "y": 102.135
+                    },
+                    "uuid": "50c6ac76-5efb-4766-aada-fd0df43d14b8"
+                },
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J6 on F.Silkscreen",
+                    "pos": {
+                        "x": 134.62,
+                        "y": 103.98
+                    },
+                    "uuid": "18ea6bc4-266d-4697-bb50-a69a33ae4614"
+                },
+                {
+                    "description": "Reference field of D6",
+                    "pos": {
+                        "x": 159.55,
+                        "y": 120.35
+                    },
+                    "uuid": "5c813cbc-84b5-45a4-a0aa-35d3573110db"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J6 on F.Silkscreen",
+                    "pos": {
+                        "x": 136.0,
+                        "y": 103.98
+                    },
+                    "uuid": "3ceb0188-18cb-49c5-a9f5-c8c843da30aa"
+                },
+                {
+                    "description": "Reference field of D6",
+                    "pos": {
+                        "x": 159.55,
+                        "y": 120.35
+                    },
+                    "uuid": "5c813cbc-84b5-45a4-a0aa-35d3573110db"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text '+5V' on F.Silkscreen",
+                    "pos": {
+                        "x": 136.0,
+                        "y": 104.6
+                    },
+                    "uuid": "2150aa86-d919-58fe-8912-4dbab1ae4336"
+                },
+                {
+                    "description": "Segment of D6 on F.Silkscreen",
+                    "pos": {
+                        "x": 157.19,
+                        "y": 121.35
+                    },
+                    "uuid": "e1b647a2-f10b-41c9-a10d-290cc557cf1b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Polygon of Q8 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.35,
+                        "y": 105.92
+                    },
+                    "uuid": "e1f3a17d-5f6b-434f-ab33-c80d9460d319"
+                },
+                {
+                    "description": "PCB text 'AUX1' on F.Silkscreen",
+                    "pos": {
+                        "x": 138.54,
+                        "y": 104.6
+                    },
+                    "uuid": "f28b4937-f144-5f6f-a757-0ca8f8138619"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'AUX1' on F.Silkscreen",
+                    "pos": {
+                        "x": 138.54,
+                        "y": 104.6
+                    },
+                    "uuid": "f28b4937-f144-5f6f-a757-0ca8f8138619"
+                },
+                {
+                    "description": "Segment of Q8 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.89,
+                        "y": 104.79
+                    },
+                    "uuid": "f7fde369-8be0-4d67-9768-de2f1d626859"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of Q8 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.89,
+                        "y": 106.69
+                    },
+                    "uuid": "c5a51518-f728-4d29-9d02-2cfc58b7864d"
+                },
+                {
+                    "description": "PCB text 'AUX1' on F.Silkscreen",
+                    "pos": {
+                        "x": 138.54,
+                        "y": 104.6
+                    },
+                    "uuid": "f28b4937-f144-5f6f-a757-0ca8f8138619"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J6 on F.Silkscreen",
+                    "pos": {
+                        "x": 137.27,
+                        "y": 103.98
+                    },
+                    "uuid": "8345f6db-396d-435d-8e23-948d63b7d1fe"
+                },
+                {
+                    "description": "Reference field of Q8",
+                    "pos": {
+                        "x": 139.65,
+                        "y": 103.9
+                    },
+                    "uuid": "c372200d-a43e-5797-b799-5ee030a0e4c9"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R21 on F.Silkscreen",
+                    "pos": {
+                        "x": 138.912742,
+                        "y": 132.5725
+                    },
+                    "uuid": "92f7948e-7083-4f85-ae8a-4e31bc6df119"
+                },
+                {
+                    "description": "Reference field of Y2",
+                    "pos": {
+                        "x": 139.0,
+                        "y": 132.35
+                    },
+                    "uuid": "fc785d50-6302-5190-b271-35728013a7ae"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'AUX OUT open-drain 100mA ea' on F.Silkscreen",
+                    "pos": {
+                        "x": 142.35,
+                        "y": 100.75
+                    },
+                    "uuid": "2ea63746-c3b8-566d-8074-a68b3b5bfafb"
+                },
+                {
+                    "description": "Segment of J6 on F.Silkscreen",
+                    "pos": {
+                        "x": 137.27,
+                        "y": 101.22
+                    },
+                    "uuid": "b2c401f8-b709-4bea-93e7-db9a828e5b99"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of Q9 on F.Silkscreen",
+                    "pos": {
+                        "x": 143.19,
+                        "y": 104.99
+                    },
+                    "uuid": "51f88818-232e-4f9d-83f7-fffb4ee3fa3a"
+                },
+                {
+                    "description": "PCB text 'AUX3' on F.Silkscreen",
+                    "pos": {
+                        "x": 143.62,
+                        "y": 104.6
+                    },
+                    "uuid": "c19e99d1-8833-5a41-b2af-f99fceb70dcf"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J6 on F.Silkscreen",
+                    "pos": {
+                        "x": 137.27,
+                        "y": 103.98
+                    },
+                    "uuid": "8345f6db-396d-435d-8e23-948d63b7d1fe"
+                },
+                {
+                    "description": "Reference field of Q9",
+                    "pos": {
+                        "x": 143.95,
+                        "y": 104.15
+                    },
+                    "uuid": "a4ab71bf-91a8-5dc2-b335-808cee792868"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of D6",
+                    "pos": {
+                        "x": 159.55,
+                        "y": 120.35
+                    },
+                    "uuid": "5c813cbc-84b5-45a4-a0aa-35d3573110db"
+                },
+                {
+                    "description": "Segment of Q9 on F.Silkscreen",
+                    "pos": {
+                        "x": 144.71,
+                        "y": 107.11
+                    },
+                    "uuid": "768d4535-465e-4015-b2fe-946c50cac94b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of U8",
+                    "pos": {
+                        "x": 145.0,
+                        "y": 153.45
+                    },
+                    "uuid": "6ee4f3ba-4d16-5cbb-9e7b-1bedd793e2cc"
+                },
+                {
+                    "description": "Segment of C44 on F.Silkscreen",
+                    "pos": {
+                        "x": 144.75942,
+                        "y": 153.59
+                    },
+                    "uuid": "f992794f-a8ab-4323-89b0-53d1aa29a9c3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C45 on F.Silkscreen",
+                    "pos": {
+                        "x": 148.438748,
+                        "y": 155.985
+                    },
+                    "uuid": "869f2829-be7f-4d3b-942b-abd233b92b42"
+                },
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'GND' on F.Silkscreen",
+                    "pos": {
+                        "x": 148.7,
+                        "y": 104.6
+                    },
+                    "uuid": "9e5ec7d7-1177-5563-bde4-ac2de27a54f8"
+                },
+                {
+                    "description": "Segment of Q10 on F.Silkscreen",
+                    "pos": {
+                        "x": 147.39,
+                        "y": 104.94
+                    },
+                    "uuid": "cfc73f82-9d6d-48ec-b72d-461d8ad141e0"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'GND' on F.Silkscreen",
+                    "pos": {
+                        "x": 148.7,
+                        "y": 104.6
+                    },
+                    "uuid": "9e5ec7d7-1177-5563-bde4-ac2de27a54f8"
+                },
+                {
+                    "description": "Segment of Q10 on F.Silkscreen",
+                    "pos": {
+                        "x": 148.91,
+                        "y": 104.94
+                    },
+                    "uuid": "c6eaa4a1-606e-480b-a9b9-a9c6179ea203"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J6 on F.Silkscreen",
+                    "pos": {
+                        "x": 137.27,
+                        "y": 103.98
+                    },
+                    "uuid": "8345f6db-396d-435d-8e23-948d63b7d1fe"
+                },
+                {
+                    "description": "Reference field of Q10",
+                    "pos": {
+                        "x": 148.15,
+                        "y": 104.1
+                    },
+                    "uuid": "c80dc0e5-3b8d-536d-b68d-b013f90df5c6"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 150.0,
+                        "y": 119.38
+                    },
+                    "uuid": "5f090538-41eb-43d2-8a5e-7c69522d2a60"
+                },
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of Q11",
+                    "pos": {
+                        "x": 150.05,
+                        "y": 102.25
+                    },
+                    "uuid": "60354f9f-fa09-5f5a-a6c8-44c51e9b8fb8"
+                },
+                {
+                    "description": "Segment of J6 on F.Silkscreen",
+                    "pos": {
+                        "x": 150.08,
+                        "y": 103.98
+                    },
+                    "uuid": "635310d6-601f-43ca-ab10-f0919f7209a3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 151.27,
+                        "y": 119.38
+                    },
+                    "uuid": "20e5d72b-d6c4-4846-8b3f-cb756b8a3c83"
+                },
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 151.27,
+                        "y": 119.38
+                    },
+                    "uuid": "d0980dcc-fd22-4564-aab8-d707a2026d4e"
+                },
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of J3 on F.Silkscreen",
+                    "pos": {
+                        "x": 151.27,
+                        "y": 119.38
+                    },
+                    "uuid": "d0980dcc-fd22-4564-aab8-d707a2026d4e"
+                },
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                },
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of Q3 on F.Silkscreen",
+                    "pos": {
+                        "x": 160.89,
+                        "y": 158.46
+                    },
+                    "uuid": "dc508026-f9f5-4697-afb4-3c8592e2d0f3"
+                },
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of Q3 on F.Silkscreen",
+                    "pos": {
+                        "x": 162.41,
+                        "y": 158.46
+                    },
+                    "uuid": "664f8208-7f3d-4cd6-ab9f-944910cd805c"
+                },
+                {
+                    "description": "Reference field of TP23",
+                    "pos": {
+                        "x": 137.8,
+                        "y": 139.702
+                    },
+                    "uuid": "ed08342a-eaee-43e9-b96e-1dd00b47763e"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of SW4",
+                    "pos": {
+                        "x": 174.6,
+                        "y": 157.85
+                    },
+                    "uuid": "0fc88032-8838-49cb-b728-e0b2251840d2"
+                },
+                {
+                    "description": "Segment of D6 on F.Silkscreen",
+                    "pos": {
+                        "x": 157.19,
+                        "y": 123.35
+                    },
+                    "uuid": "bb8e1113-3a33-4b8a-8d4d-dc28453c23b3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of SW4",
+                    "pos": {
+                        "x": 174.6,
+                        "y": 157.85
+                    },
+                    "uuid": "0fc88032-8838-49cb-b728-e0b2251840d2"
+                },
+                {
+                    "description": "PCB text 'USB TOGGLE' on F.Silkscreen",
+                    "pos": {
+                        "x": 165.6,
+                        "y": 158.0
+                    },
+                    "uuid": "eb9b5626-b5d9-50cd-8ae1-f40532cc5715"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of K4",
+                    "pos": {
+                        "x": 120.4,
+                        "y": 140.6
+                    },
+                    "uuid": "37c3f61a-9c3c-5867-ae57-be0ab88cab79"
+                },
+                {
+                    "description": "Segment of D6 on F.Silkscreen",
+                    "pos": {
+                        "x": 157.19,
+                        "y": 121.35
+                    },
+                    "uuid": "e1b647a2-f10b-41c9-a10d-290cc557cf1b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SW4 on F.Silkscreen",
+                    "pos": {
+                        "x": 177.35,
+                        "y": 160.6
+                    },
+                    "uuid": "6060628a-c37c-4953-90a4-b75480eeecd2"
+                },
+                {
+                    "description": "Reference field of D15",
+                    "pos": {
+                        "x": 168.67,
+                        "y": 162.4
+                    },
+                    "uuid": "e606cbfb-6e77-54fc-a671-4a883f3d6d10"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of SW4",
+                    "pos": {
+                        "x": 174.6,
+                        "y": 157.85
+                    },
+                    "uuid": "0fc88032-8838-49cb-b728-e0b2251840d2"
+                },
+                {
+                    "description": "PCB text 'DUT RESET' on F.Silkscreen",
+                    "pos": {
+                        "x": 174.6,
+                        "y": 158.0
+                    },
+                    "uuid": "f0a9d9fb-3659-59ac-965a-2f18aad17f89"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 174.5,
+                        "y": 100.3
+                    },
+                    "uuid": "16a6c3e6-9945-5981-939a-3d8c86b55a09"
+                },
+                {
+                    "description": "Circle of K4 on F.Silkscreen",
+                    "pos": {
+                        "x": 113.8,
+                        "y": 154.0
+                    },
+                    "uuid": "5ea49ad8-09a6-5eca-84d8-35a48ac4b205"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 174.5,
+                        "y": 100.3
+                    },
+                    "uuid": "16a6c3e6-9945-5981-939a-3d8c86b55a09"
+                },
+                {
+                    "description": "Segment of K4 on F.Silkscreen",
+                    "pos": {
+                        "x": 113.29,
+                        "y": 151.1
+                    },
+                    "uuid": "a192c3f4-672f-5bbe-97b8-5002cc38a0f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 174.5,
+                        "y": 100.3
+                    },
+                    "uuid": "16a6c3e6-9945-5981-939a-3d8c86b55a09"
+                },
+                {
+                    "description": "Segment of K4 on F.Silkscreen",
+                    "pos": {
+                        "x": 113.29,
+                        "y": 144.9
+                    },
+                    "uuid": "d8fb48f0-0976-563d-8144-d39e795abddb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 174.5,
+                        "y": 100.3
+                    },
+                    "uuid": "16a6c3e6-9945-5981-939a-3d8c86b55a09"
+                },
+                {
+                    "description": "Circle of K4 on F.Silkscreen",
+                    "pos": {
+                        "x": 113.8,
+                        "y": 154.0
+                    },
+                    "uuid": "5ea49ad8-09a6-5eca-84d8-35a48ac4b205"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 174.5,
+                        "y": 100.3
+                    },
+                    "uuid": "16a6c3e6-9945-5981-939a-3d8c86b55a09"
+                },
+                {
+                    "description": "Segment of K4 on F.Silkscreen",
+                    "pos": {
+                        "x": 113.29,
+                        "y": 151.1
+                    },
+                    "uuid": "a192c3f4-672f-5bbe-97b8-5002cc38a0f3"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 174.5,
+                        "y": 100.3
+                    },
+                    "uuid": "16a6c3e6-9945-5981-939a-3d8c86b55a09"
+                },
+                {
+                    "description": "Segment of K4 on F.Silkscreen",
+                    "pos": {
+                        "x": 113.29,
+                        "y": 144.9
+                    },
+                    "uuid": "d8fb48f0-0976-563d-8144-d39e795abddb"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment on F.Silkscreen",
+                    "pos": {
+                        "x": 174.5,
+                        "y": 100.3
+                    },
+                    "uuid": "16a6c3e6-9945-5981-939a-3d8c86b55a09"
+                },
+                {
+                    "description": "Circle of K4 on F.Silkscreen",
+                    "pos": {
+                        "x": 113.8,
+                        "y": 154.0
+                    },
+                    "uuid": "5ea49ad8-09a6-5eca-84d8-35a48ac4b205"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of SW4 on F.Silkscreen",
+                    "pos": {
+                        "x": 177.35,
+                        "y": 160.6
+                    },
+                    "uuid": "6060628a-c37c-4953-90a4-b75480eeecd2"
+                },
+                {
+                    "description": "Reference field of D16",
+                    "pos": {
+                        "x": 177.67,
+                        "y": 162.4
+                    },
+                    "uuid": "e4d0056d-1d79-53a8-8d83-574712831874"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Reference field of SW4",
+                    "pos": {
+                        "x": 174.6,
+                        "y": 157.85
+                    },
+                    "uuid": "0fc88032-8838-49cb-b728-e0b2251840d2"
+                },
+                {
+                    "description": "PCB text 'AUX TOGGLE' on F.Silkscreen",
+                    "pos": {
+                        "x": 183.6,
+                        "y": 158.0
+                    },
+                    "uuid": "bfe5cfc7-8a42-5618-b7b4-a1e71860bab2"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of R34 on F.Silkscreen",
+                    "pos": {
+                        "x": 189.1225,
+                        "y": 122.737258
+                    },
+                    "uuid": "486bf4c0-70d7-48f9-8d9f-17d5fe1bbe3b"
+                },
+                {
+                    "description": "PCB text 'ISOLATED DUT DOMAIN' on F.Silkscreen",
+                    "pos": {
+                        "x": 188.8,
+                        "y": 123.1
+                    },
+                    "uuid": "88db1460-a544-59a8-9e34-bd1fd8087c8a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "Segment of C42 on F.Silkscreen",
+                    "pos": {
+                        "x": 189.89,
+                        "y": 122.64058
+                    },
+                    "uuid": "21d47f21-64d0-47ce-9774-3ae636438329"
+                },
+                {
+                    "description": "PCB text 'ISOLATED DUT DOMAIN' on F.Silkscreen",
+                    "pos": {
+                        "x": 188.8,
+                        "y": 123.1
+                    },
+                    "uuid": "88db1460-a544-59a8-9e34-bd1fd8087c8a"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        },
+        {
+            "description": "Silkscreen clearance",
+            "items": [
+                {
+                    "description": "PCB text 'ISOLATED DUT DOMAIN' on F.Silkscreen",
+                    "pos": {
+                        "x": 188.8,
+                        "y": 123.1
+                    },
+                    "uuid": "88db1460-a544-59a8-9e34-bd1fd8087c8a"
+                },
+                {
+                    "description": "Segment of C42 on F.Silkscreen",
+                    "pos": {
+                        "x": 190.91,
+                        "y": 122.64058
+                    },
+                    "uuid": "9830a3b4-a434-4e58-8cd0-20124669364b"
+                }
+            ],
+            "severity": "warning",
+            "type": "silk_overlap"
+        }
+    ]
+}

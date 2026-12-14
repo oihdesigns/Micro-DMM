@@ -1,0 +1,34 @@
+** Drc report for HVPulseControlBoard.kicad_pcb **
+** Created on 2026-12-11T20:26:38 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 5 DRC violations **
+[silk_edge_clearance]: Silkscreen clipped by board edge
+    Rule: board setup constraints silk; warning
+    @(55.3720 mm, 60.9419 mm): Circle on Edge.Cuts
+    @(42.9260 mm, 58.6740 mm): Rectangle on F.Silkscreen
+[lib_footprint_issues]: The current configuration does not include the footprint library 'CarrierBoard'
+    Local override; warning
+    @(145.7960 mm, 116.0780 mm): Footprint U2
+[lib_footprint_issues]: The current configuration does not include the footprint library 'CarrierBoard'
+    Local override; warning
+    @(168.4020 mm, 42.1640 mm): Footprint A1
+[lib_footprint_issues]: Footprint 'TSSOP-24_L7.8-W4.4-P0.65-LS6.4-BL' not found in library 'easyeda_parts'
+    Local override; warning
+    @(102.4231 mm, 130.1091 mm): Footprint U4
+[lib_footprint_issues]: The current configuration does not include the footprint library 'CarrierBoard'
+    Local override; warning
+    @(54.9675 mm, 105.4100 mm): Footprint U1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
