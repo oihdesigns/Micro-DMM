@@ -57,7 +57,7 @@
       "subgrids",
       "via_stitching"
     ],
-    "visible_layers": "00000000_00000000_00000000_00000175",
+    "visible_layers": "00000000_00000000_00000000_00000575",
     "zone_display_mode": 1
   },
   "git": {
@@ -105,6 +105,16 @@
       "symbols": true,
       "text": true,
       "wires": true
+    }
+  },
+  "workspace": {
+    "bases": {},
+    "disabled_here": false,
+    "items": {},
+    "items_binding": {
+      "backend": "",
+      "binding": "",
+      "workspace_id": ""
     }
   }
 }

@@ -2,7 +2,7 @@
 usage: render.py name LAYERS [dpi] [x0 y0 x1 y1]   (crop window in board mm)"""
 import os, subprocess, sys
 import fitz
-K = 'C:/Program Files/KiCad/backplane-kicad-windows-x86_64-10.99.0-bp.13.5/bin/kicad-cli.exe'
+K = "C:/Users/Nick/AppData/Local/Backplane/kicad/10.99.0-bp.13.6/bin/kicad-cli.exe"
 PRJ = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from place import X0 as BX0, Y0 as BY0, W as BW, H as BH

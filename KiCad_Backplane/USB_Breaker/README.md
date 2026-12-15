@@ -1,7 +1,8 @@
 # USB_Breaker rev A — programmable USB disconnect, DUT power monitor, relay controller
 
-Status (2026-12-13): **schematic complete (ERC 0), PCB placed with the isolation geometry and hand-routed
-isolated / floating domains, host side ~85 % autorouted — 67 connections still open (see "Open routing work").
+Status (2026-12-14): **schematic complete (ERC 0, parity 0). PCB is 4 layers again (F.Cu signal / In1 solid GND /
+In2 SYS_3V3 pour + short power and signal runs / B.Cu signal + GND pour), 1.6 mm stackup (7628 prepreg 0.21 mm,
+1.065 mm core). DRC 0 errors; 6 connections still open (see "Open routing work").
 Firmware compiles (Arduino-Pico 6.0.0). Not fabricated, nothing tested on hardware.**
 
 Spec: `PCB Design Specification USB Breaker.md`.  Everything is generated from `tools/design.py`:
@@ -244,7 +245,7 @@ assembly: ~25 extended parts x $3 loading fee + setup + THT (J2, J4, J5, J6, J7)
 
 1. **INA228 is out of stock** at LCSC and DigiKey (2026-12-13).  INA226 / INA238 share the pinout; firmware
    register scaling would change.
-2. **Routing incomplete** (67 open connections, mostly power around J1/J2/U2 and hub/RP2040 fan-out).
+2. **Routing incomplete** (6 open connections at the RP2040 fan-out, section 12).
 3. USB2512B is NRND with ~45-83 pieces per LCSC code; TPS25530DRVR-1 only 250 in stock.
 4. HS (480 Mbps) through the relay path is unverified; impedance across the relay contacts and the split D+/D-
    (pins 2/3 vs 8/9 are 9.6 mm apart) is uncontrolled.
@@ -257,10 +258,19 @@ assembly: ~25 extended parts x $3 loading fee + setup + THT (J2, J4, J5, J6, J7)
 
 ## 12. Open routing work
 
-`build/drc.json` after the last pass: **0 clearance / short errors, 67 unconnected**:
-SYS_3V3 9, HOST_VBUS 7, SYS_5V 4, GND 4, EXT_5V 3, DUT_VBUS_PROTECTED 2, DUT_VBUS_SENSED 1, USB_DN2_DP/DM,
-USB_UP_DM, RP_USB_DP, hub support (XO, CRFILT, PLLFILT, RBIAS, RESET_N, SDA, SCL, SMB_PU), INA_SDA/SCL/ALERT,
-QSPI_SD0/SD2, RP_XOUT, SWCLK/SWDIO, buttons, LED_CONN/ISO, K1_DRV, K4_DRV, VBUS_INHIBIT, PORT_FAULT_N, UART_RX.
-Recommended: hand-route the power trunk first (HOST_VBUS/EXT_5V -> U2 -> SYS_5V -> U8 / relays, >= 0.8 mm), then
-the USB pairs as coupled 0.28/0.17 mm pairs (USB netclass), then the rest; In2 may carry short signal runs.
-Re-run `tools/drc.sh`.  Do **not** re-run `gen_pcb.py` (it wipes routing); use `sync_fields.py` for value edits.
+2026-12-14: the board went 6 -> 4 layers.  The In2/In3 routing was removed, the 3V3 plane moved In4 -> In2, the
+stackup was rewritten for the fab's 1.6 mm 4-layer build and the nets were rerouted with `kicad_edit route`.  A rule
+area (`In1_GND_plane_no_tracks`) keeps tracks off In1.  The 6-layer state is kept in
+`build/USB_Breaker.6layer_9open_20261214.kicad_pcb`.
+
+Rules changed in `USB_Breaker.kicad_dru` (re-running `gen_sch.py` would overwrite them - port the change there first):
+`host_to_dut_domain` / `dut_vs_k4` mirror the existing one-directional rules (the router only honours a rule in the
+A->B order it is written); `k4_contacts_between_poles` / `k4_vs_dut` now apply only to the K4 contact nets (Isolated
+class), not to the host-side K4_COIL / K4_GATE / K4_DRV.
+
+`build/drc.json`: **0 errors, 6 unconnected**, all at the RP2040 (U5), whose pins are boxed in on both outer layers:
+QSPI_SD3 (U5.51 -> U6.7), SWCLK (U5.24 -> TP8), HUB_RESET_N (U5.11), EXP_SDA (U5.4), EXP_GP27 / EXP_GP28 (U5.39/40
+-> J7).  QSPI_SCLK and SD3 trade places whichever is routed first.  Recommended: move U6 (flash) right against U5's
+QSPI pins (51-56) as in the RP2040 reference layout, then rip up and reroute the U5 fan-out; consider swapping
+GP27/GP28 to GPIOs on the J7 side if their ADC function is not needed.  Do **not** re-run `gen_pcb.py` (it wipes
+routing).
