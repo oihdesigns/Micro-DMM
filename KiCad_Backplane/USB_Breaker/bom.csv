@@ -53,8 +53,8 @@ Qty,Designators,Value,MPN,Manufacturer,LCSC,Footprint,Unit USD,Ext USD,Assembly,
 1,U5,RP2040,RP2040,Raspberry Pi,C2040,QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm_ThermalVias,1.085,1.085,SMT,
 1,U6,W25Q16JVUXIQ,W25Q16JVUXIQ,Winbond,C2843335,Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm,1.472,1.472,SMT,
 1,U8,TPS25530DRVR-1,TPS25530DRVR-1,Texas Instruments,C56335870,WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm,1.431,1.431,SMT,"250 in stock; TPS2553DBVR (SOT-23-6, no QOD) is NOT footprint compatible"
-1,U9,INA228,INA228AIDGSR,Texas Instruments,C2887910,TSSOP-10_3x3mm_P0.5mm,6.343,6.343,SMT,OUT OF STOCK at LCSC + DigiKey 2026-12-13; INA226/INA238 are pin-compatible fall-backs
+1,U9,INA226,INA226AIDGSR,Texas Instruments,C49851,TSSOP-10_3x3mm_P0.5mm,0.663,0.663,SMT,
 1,Y1,24MHz,X322524MOB4SI,YXC,C70590,Crystal_SMD_3225-4Pin_3.2x2.5mm,0.092,0.092,SMT,
 1,Y2,12MHz,ABM8-272-T3,Abracon,C20625731,Crystal_SMD_3225-4Pin_3.2x2.5mm,0.396,0.396,SMT,
 
-,"TOTAL parts (1 board, LCSC 1+ prices, excl. DNP)",,,,,,,28.41
+,"TOTAL parts (1 board, LCSC 1+ prices, excl. DNP)",,,,,,,22.73

@@ -168,7 +168,7 @@
       ],
       "drc_exclusions": [],
       "meta": {
-        "version": 3
+        "version": 4
       },
       "rule_severities": {
         "annular_width": "error",
@@ -185,6 +185,14 @@
         "drill_out_of_range": "error",
         "duplicate_footprints": "warning",
         "extra_footprint": "warning",
+        "flex_bend_crossing_angle": "warning",
+        "flex_bend_keepout": "error",
+        "flex_coverlay_opening": "error",
+        "flex_missing_teardrop": "warning",
+        "flex_stacked_copper": "warning",
+        "flex_stiffener_clearance": "error",
+        "flex_structure": "error",
+        "flex_transition_keepout": "error",
         "footprint": "error",
         "footprint_filters_mismatch": "ignore",
         "footprint_scaled_with_pads": "warning",
@@ -202,10 +210,12 @@
         "length_out_of_range": "error",
         "lib_footprint_issues": "warning",
         "lib_footprint_mismatch": "warning",
+        "line_width": "warning",
         "malformed_courtyard": "error",
         "malformed_microvia_stack_span": "error",
         "microvia_crosses_core": "warning",
         "microvia_drill_out_of_range": "error",
+        "microvia_spans_dielectrics": "warning",
         "microvia_stack_depth": "error",
         "microvia_stack_not_filled": "warning",
         "mirrored_text_on_front_layer": "warning",
@@ -229,7 +239,6 @@
         "starved_thermal": "error",
         "text_height": "warning",
         "text_on_edge_cuts": "error",
-        "text_thickness": "warning",
         "through_hole_pad_without_hole": "error",
         "too_many_vias": "error",
         "track_angle": "error",
@@ -259,8 +268,8 @@
         "min_microvia_drill": 0.1,
         "min_resolved_spokes": 2,
         "min_silk_clearance": 0.0,
+        "min_silk_line_width": 0.08,
         "min_text_height": 0.8,
-        "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.2,
         "min_track_width": 0.127,
         "min_via_annular_width": 0.1,
@@ -392,7 +401,7 @@
       "mpn": "",
       "net_names": "",
       "ref_des": "",
-      "sch_revision": "",
+      "sch_revision": "A",
       "sections": ""
     },
     "layer_pairs": [],
@@ -415,7 +424,7 @@
   "erc": {
     "erc_exclusions": [],
     "meta": {
-      "version": 0
+      "version": 1
     },
     "pin_map": [
       [
@@ -596,6 +605,9 @@
       "different_unit_net": "error",
       "duplicate_reference": "error",
       "duplicate_sheet_names": "error",
+      "duplicate_sheet_suffix": "error",
+      "empty_label_name": "error",
+      "empty_power_value": "error",
       "endpoint_off_grid": "warning",
       "extra_units": "error",
       "field_name_whitespace": "warning",
@@ -607,6 +619,7 @@
       "isolated_pin_label": "warning",
       "label_dangling": "error",
       "label_multiple_wires": "warning",
+      "lib_part_not_released": "warning",
       "lib_symbol_issues": "warning",
       "lib_symbol_mismatch": "warning",
       "missing_bidi_pin": "warning",
@@ -617,11 +630,17 @@
       "net_not_bus_member": "warning",
       "no_connect_connected": "warning",
       "no_connect_dangling": "warning",
+      "pin_map_bad_pad": "error",
+      "pin_map_duplicate_pad": "error",
+      "pin_map_stale_pin": "warning",
+      "pin_map_unmapped_pin": "warning",
       "pin_not_connected": "error",
       "pin_not_driven": "error",
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
+      "ref_suffix_mismatch": "warning",
       "same_local_global_label": "warning",
+      "same_local_global_power": "warning",
       "similar_label_and_power": "warning",
       "similar_labels": "warning",
       "similar_power": "warning",
@@ -633,7 +652,10 @@
       "undefined_netclass": "error",
       "unit_value_mismatch": "error",
       "unresolved_variable": "error",
-      "wire_dangling": "error"
+      "variant_symbol_incompatible": "warning",
+      "variant_symbol_invalid": "error",
+      "wire_dangling": "error",
+      "wired_implicit_power": "warning"
     }
   },
   "libraries": {
@@ -684,6 +706,17 @@
         "via_diameter": 0.6,
         "via_drill": 0.3,
         "wire_width": 6
+      },
+      {
+        "clearance": 0.15,
+        "name": "MCU_Control",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 0,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 0.15,
+        "tuning_profile": "",
+        "via_diameter": 0.45,
+        "via_drill": 0.2
       },
       {
         "bus_width": 12,
@@ -791,6 +824,82 @@
       {
         "netclass": "Isolated",
         "pattern": "K4_COM?"
+      },
+      {
+        "netclass": "MCU_Control",
+        "pattern": "SWCLK"
+      },
+      {
+        "netclass": "MCU_Control",
+        "pattern": "HUB_SCL"
+      },
+      {
+        "netclass": "MCU_Control",
+        "pattern": "INA_SCL"
+      },
+      {
+        "netclass": "MCU_Control",
+        "pattern": "EXP_GP27"
+      },
+      {
+        "netclass": "MCU_Control",
+        "pattern": "UART_TX"
+      },
+      {
+        "netclass": "MCU_Control",
+        "pattern": "UART_RX"
+      },
+      {
+        "netclass": "MCU_Control",
+        "pattern": "RUN"
+      },
+      {
+        "netclass": "MCU_Control",
+        "pattern": "LED_CONN"
+      },
+      {
+        "netclass": "MCU_Control",
+        "pattern": "LED_ISO"
+      },
+      {
+        "netclass": "MCU_Control",
+        "pattern": "K2_FB"
+      },
+      {
+        "netclass": "MCU_Control",
+        "pattern": "BTN_USB"
+      },
+      {
+        "netclass": "MCU_Control",
+        "pattern": "INA_ALERT"
+      },
+      {
+        "netclass": "MCU_Control",
+        "pattern": "PORT_FAULT_N"
+      },
+      {
+        "netclass": "MCU_Control",
+        "pattern": "INA_SDA"
+      },
+      {
+        "netclass": "MCU_Control",
+        "pattern": "BTN_RESET"
+      },
+      {
+        "netclass": "MCU_Control",
+        "pattern": "BTN_AUX"
+      },
+      {
+        "netclass": "MCU_Control",
+        "pattern": "EXP_SDA"
+      },
+      {
+        "netclass": "MCU_Control",
+        "pattern": "VBUS_INHIBIT"
+      },
+      {
+        "netclass": "MCU_Control",
+        "pattern": "HUB_RESET_N"
       }
     ]
   },
@@ -814,13 +923,16 @@
   "schematic": {
     "annotate_start_num": 0,
     "annotation": {
+      "increment_pasted_suffix": true,
       "method": 0,
+      "reused_sheet_suffixes": false,
       "sort_order": 0
     },
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
+      "include_byte_order_mark": false,
       "keep_line_breaks": false,
       "keep_tabs": false,
       "name": "CSV",
@@ -905,6 +1017,7 @@
           "show": false
         }
       ],
+      "filter_scope": "reference",
       "filter_string": "",
       "group_symbols": true,
       "include_excluded_from_bom": true,
@@ -913,6 +1026,20 @@
       "sort_field": "Reference"
     },
     "bus_aliases": null,
+    "compare_symbols": {
+      "dnp_flags": false,
+      "exclude_from_board_flags": true,
+      "exclude_from_bom_flags": false,
+      "exclude_from_position_file_flags": true,
+      "extra_fields": false,
+      "field_positions": false,
+      "field_styles": false,
+      "field_texts": true,
+      "field_visibilities": false,
+      "missing_fields": true,
+      "pin_alt_function_definitions": true,
+      "pin_name_number_visibilities": false
+    },
     "connection_grid_size": 50.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
@@ -934,12 +1061,22 @@
       "operating_point_overlay_v_range": "~V",
       "overbar_offset_ratio": 1.23,
       "pin_symbol_size": 25.0,
+      "show_dnp_markers": true,
       "text_offset_ratio": 0.15
     },
     "legacy_lib_dir": "",
     "legacy_lib_list": [],
     "meta": {
       "version": 1
+    },
+    "ngspice": {
+      "fix_include_paths": true,
+      "meta": {
+        "version": 0
+      },
+      "model_mode": 4,
+      "options": {},
+      "workbook_filename": ""
     },
     "page_layout_descr_file": "",
     "plot_directory": "",
@@ -953,12 +1090,12 @@
         "uuid": "e44e921c-165a-460b-bf6d-4326faaaad22"
       }
     ],
-    "used_designators": "Rs1-14,Uv1,C1-32,Ui1,Cs1-6,RN1-4,FB1-6,R1-22,J1-3,J6-12,Ri2-4,Us2-3,H1-6,Rv1-3,U1-2,#PWR3",
+    "used_designators": "#PWR3,C1-32,Cs1-6,FB1-6,H1-6,J1-3,J6-12,R1-22,RN1-4,Ri2-4,Rs1-14,Rv1-3,U1-2,Ui1,Us2-3,Uv1",
     "variants": []
   },
   "sheets": [
     [
-      "58a09f3e-f8cf-5ed6-9e22-0d9572a81c46",
+      "e44e921c-165a-460b-bf6d-4326faaaad22",
       "Root"
     ],
     [
@@ -966,36 +1103,36 @@
       "USB-C host interface"
     ],
     [
-      "cdf41d3d-91a3-5bfb-b589-23bde61f6e14",
-      "Power management"
-    ],
-    [
-      "65a6f979-a840-5cfe-b5de-38fb7823f68e",
-      "USB hub"
-    ],
-    [
-      "084afc6d-f24c-59ea-8da5-55268c61185f",
-      "RP2040 controller"
-    ],
-    [
-      "a22bd4b8-4ead-5821-8891-d4fb34f0191d",
-      "USB relay bank"
-    ],
-    [
       "d68fad7f-edf9-5462-81f1-2c669ef1ebbc",
       "INA228 measurement"
+    ],
+    [
+      "cdf41d3d-91a3-5bfb-b589-23bde61f6e14",
+      "Power management"
     ],
     [
       "469aeb42-1da7-5dad-9587-1960c71a5fdd",
       "Aux relay and drivers"
     ],
     [
+      "65a6f979-a840-5cfe-b5de-38fb7823f68e",
+      "USB hub"
+    ],
+    [
       "2a2b5e3a-477b-5469-bf42-fbbe6288ab28",
       "Buttons and indicators"
     ],
     [
+      "084afc6d-f24c-59ea-8da5-55268c61185f",
+      "RP2040 controller"
+    ],
+    [
       "65399ab7-f826-5dcd-969d-b1191967961b",
       "Expansion and debug"
+    ],
+    [
+      "a22bd4b8-4ead-5821-8891-d4fb34f0191d",
+      "USB relay bank"
     ]
   ],
   "text_variables": {},
@@ -1004,5 +1141,11 @@
       "version": 2
     },
     "tuning_profiles_impedance_geometric": []
+  },
+  "workspace": {
+    "backend": "",
+    "binding": "",
+    "library_sources": [],
+    "workspace_id": ""
   }
 }
