@@ -168,7 +168,7 @@
       ],
       "drc_exclusions": [],
       "meta": {
-        "version": 4
+        "version": 3
       },
       "rule_severities": {
         "annular_width": "error",
@@ -239,6 +239,7 @@
         "starved_thermal": "error",
         "text_height": "warning",
         "text_on_edge_cuts": "error",
+        "text_thickness": "warning",
         "through_hole_pad_without_hole": "error",
         "too_many_vias": "error",
         "track_angle": "error",
@@ -270,6 +271,7 @@
         "min_silk_clearance": 0.0,
         "min_silk_line_width": 0.08,
         "min_text_height": 0.8,
+        "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.2,
         "min_track_width": 0.127,
         "min_via_annular_width": 0.1,

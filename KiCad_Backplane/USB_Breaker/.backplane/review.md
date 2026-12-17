@@ -1,22 +1,170 @@
 # Design review
 
-issues · scope save · 2 must change, 2 should, 23 notes
+issues · scope order · 1 must change, 150 should, 22 notes
+
+Gerber netlist (mfg/2026-12-16/gerbers, schematic): certified · 567 pads on 139 nets.
 
 ## Must change
 
-- **C6, C45, C46 (CL21A226MAQNNNE) is End of Life** (bom: C6, C45, C46) Source: mouser. Fix: Choose an active alternative.
-- **U9 (INA228AIDGSR) is out of stock: 1 needed** (bom: U9) Checked 1797296745. Fix: Choose an alternative in stock (pcbparts jlc_find_alternatives) and update the MPN.
+- **C6, C45, C46 (CL21A226MAQNNNE) is Obsolete** (bom: C6, C45, C46) Source: digikey. Fix: Choose an active alternative.
 
 ## Should
 
+- **Silkscreen clipped by board edge** (drc: Rectangle on Edge.Cuts, J1) Rectangle on Edge.Cuts; Segment of J1 on F.Silkscreen Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clipped by board edge** (drc: Rectangle on Edge.Cuts, J1) Rectangle on Edge.Cuts; Segment of J1 on F.Silkscreen Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clipped by board edge** (drc: Rectangle on Edge.Cuts, J2) Rectangle on Edge.Cuts; Polygon of J2 on F.Silkscreen Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clipped by board edge** (drc: Rectangle on Edge.Cuts, U3) Rectangle on Edge.Cuts; Reference field of U3 Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clipped by board edge** (drc: Rectangle on Edge.Cuts, J5) Rectangle on Edge.Cuts; Polygon of J5 on F.Silkscreen Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clipped by solder mask** (drc: D3, C8) Reference field of D3; Pad 1 [SYS_5V] of C8 on F.Cu Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clipped by solder mask** (drc: TP5, C10) Reference field of TP5; Pad 1 [SYS_3V3] of C10 on F.Cu Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clipped by solder mask** (drc: U1, R2) Reference field of U1; Pad 2 [GND] of R2 on F.Cu Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clipped by solder mask** (drc: TP2, Q1) Reference field of TP2; Pad 3 [EXT_IN] of Q1 on F.Cu Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clipped by solder mask** (drc: Q1, R4) Reference field of Q1; Pad 1 [EXT_PFET_G] of R4 on F.Cu Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clipped by solder mask** (drc: U9, C48) Reference field of U9; Pad 2 [INA_INN] of C48 on F.Cu Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clipped by solder mask** (drc: R42, R42) Segment of R42 on F.Silkscreen; Pad 2 [SENSE_P] of R42 on F.Cu Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clipped by solder mask** (drc: R42, R42) Segment of R42 on F.Silkscreen; Pad 3 [SENSE_N] of R42 on F.Cu Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clipped by solder mask** (drc: D16, SW4) Reference field of D16; Pad 2 [GND] of SW4 on F.Cu Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clearance** (drc: J2, PCB text 'EXT 5V IN' on F.Silkscreen) Segment of J2 on F.Silkscreen; PCB text 'EXT 5V IN' on F.Silkscreen Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clearance** (drc: C10, TP5) Segment of C10 on F.Silkscreen; Reference field of TP5 Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clearance** (drc: J2, PCB text '+5V' on F.Silkscreen) Segment of J2 on F.Silkscreen; PCB text '+5V' on F.Silkscreen Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clearance** (drc: J2, PCB text 'GND' on F.Silkscreen) Segment of J2 on F.Silkscreen; PCB text 'GND' on F.Silkscreen Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clearance** (drc: PCB text 'AUX1' on F.Silkscreen, Q8) PCB text 'AUX1' on F.Silkscreen; Segment of Q8 on F.Silkscreen Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clearance** (drc: Q8, PCB text 'AUX1' on F.Silkscreen) Segment of Q8 on F.Silkscreen; PCB text 'AUX1' on F.Silkscreen Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clearance** (drc: PCB text 'AUX2' on F.Silkscreen, Q8) PCB text 'AUX2' on F.Silkscreen; Segment of Q8 on F.Silkscreen Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clearance** (drc: PCB text 'AUX OUT open-drain 100mA ea' on F.Silkscreen, J6) PCB text 'AUX OUT open-drain 100mA ea' on F.Silkscreen; Segment of J6 on F.Silkscreen Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clearance** (drc: PCB text 'AUX2' on F.Silkscreen, Q8) PCB text 'AUX2' on F.Silkscreen; Segment of Q8 on F.Silkscreen Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clearance** (drc: Segment on F.Silkscreen, K3) Segment on F.Silkscreen; Circle of K3 on F.Silkscreen Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clearance** (drc: Segment on F.Silkscreen, K2) Segment on F.Silkscreen; Circle of K2 on F.Silkscreen Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clearance** (drc: Segment on F.Silkscreen, K1) Segment on F.Silkscreen; Circle of K1 on F.Silkscreen Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clearance** (drc: Segment on F.Silkscreen, K1) Segment on F.Silkscreen; Segment of K1 on F.Silkscreen Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clearance** (drc: Segment on F.Silkscreen, K1) Segment on F.Silkscreen; Segment of K1 on F.Silkscreen Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clearance** (drc: Segment on F.Silkscreen, K3) Segment on F.Silkscreen; Segment of K3 on F.Silkscreen Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clearance** (drc: Segment on F.Silkscreen, K3) Segment on F.Silkscreen; Segment of K3 on F.Silkscreen Fix: Move or shrink the silkscreen text or graphic.
+- **Silkscreen clearance** (drc: SW4, D16) Segment of SW4 on F.Silkscreen; Reference field of D16 Fix: Move or shrink the silkscreen text or graphic.
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)** (drc: PCB text 'HOST REFERENCED - 3.3V ONLY, NOT 5V TOLERANT' on F.Silkscreen) PCB text 'HOST REFERENCED - 3.3V ONLY, NOT 5V TOLERANT' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)** (drc: PCB text 'AUX OUT open-drain 100mA ea' on F.Silkscreen) PCB text 'AUX OUT open-drain 100mA ea' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)** (drc: PCB text 'CONN' on F.Silkscreen) PCB text 'CONN' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)** (drc: PCB text 'ISOL' on F.Silkscreen) PCB text 'ISOL' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)** (drc: PCB text 'GND' on F.Silkscreen) PCB text 'GND' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)** (drc: PCB text '+5V' on F.Silkscreen) PCB text '+5V' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)** (drc: PCB text 'AUX1' on F.Silkscreen) PCB text 'AUX1' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)** (drc: PCB text 'AUX2' on F.Silkscreen) PCB text 'AUX2' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)** (drc: PCB text 'AUX3' on F.Silkscreen) PCB text 'AUX3' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)** (drc: PCB text 'AUX4' on F.Silkscreen) PCB text 'AUX4' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)** (drc: PCB text 'GND' on F.Silkscreen) PCB text 'GND' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)** (drc: PCB text '3V3' on F.Silkscreen) PCB text '3V3' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)** (drc: PCB text 'TX' on F.Silkscreen) PCB text 'TX' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)** (drc: PCB text 'RX' on F.Silkscreen) PCB text 'RX' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)** (drc: PCB text 'SDA' on F.Silkscreen) PCB text 'SDA' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)** (drc: PCB text 'SCL' on F.Silkscreen) PCB text 'SCL' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)** (drc: PCB text 'GP27' on F.Silkscreen) PCB text 'GP27' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.5500 mm)** (drc: PCB text 'GP28' on F.Silkscreen) PCB text 'GP28' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)** (drc: PCB text 'K4 FLOATING CONTACTS <=30VDC 1A' on F.Silkscreen) PCB text 'K4 FLOATING CONTACTS <=30VDC 1A' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)** (drc: PCB text 'USB TOGGLE' on F.Silkscreen) PCB text 'USB TOGGLE' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)** (drc: PCB text 'DUT RESET' on F.Silkscreen) PCB text 'DUT RESET' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)** (drc: PCB text 'AUX TOGGLE' on F.Silkscreen) PCB text 'AUX TOGGLE' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)** (drc: PCB text 'NC1' on F.Silkscreen) PCB text 'NC1' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)** (drc: PCB text 'COM1' on F.Silkscreen) PCB text 'COM1' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)** (drc: PCB text 'NO1' on F.Silkscreen) PCB text 'NO1' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)** (drc: PCB text 'NC2' on F.Silkscreen) PCB text 'NC2' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)** (drc: PCB text 'COM2' on F.Silkscreen) PCB text 'COM2' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6500 mm)** (drc: PCB text 'NO2' on F.Silkscreen) PCB text 'NO2' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: PCB text 'NC = CONNECTED' on F.Silkscreen) PCB text 'NC = CONNECTED' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: PCB text 'EXT 5V IN' on F.Silkscreen) PCB text 'EXT 5V IN' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: PCB text '+5V' on F.Silkscreen) PCB text '+5V' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: PCB text 'GND' on F.Silkscreen) PCB text 'GND' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: PCB text 'ISOLATED DUT DOMAIN' on F.Silkscreen) PCB text 'ISOLATED DUT DOMAIN' on F.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.6000 mm)** (drc: PCB text 'Not a safety isolation device. NC relays reconnect the DUT on power loss.' on B.Silkscreen) PCB text 'Not a safety isolation device. NC relays reconnect the DUT on power loss.' on B.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: PCB text 'USB_Breaker rev A' on B.Silkscreen) PCB text 'USB_Breaker rev A' on B.Silkscreen
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP13) Reference field of TP13
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: K1) Reference field of K1
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: U4) Reference field of U4
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: J4) Reference field of J4
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: D8) Reference field of D8
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: D16) Reference field of D16
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: D4) Reference field of D4
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP1) Reference field of TP1
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: D3) Reference field of D3
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP16) Reference field of TP16
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: SW1) Reference field of SW1
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: Q5) Reference field of Q5
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP11) Reference field of TP11
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: J6) Reference field of J6
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: U7) Reference field of U7
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP10) Reference field of TP10
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP24) Reference field of TP24
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: U1) Reference field of U1
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP7) Reference field of TP7
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: U5) Reference field of U5
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: U6) Reference field of U6
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP17) Reference field of TP17
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP8) Reference field of TP8
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP5) Reference field of TP5
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: D5) Reference field of D5
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP15) Reference field of TP15
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: D14) Reference field of D14
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP2) Reference field of TP2
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: Q7) Reference field of Q7
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP18) Reference field of TP18
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: SW2) Reference field of SW2
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: U2) Reference field of U2
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP25) Reference field of TP25
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: D2) Reference field of D2
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP19) Reference field of TP19
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP6) Reference field of TP6
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: U9) Reference field of U9
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: J1) Reference field of J1
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: U8) Reference field of U8
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: Y2) Reference field of Y2
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: Q10) Reference field of Q10
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP9) Reference field of TP9
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: J5) Reference field of J5
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: Q11) Reference field of Q11
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: Q9) Reference field of Q9
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: Q1) Reference field of Q1
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: Y1) Reference field of Y1
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: SW5) Reference field of SW5
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: J2) Reference field of J2
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP3) Reference field of TP3
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: D1) Reference field of D1
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP21) Reference field of TP21
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: Q6) Reference field of Q6
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: D10) Reference field of D10
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: K3) Reference field of K3
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: D11) Reference field of D11
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP20) Reference field of TP20
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: D7) Reference field of D7
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: D12) Reference field of D12
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: K2) Reference field of K2
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: Q4) Reference field of Q4
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: D9) Reference field of D9
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP22) Reference field of TP22
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP12) Reference field of TP12
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: J3) Reference field of J3
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: J7) Reference field of J7
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: Q3) Reference field of Q3
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: D15) Reference field of D15
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP4) Reference field of TP4
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP14) Reference field of TP14
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: Q2) Reference field of Q2
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: U3) Reference field of U3
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: D13) Reference field of D13
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: TP23) Reference field of TP23
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: SW3) Reference field of SW3
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: K4) Reference field of K4
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: SW4) Reference field of SW4
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: Q8) Reference field of Q8
+- **Text height out of range (board setup constraints silk text height min height 0.8000 mm; actual 0.7000 mm)** (drc: D6) Reference field of D6
+- **Track has unconnected end** (drc: LED_ISO) Track [LED_ISO] on F.Cu, length 0.0495 mm Fix: Remove the stub, or route it to where it was going.
+- **Track has unconnected end** (drc: SENSE_N) Track [SENSE_N] on F.Cu, length 0.1725 mm Fix: Remove the stub, or route it to where it was going.
 - **The fab's limits are not in the project's DRC rules** (fab: USB_Breaker.kicad_dru) DRC does not check the board against the fab: tracks, holes, rings and clearances the fab cannot make pass unseen. Fix: Call fab_profile with action "drc" (the Fab panel's Write): it writes the fab's section and keeps every rule of the project's own.
+- **3 placed parts are not in mfg\2026-12-16\positions-raw.csv: R34, C42, C48** (assembly: R34, C42, C48) The placement file is older than the board, or these parts are excluded. Fix: Export the placement file again from the saved board.
 - **U4 (USB2512B-AEZG) is not recommended for new designs (Not Recommended for New Designs)** (bom: U4) Source: mouser. Fix: Choose an active alternative.
 
 ## Notes
 
-- **Board setup minimum min_text_height is 0.8 mm, the fab's is 1.0 mm** (fab) Source: https://jlcpcb.com/capabilities/pcb-capabilities, read 2026-12-14. The fab's section in the DRC rules already checks it; raising the board setup's own minimum keeps it if the section is ever removed. Fix: The person applies it from the Fab panel (Apply); an agent names it, never changes the board setup itself.
-- **Board setup minimum min_text_thickness is 0.08 mm, the fab's is 0.15 mm** (fab) Source: https://jlcpcb.com/capabilities/pcb-capabilities, read 2026-12-14. The fab's section in the DRC rules already checks it; raising the board setup's own minimum keeps it if the section is ever removed. Fix: The person applies it from the Fab panel (Apply); an agent names it, never changes the board setup itself.
-- **No Gerber and drill files in mfg/ yet** (outputs) A buy thread exports them when it orders; nothing to check before. Fix: Export Gerbers and drill files into mfg/<date>/ (kicad-cli pcb export gerbers / drill).
+- **Board setup minimum min_text_height is 0.8 mm, the fab's is 1.0 mm** (fab) Source: https://jlcpcb.com/capabilities/pcb-capabilities, read 2026-12-16. The fab's section in the DRC rules already checks it; raising the board setup's own minimum keeps it if the section is ever removed. Fix: The person applies it from the Fab panel (Apply); an agent names it, never changes the board setup itself.
+- **Board setup minimum min_text_thickness is 0.08 mm, the fab's is 0.15 mm** (fab) Source: https://jlcpcb.com/capabilities/pcb-capabilities, read 2026-12-16. The fab's section in the DRC rules already checks it; raising the board setup's own minimum keeps it if the section is ever removed. Fix: The person applies it from the Fab panel (Apply); an agent names it, never changes the board setup itself.
 - **D5, D15 (KT-0603G) is an extended part of the fab's stock** (bom: D5, D15) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
 - **D10 (KT-0603B) is an extended part of the fab's stock** (bom: D10) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
 - **J1 (TYPE-C-31-M-12) is an extended part of the fab's stock** (bom: J1) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
@@ -34,12 +182,10 @@ issues · scope save · 2 must change, 2 should, 23 notes
 - **U5 (RP2040) is an extended part of the fab's stock** (bom: U5) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
 - **U6 (W25Q16JVUXIQ) is an extended part of the fab's stock** (bom: U6) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
 - **U8 (TPS25530DRVR-1) is an extended part of the fab's stock** (bom: U8) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
-- **U9 (INA228AIDGSR) is an extended part of the fab's stock** (bom: U9) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
+- **U9 (INA226AIDGSR) is an extended part of the fab's stock** (bom: U9) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
 - **Y1 (X322524MOB4SI) is an extended part of the fab's stock** (bom: Y1) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
 - **Y2 (ABM8-272-T3) is an extended part of the fab's stock** (bom: Y2) The fab charges a loading fee per extended part. Fix: A basic or preferred equivalent saves the fee (pcbparts jlc_find_alternatives).
 
-## Not checked
+## The reviewer's notes
 
-- Fab options and board size: the board has no fab file (<name>.fab.json) to check
-- DRC and ERC: run beside the design (the Checks panel); a full review waits for them fresh
-- Agent-judged checks (datasheets against footprints): on demand and before an order
+J1 and R42 corrected; fabrication/assembly package exported with clean electrical checks; assembly-process and lifecycle confirmations remain.

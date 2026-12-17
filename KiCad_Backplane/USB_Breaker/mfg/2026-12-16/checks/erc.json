@@ -1,0 +1,81 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-16T07:06:57",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning"
+    ],
+    "kicad_version": "10.99.0",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/e44e921c-165a-460b-bf6d-4326faaaad22",
+            "violations": []
+        },
+        {
+            "path": "/USB-C host interface/",
+            "uuid_path": "/e44e921c-165a-460b-bf6d-4326faaaad22/6caecd16-dca1-5924-8b66-814c4183e23c",
+            "violations": []
+        },
+        {
+            "path": "/INA228 measurement/",
+            "uuid_path": "/e44e921c-165a-460b-bf6d-4326faaaad22/d68fad7f-edf9-5462-81f1-2c669ef1ebbc",
+            "violations": []
+        },
+        {
+            "path": "/Power management/",
+            "uuid_path": "/e44e921c-165a-460b-bf6d-4326faaaad22/cdf41d3d-91a3-5bfb-b589-23bde61f6e14",
+            "violations": []
+        },
+        {
+            "path": "/Aux relay and drivers/",
+            "uuid_path": "/e44e921c-165a-460b-bf6d-4326faaaad22/469aeb42-1da7-5dad-9587-1960c71a5fdd",
+            "violations": []
+        },
+        {
+            "path": "/USB hub/",
+            "uuid_path": "/e44e921c-165a-460b-bf6d-4326faaaad22/65a6f979-a840-5cfe-b5de-38fb7823f68e",
+            "violations": []
+        },
+        {
+            "path": "/Buttons and indicators/",
+            "uuid_path": "/e44e921c-165a-460b-bf6d-4326faaaad22/2a2b5e3a-477b-5469-bf42-fbbe6288ab28",
+            "violations": []
+        },
+        {
+            "path": "/RP2040 controller/",
+            "uuid_path": "/e44e921c-165a-460b-bf6d-4326faaaad22/084afc6d-f24c-59ea-8da5-55268c61185f",
+            "violations": []
+        },
+        {
+            "path": "/Expansion and debug/",
+            "uuid_path": "/e44e921c-165a-460b-bf6d-4326faaaad22/65399ab7-f826-5dcd-969d-b1191967961b",
+            "violations": []
+        },
+        {
+            "path": "/USB relay bank/",
+            "uuid_path": "/e44e921c-165a-460b-bf6d-4326faaaad22/a22bd4b8-4ead-5821-8891-d4fb34f0191d",
+            "violations": []
+        }
+    ],
+    "source": "USB_Breaker.kicad_sch"
+}

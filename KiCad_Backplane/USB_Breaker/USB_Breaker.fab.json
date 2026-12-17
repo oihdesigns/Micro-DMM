@@ -1,0 +1,17 @@
+{
+  "kind": "pcb",
+  "name": "USB Breaker",
+  "source": "USB_Breaker.kicad_pcb",
+  "qty": 5,
+  "options": {
+    "layers": 4,
+    "thickness_mm": 1.6,
+    "color": "green",
+    "copper_oz": 1
+  },
+  "features": {
+    "width_mm": 95.0,
+    "height_mm": 65.0,
+    "min_drill_mm": 0.2
+  }
+}
